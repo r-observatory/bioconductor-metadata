@@ -79,3 +79,13 @@ test_that("the final check reads status.json and fails on builds_ok false", {
   expect_match(run, "jq -r '.builds_ok'", fixed = TRUE)
   expect_match(run, "exit 1", fixed = TRUE)
 })
+
+test_that("the final check warns about a report not published yet and never lists it as failed", {
+  run <- step_named(wf_steps(), FINAL_STEP)$run
+  warn <- regexpr('select(.outcome == "not_published")', run, fixed = TRUE)
+  expect_gt(warn, 0L)
+  expect_match(substr(run, warn, nchar(run)), "::warning::Build report \\(.branch)/\\(.repo)", fixed = TRUE)
+  expect_lt(warn, regexpr("jq -r '.builds_ok'", run, fixed = TRUE))
+  expect_match(run, '.outcome != "applied" and .outcome != "unchanged" and .outcome != "not_published"',
+               fixed = TRUE)
+})
