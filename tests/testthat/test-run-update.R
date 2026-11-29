@@ -1699,6 +1699,81 @@ test_that("an index page that cannot be fetched fails its stream, and a missing 
   expect_false(res$status$builds_ok)
 })
 
+# A stub io whose config.yaml names release 3.23 and devel 3.24.
+versioned_io <- function(...) {
+  io <- make_stub_io(...)
+  io$config_yaml <- function() {
+    paste0(FIXTURE_CONFIG_YAML, "release_version: \"3.23\"\ndevel_version: \"3.24\"\n")
+  }
+  io
+}
+
+# all_build_files() without the devel workflows report, as bioconductor.org
+# serves a new devel version until its first workflows build is out.
+without_devel_workflows <- function(files = all_build_files()) {
+  files[!startsWith(names(files), "devel/workflows/")]
+}
+
+# After the 3.24 release devel became 3.25, and devel/workflows-LATEST answered
+# 404 from 2026-11-25 until the first 3.25 workflows report on 2026-11-27.
+test_that("a version with no report yet whose status file is missing is waited for, not failed", {
+  tmp <- withr::local_tempdir()
+  res <- suppressMessages(run_update(versioned_io(build_files = without_devel_workflows()),
+                                     file.path(tmp, "out"), force_full = TRUE, live_floor = 1L))
+
+  wf <- stream_of(res, "devel", "workflows")
+  expect_equal(wf$outcome, "not_published")
+  expect_equal(wf$bioc_version, "3.24")
+  expect_equal(wf$reason, "no report published yet for BioC 3.24")
+  expect_equal(wf$propagation, "not_read")
+  expect_equal(stream_of(res, "release", "workflows")$outcome, "applied")
+  expect_true(res$manifest$builds_ok)
+  expect_true(res$status$builds_ok)
+  reports <- state_of(file.path(tmp, "out"))$build_reports
+  expect_false(any(reports$bioc_version == "3.24" & reports$repo == "workflows"))
+})
+
+test_that("a version already reported whose status file goes missing fails its stream", {
+  tmp <- withr::local_tempdir()
+  out1 <- file.path(tmp, "one"); out2 <- file.path(tmp, "two")
+  suppressMessages(run_update(versioned_io(build_files = all_build_files()), out1,
+                              force_full = TRUE, live_floor = 1L))
+
+  res <- suppressMessages(run_update(
+    versioned_io(build_files = without_devel_workflows(), prev_state = state_of(out1)),
+    out2, force_full = TRUE, live_floor = 1L))
+
+  wf <- stream_of(res, "devel", "workflows")
+  expect_equal(wf$outcome, "fetch_failed")
+  expect_equal(wf$reason, "status file not read (HTTP 404)")
+  expect_false(res$status$builds_ok)
+})
+
+test_that("a status file that fails any other way is a failed read even with no report yet", {
+  tmp <- withr::local_tempdir()
+  files <- without_devel_workflows()
+  files[["devel/workflows/BUILD_STATUS_DB.txt"]] <- list(status = 503L, body = "",
+                                                         last_modified = NA_character_)
+  res <- suppressMessages(run_update(versioned_io(build_files = files), file.path(tmp, "out"),
+                                     force_full = TRUE, live_floor = 1L))
+
+  wf <- stream_of(res, "devel", "workflows")
+  expect_equal(wf$outcome, "fetch_failed")
+  expect_equal(wf$reason, "status file not read (HTTP 503)")
+  expect_false(res$status$builds_ok)
+})
+
+test_that("a missing status file is a failed read when config.yaml gives the branch no version", {
+  tmp <- withr::local_tempdir()
+  res <- suppressMessages(run_update(make_stub_io(build_files = without_devel_workflows()),
+                                     file.path(tmp, "out"), force_full = TRUE))
+
+  wf <- stream_of(res, "devel", "workflows")
+  expect_equal(wf$outcome, "fetch_failed")
+  expect_equal(wf$reason, "status file not read (HTTP 404)")
+  expect_false(res$manifest$builds_ok)
+})
+
 test_that("a config.yaml that cannot be parsed gives no branch versions and says why", {
   for (text in list("release_version: [unclosed", "just text", NA_character_,
                     "release_version: ['3.22', '3.23']\n")) {

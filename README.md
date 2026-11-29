@@ -17,6 +17,8 @@ Bioconductor keeps only the latest build report of each build and overwrites VIE
 
 `first_seen_exact = 0` marks an episode that was already open in the first report or VIEWS file read, so its real start is earlier. `bioc_packages` also carries `package_status`, `date_publication`, `linking_to`, `enhances`, `dependency_count` and `author_text` from VIEWS.
 
+A report that cannot be read fails the run after the catalog is published, so the catch-up run reads it again. The exception is a BioC version none of whose reports has been read yet: when its status file is missing (HTTP 404), as devel's workflows report was for two days after the 3.24 release, the run notes the report as not published yet and passes.
+
 The raw release VIEWS files and the build status and propagation files are committed to the `upstream-archive` branch of this repository whenever their bytes change. They are the files bioconductor.org publishes, maintainer email addresses included.
 
 The run stops when the `current` release exists but its manifest or database cannot be downloaded or read, or the database holds fewer packages than its manifest counts, so the history is never restarted by accident. The `bootstrap` input of the update workflow is the way past an unreadable prior: it crawls every repository and starts the catalog and its history over.

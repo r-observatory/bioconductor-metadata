@@ -741,7 +741,9 @@ config_branch_versions <- function(config_text) {
 }
 
 # One branch and repo's report, fetched and parsed, or ok = FALSE with a reason.
-# A 404 for the index or propagation file means the report has none.
+# A 404 for the index or propagation file means the report has none. A 404 for
+# the status file is marked absent, for apply_build_stream to tell a report not
+# published yet from one that went missing.
 read_build_stream <- function(io, branch, repo, fallback_version, now) {
   base <- list(branch = branch, repo = repo, ok = FALSE, bioc_version = NA_character_)
   fail <- function(reason) c(base, reason = reason)
@@ -751,7 +753,8 @@ read_build_stream <- function(io, branch, repo, fallback_version, now) {
   })
   st <- get(BUILD_FILES[["status"]])
   if (is.null(st) || !identical(st$status, 200L)) {
-    return(fail(sprintf("status file not read (HTTP %s)", st$status %||% "error")))
+    return(c(fail(sprintf("status file not read (HTTP %s)", st$status %||% "error")),
+             absent = !is.null(st) && identical(st$status, 404L)))
   }
   parsed <- parse_build_status_db(st$body)
   if (!parsed$valid) return(fail("status file failed validation"))
@@ -840,6 +843,17 @@ apply_build_stream <- function(io, branch, repo, fallback_version, now,
   row <- build_stream_row(branch, repo, s$bioc_version)
   if (!isTRUE(s$ok)) {
     row$reason <- s$reason
+    # A version with no report read so far whose status file is missing has not
+    # had its first build: devel/workflows answered 404 from 2026-11-25, when
+    # devel became 3.25, until its first report on 2026-11-27. Nothing was lost,
+    # so this is not a failed read. Once a report of that version has been read,
+    # a missing status file is one.
+    if (isTRUE(s$absent) && !is.na(fallback_version) &&
+        !any(prior_reports$bioc_version == fallback_version & prior_reports$repo == repo)) {
+      row$bioc_version <- fallback_version
+      row$outcome <- "not_published"
+      row$reason <- sprintf("no report published yet for BioC %s", fallback_version)
+    }
     return(list(stream = s, row = row, reports = reports, history = history))
   }
   verdict <- build_report_verdict(reports, s$bioc_version, repo, s$report_at,
@@ -879,6 +893,7 @@ apply_build_stream <- function(io, branch, repo, fallback_version, now,
 
 # Reads and applies every branch and repo's report. ok is FALSE when a stream or
 # its propagation file failed or was skipped, so the catch-up reads them again.
+# A report not published yet leaves ok as it is: there is nothing to read again.
 read_build_state <- function(io, prev, branch_versions, now) {
   reports <- conform_frame(prev$build_reports, empty_build_reports())
   history <- conform_frame(prev$build_status, empty_build_history())
@@ -907,7 +922,7 @@ read_build_state <- function(io, prev, branch_versions, now) {
   # A skipped propagation file fails the run only with the report that brought it.
   # The same report read again tells the catch-up nothing new.
   ok <- all(vapply(summary, function(x) {
-    x$outcome %in% c("applied", "unchanged") &&
+    x$outcome %in% c("applied", "unchanged", "not_published") &&
       !(x$propagation == "skipped_floor" && x$outcome == "applied")
   }, logical(1)))
   list(reports = reports, history = retired$history, streams = streams,
