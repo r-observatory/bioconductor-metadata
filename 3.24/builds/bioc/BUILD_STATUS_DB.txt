@@ -302,8 +302,8 @@ aroma.light#nebbiolo2#install: OK
 aroma.light#nebbiolo2#buildsrc: OK
 aroma.light#nebbiolo2#checksrc: OK
 ArrayExpress#nebbiolo2#install: OK
-ArrayExpress#nebbiolo2#buildsrc: OK
-ArrayExpress#nebbiolo2#checksrc: ERROR
+ArrayExpress#nebbiolo2#buildsrc: ERROR
+ArrayExpress#nebbiolo2#checksrc: skipped
 arrayMvout#nebbiolo2#install: OK
 arrayMvout#nebbiolo2#buildsrc: OK
 arrayMvout#nebbiolo2#checksrc: OK
@@ -347,8 +347,8 @@ assorthead#nebbiolo2#install: OK
 assorthead#nebbiolo2#buildsrc: OK
 assorthead#nebbiolo2#checksrc: OK
 ASURAT#nebbiolo2#install: OK
-ASURAT#nebbiolo2#buildsrc: ERROR
-ASURAT#nebbiolo2#checksrc: skipped
+ASURAT#nebbiolo2#buildsrc: OK
+ASURAT#nebbiolo2#checksrc: OK
 asuri#nebbiolo2#install: OK
 asuri#nebbiolo2#buildsrc: OK
 asuri#nebbiolo2#checksrc: OK
@@ -560,8 +560,8 @@ BgeeCall#nebbiolo2#install: OK
 BgeeCall#nebbiolo2#buildsrc: OK
 BgeeCall#nebbiolo2#checksrc: OK
 BgeeDB#nebbiolo2#install: OK
-BgeeDB#nebbiolo2#buildsrc: ERROR
-BgeeDB#nebbiolo2#checksrc: skipped
+BgeeDB#nebbiolo2#buildsrc: OK
+BgeeDB#nebbiolo2#checksrc: ERROR
 bHIVE#nebbiolo2#install: OK
 bHIVE#nebbiolo2#buildsrc: OK
 bHIVE#nebbiolo2#checksrc: OK
@@ -813,7 +813,7 @@ BufferedMatrixMethods#nebbiolo2#buildsrc: OK
 BufferedMatrixMethods#nebbiolo2#checksrc: OK
 bugsigdbr#nebbiolo2#install: OK
 bugsigdbr#nebbiolo2#buildsrc: OK
-bugsigdbr#nebbiolo2#checksrc: OK
+bugsigdbr#nebbiolo2#checksrc: ERROR
 BulkSignalR#nebbiolo2#install: OK
 BulkSignalR#nebbiolo2#buildsrc: OK
 BulkSignalR#nebbiolo2#checksrc: OK
@@ -1149,7 +1149,7 @@ CIMICE#nebbiolo2#buildsrc: OK
 CIMICE#nebbiolo2#checksrc: OK
 circaTime#nebbiolo2#install: OK
 circaTime#nebbiolo2#buildsrc: OK
-circaTime#nebbiolo2#checksrc: ERROR
+circaTime#nebbiolo2#checksrc: OK
 circRNAprofiler#nebbiolo2#install: OK
 circRNAprofiler#nebbiolo2#buildsrc: OK
 circRNAprofiler#nebbiolo2#checksrc: OK
@@ -1950,7 +1950,7 @@ dominatR#nebbiolo2#buildsrc: OK
 dominatR#nebbiolo2#checksrc: OK
 DominoEffect#nebbiolo2#install: OK
 DominoEffect#nebbiolo2#buildsrc: OK
-DominoEffect#nebbiolo2#checksrc: OK
+DominoEffect#nebbiolo2#checksrc: ERROR
 dominoSignal#nebbiolo2#install: OK
 dominoSignal#nebbiolo2#buildsrc: OK
 dominoSignal#nebbiolo2#checksrc: OK
@@ -2592,7 +2592,7 @@ gdsfmt#nebbiolo2#buildsrc: OK
 gdsfmt#nebbiolo2#checksrc: OK
 GeDi#nebbiolo2#install: OK
 GeDi#nebbiolo2#buildsrc: OK
-GeDi#nebbiolo2#checksrc: OK
+GeDi#nebbiolo2#checksrc: ERROR
 GEM#nebbiolo2#install: OK
 GEM#nebbiolo2#buildsrc: OK
 GEM#nebbiolo2#checksrc: OK
@@ -3342,7 +3342,7 @@ imcRtools#nebbiolo2#buildsrc: OK
 imcRtools#nebbiolo2#checksrc: OK
 IMMAN#nebbiolo2#install: OK
 IMMAN#nebbiolo2#buildsrc: OK
-IMMAN#nebbiolo2#checksrc: ERROR
+IMMAN#nebbiolo2#checksrc: OK
 immApex#nebbiolo2#install: OK
 immApex#nebbiolo2#buildsrc: OK
 immApex#nebbiolo2#checksrc: OK
@@ -4787,8 +4787,8 @@ OMICsPCA#nebbiolo2#install: OK
 OMICsPCA#nebbiolo2#buildsrc: ERROR
 OMICsPCA#nebbiolo2#checksrc: skipped
 omicsPrint#nebbiolo2#install: OK
-omicsPrint#nebbiolo2#buildsrc: OK
-omicsPrint#nebbiolo2#checksrc: WARNINGS
+omicsPrint#nebbiolo2#buildsrc: ERROR
+omicsPrint#nebbiolo2#checksrc: skipped
 omicsViewer#nebbiolo2#install: OK
 omicsViewer#nebbiolo2#buildsrc: OK
 omicsViewer#nebbiolo2#checksrc: OK
@@ -5190,7 +5190,7 @@ polyICSFlow#nebbiolo2#buildsrc: OK
 polyICSFlow#nebbiolo2#checksrc: OK
 PolySTest#nebbiolo2#install: OK
 PolySTest#nebbiolo2#buildsrc: OK
-PolySTest#nebbiolo2#checksrc: OK
+PolySTest#nebbiolo2#checksrc: ERROR
 Polytect#nebbiolo2#install: OK
 Polytect#nebbiolo2#buildsrc: OK
 Polytect#nebbiolo2#checksrc: OK
@@ -5214,7 +5214,7 @@ POWSC#nebbiolo2#buildsrc: OK
 POWSC#nebbiolo2#checksrc: OK
 ppcseq#nebbiolo2#install: OK
 ppcseq#nebbiolo2#buildsrc: OK
-ppcseq#nebbiolo2#checksrc: OK
+ppcseq#nebbiolo2#checksrc: ERROR
 PPInfer#nebbiolo2#install: OK
 PPInfer#nebbiolo2#buildsrc: OK
 PPInfer#nebbiolo2#checksrc: OK
@@ -5708,8 +5708,8 @@ rGREAT#nebbiolo2#install: OK
 rGREAT#nebbiolo2#buildsrc: OK
 rGREAT#nebbiolo2#checksrc: OK
 RGSEA#nebbiolo2#install: OK
-RGSEA#nebbiolo2#buildsrc: OK
-RGSEA#nebbiolo2#checksrc: OK
+RGSEA#nebbiolo2#buildsrc: ERROR
+RGSEA#nebbiolo2#checksrc: skipped
 rgsepd#nebbiolo2#install: OK
 rgsepd#nebbiolo2#buildsrc: OK
 rgsepd#nebbiolo2#checksrc: OK
@@ -7431,7 +7431,7 @@ Voyager#nebbiolo2#buildsrc: OK
 Voyager#nebbiolo2#checksrc: OK
 VplotR#nebbiolo2#install: OK
 VplotR#nebbiolo2#buildsrc: OK
-VplotR#nebbiolo2#checksrc: OK
+VplotR#nebbiolo2#checksrc: ERROR
 vsclust#nebbiolo2#install: OK
 vsclust#nebbiolo2#buildsrc: OK
 vsclust#nebbiolo2#checksrc: WARNINGS
