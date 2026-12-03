@@ -13,14 +13,14 @@ aracne.networks#source#propagate: UNNEEDED, same version is already published
 ARRmData#source#propagate: UNNEEDED, same version is already published
 AshkenazimSonChr21#source#propagate: UNNEEDED, same version is already published
 ASICSdata#source#propagate: UNNEEDED, same version is already published
-AssessORFData#source#propagate: NO, package depends on 'DECIPHER' which is not available
+AssessORFData#source#propagate: YES
 AWAggregatorData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 bcellViper#source#propagate: UNNEEDED, same version is already published
-beadarrayExampleData#source#propagate: NO, package depends on 'beadarray' which is not available
+beadarrayExampleData#source#propagate: YES
 BeadSorted.Saliva.EPIC#source#propagate: NO, package depends on 'minfi' which is not available
 beta7#source#propagate: UNNEEDED, same version is already published
 BioImageDbs#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-BioPlex#source#propagate: YES
+BioPlex#source#propagate: UNNEEDED, same version is already published
 biotmleData#source#propagate: UNNEEDED, same version is already published
 biscuiteerData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 bladderbatch#source#propagate: UNNEEDED, same version is already published
@@ -39,16 +39,17 @@ bronchialIL13#source#propagate: UNNEEDED, same version is already published
 bsseqData#source#propagate: NO, package depends on 'bsseq' which is not available
 bugphyzz#source#propagate: UNNEEDED, same version is already published
 cancerdata#source#propagate: UNNEEDED, same version is already published
-CardinalWorkflows#source#propagate: YES
+CardinalWorkflows#source#propagate: UNNEEDED, same version is already published
 CCl4#source#propagate: UNNEEDED, same version is already published
 celarefData#source#propagate: UNNEEDED, same version is already published
+celldex#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 CellMapperData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 CENTREprecomputed#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 cfToolsData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 ChAMPdata#source#propagate: UNNEEDED, same version is already published
 ChimpHumanBrainData#source#propagate: UNNEEDED, same version is already published
 ChIPDBData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-chipenrich.data#source#propagate: NO, package depends on 'AnnotationDbi' which is not available
+chipenrich.data#source#propagate: NO, package depends on 'rtracklayer' which is not available
 ChIPexoQualExample#source#propagate: UNNEEDED, same version is already published
 chipseqDBData#source#propagate: NO, package depends on 'AnnotationHub' which is not available
 CLAMPData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
@@ -81,10 +82,10 @@ curatedTBData#source#propagate: NO, package depends on 'AnnotationHub' which is 
 curatedTCGAData#source#propagate: NO, package depends on 'AnnotationHub' which is not available
 DAPARdata#source#propagate: NO, package depends on 'MSnbase' which is not available
 DaparToolshedData#source#propagate: NO, package depends on 'QFeatures' which is not available
-davidTiling#source#propagate: NO, package depends on 'tilingArray' which is not available
+davidTiling#source#propagate: YES
 depmap#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 derfinderData#source#propagate: UNNEEDED, same version is already published
-DeSousa2013#source#propagate: NO, package depends on 'frma' which is not available
+DeSousa2013#source#propagate: NO, package depends on 'sva' which is not available
 DExMAdata#source#propagate: UNNEEDED, same version is already published
 diffloopdata#source#propagate: UNNEEDED, same version is already published
 diggitdata#source#propagate: UNNEEDED, same version is already published
@@ -101,11 +102,10 @@ DrugVsDiseasedata#source#propagate: UNNEEDED, same version is already published
 DuoClustering2018#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 DvDdata#source#propagate: UNNEEDED, same version is already published
 dyebiasexamples#source#propagate: UNNEEDED, same version is already published
-easierData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 EatonEtAlChIPseq#source#propagate: NO, package depends on 'ShortRead' which is not available
 ecoliLeucine#source#propagate: UNNEEDED, same version is already published
 EGSEAdata#source#propagate: UNNEEDED, same version is already published
-ELMER.data#source#propagate: NO, package depends on 'Biostrings' which is not available
+ELMER.data#source#propagate: YES
 emtdata#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 EMTscoreData#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 eoPredData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
@@ -125,7 +125,7 @@ FIs#source#propagate: UNNEEDED, same version is already published
 fission#source#propagate: UNNEEDED, same version is already published
 flowPloidyData#source#propagate: UNNEEDED, same version is already published
 FlowSorted.Blood.450k#source#propagate: NO, package depends on 'minfi' which is not available
-FlowSorted.Blood.EPIC#source#propagate: NO, package depends on 'genefilter' which is not available
+FlowSorted.Blood.EPIC#source#propagate: NO, package depends on 'AnnotationHub' which is not available
 FlowSorted.CordBloodCombined.450k#source#propagate: NO, package depends on 'minfi' which is not available
 FlowSorted.CordBloodNorway.450k#source#propagate: NO, package depends on 'minfi' which is not available
 FlowSorted.DLPFC.450k#source#propagate: NO, package depends on 'minfi' which is not available
@@ -136,7 +136,7 @@ gageData#source#propagate: UNNEEDED, same version is already published
 gaschYHS#source#propagate: UNNEEDED, same version is already published
 gcspikelite#source#propagate: UNNEEDED, same version is already published
 gDNAinRNAseqData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-gDRtestData#source#propagate: YES
+gDRtestData#source#propagate: UNNEEDED, same version is already published
 geneLenDataBase#source#propagate: NO, package depends on 'rtracklayer' which is not available
 genomationData#source#propagate: UNNEEDED, same version is already published
 GenomicDistributionsData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
@@ -160,12 +160,12 @@ hapmap500knsp#source#propagate: UNNEEDED, same version is already published
 hapmap500ksty#source#propagate: UNNEEDED, same version is already published
 hapmapsnp5#source#propagate: UNNEEDED, same version is already published
 hapmapsnp6#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-harbChIP#source#propagate: NO, package depends on 'Biostrings' which is not available
+harbChIP#source#propagate: YES
 HarmanData#source#propagate: UNNEEDED, same version is already published
 HarmonizedTCGAData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 HCAData#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 HCATonsilData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-HD2013SGI#source#propagate: NO, package depends on 'geneplotter' which is not available
+HD2013SGI#source#propagate: NO, package depends on 'EBImage' which is not available
 HDCytoData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 healthyFlowData#source#propagate: NO, package depends on 'flowCore' which is not available
 HEEBOdata#source#propagate: UNNEEDED, same version is already published
@@ -179,7 +179,7 @@ HiCDataHumanIMR90#source#propagate: UNNEEDED, same version is already published
 HiCDataLymphoblast#source#propagate: UNNEEDED, same version is already published
 HiContactsData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 HighlyReplicatedRNASeq#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-Hiiragi2013#source#propagate: NO, package depends on 'genefilter' which is not available
+Hiiragi2013#source#propagate: YES
 HIVcDNAvantWout03#source#propagate: UNNEEDED, same version is already published
 HMP16SData#source#propagate: NO, package depends on 'AnnotationHub' which is not available
 HSMMSingleCell#source#propagate: UNNEEDED, same version is already published
@@ -188,13 +188,13 @@ humanHippocampus2024#source#propagate: NO, package depends on 'ExperimentHub' wh
 HumanRetinaLRSData#source#propagate: UNNEEDED, same version is already published
 humanStemCell#source#propagate: UNNEEDED, same version is already published
 HuMMANet#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-IHWpaper#source#propagate: NO, package depends on 'genefilter' which is not available
+IHWpaper#source#propagate: YES
 Illumina450ProbeVariants.db#source#propagate: UNNEEDED, same version is already published
 IlluminaDataTestFiles#source#propagate: UNNEEDED, same version is already published
 imcdatasets#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 ITALICSData#source#propagate: UNNEEDED, same version is already published
 Iyer517#source#propagate: UNNEEDED, same version is already published
-JASPAR2014#source#propagate: NO, package depends on 'Biostrings' which is not available
+JASPAR2014#source#propagate: YES
 JASPAR2016#source#propagate: UNNEEDED, same version is already published
 JohnsonKinaseData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 KEGGandMetacoreDzPathwaysGEO#source#propagate: UNNEEDED, same version is already published
@@ -226,7 +226,7 @@ MetaGxBreast#source#propagate: NO, package depends on 'AnnotationHub' which is n
 MetaGxOvarian#source#propagate: NO, package depends on 'AnnotationHub' which is not available
 MetaGxPancreas#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 metaMSdata#source#propagate: UNNEEDED, same version is already published
-MetaScope#source#propagate: NO, package depends on 'Biostrings' which is not available
+MetaScope#source#propagate: NO, package depends on 'Rbowtie2' which is not available
 MethylAidData#source#propagate: NO, package depends on 'MethylAid' which is not available
 methylclockData#source#propagate: NO, package depends on 'ExperimentHubData' which is not available
 MethylSeqData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
@@ -261,7 +261,7 @@ nanotubes#source#propagate: UNNEEDED, same version is already published
 NCIgraphData#source#propagate: UNNEEDED, same version is already published
 NestLink#source#propagate: NO, package depends on 'AnnotationHub' which is not available
 NetActivityData#source#propagate: UNNEEDED, same version is already published
-Neve2006#source#propagate: NO, package depends on 'annotate' which is not available
+Neve2006#source#propagate: YES
 NGScopyData#source#propagate: UNNEEDED, same version is already published
 nmrdata#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 nullrangesData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
@@ -283,7 +283,7 @@ PhyloProfileData#source#propagate: NO, package depends on 'ExperimentHub' which 
 plotgardenerData#source#propagate: UNNEEDED, same version is already published
 prebsdata#source#propagate: UNNEEDED, same version is already published
 preciseTADhub#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-PREDAsampledata#source#propagate: NO, package depends on 'PREDA' which is not available
+PREDAsampledata#source#propagate: YES
 ProData#source#propagate: UNNEEDED, same version is already published
 pRolocdata#source#propagate: NO, package depends on 'MSnbase' which is not available
 prostateCancerCamcap#source#propagate: UNNEEDED, same version is already published
@@ -291,13 +291,14 @@ prostateCancerGrasso#source#propagate: UNNEEDED, same version is already publish
 prostateCancerStockholm#source#propagate: UNNEEDED, same version is already published
 prostateCancerTaylor#source#propagate: UNNEEDED, same version is already published
 prostateCancerVarambally#source#propagate: UNNEEDED, same version is already published
+ProteinGymR#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 PscanRBackgrounds#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 ptairData#source#propagate: UNNEEDED, same version is already published
 PtH2O2lipids#source#propagate: NO, package depends on 'xcms' which is not available
-pumadata#source#propagate: NO, package depends on 'puma' which is not available
-PWMEnrich.Dmelanogaster.background#source#propagate: NO, package depends on 'PWMEnrich' which is not available
-PWMEnrich.Hsapiens.background#source#propagate: NO, package depends on 'PWMEnrich' which is not available
-PWMEnrich.Mmusculus.background#source#propagate: NO, package depends on 'PWMEnrich' which is not available
+pumadata#source#propagate: YES
+PWMEnrich.Dmelanogaster.background#source#propagate: YES
+PWMEnrich.Hsapiens.background#source#propagate: YES
+PWMEnrich.Mmusculus.background#source#propagate: YES
 QDNAseq.hg19#source#propagate: NO, package depends on 'QDNAseq' which is not available
 QDNAseq.mm10#source#propagate: NO, package depends on 'QDNAseq' which is not available
 qPLEXdata#source#propagate: NO, package depends on 'qPLEXanalyzer' which is not available
@@ -320,7 +321,7 @@ RUVnormalizeData#source#propagate: UNNEEDED, same version is already published
 sampleClassifierData#source#propagate: UNNEEDED, same version is already published
 SBGNview.data#source#propagate: UNNEEDED, same version is already published
 scaeData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
-scanMiRData#source#propagate: NO, package depends on 'scanMiR' which is not available
+scanMiRData#source#propagate: YES
 scATAC.Explorer#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 SCLCBam#source#propagate: UNNEEDED, same version is already published
 scMultiome#source#propagate: NO, package depends on 'AnnotationHub' which is not available
@@ -352,7 +353,7 @@ spqnData#source#propagate: UNNEEDED, same version is already published
 stemHypoxia#source#propagate: UNNEEDED, same version is already published
 STexampleData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 SubcellularSpatialData#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-systemPipeRdata#source#propagate: NO, package depends on 'Biostrings' which is not available
+systemPipeRdata#source#propagate: YES
 TabulaMurisData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 TabulaMurisSenisData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 TargetScoreData#source#propagate: UNNEEDED, same version is already published
@@ -371,8 +372,8 @@ TENxVisiumData#source#propagate: NO, package depends on 'ExperimentHub' which is
 TENxXeniumData#source#propagate: NO, package depends on 'ExperimentHub' which is not available
 timecoursedata#source#propagate: UNNEEDED, same version is already published
 tinesath1cdf#source#propagate: UNNEEDED, same version is already published
-tinesath1probe#source#propagate: NO, package depends on 'AnnotationDbi' which is not available
-tissueTreg#source#propagate: YES
+tinesath1probe#source#propagate: YES
+tissueTreg#source#propagate: UNNEEDED, same version is already published
 TMExplorer#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 topdownrdata#source#propagate: NO, package depends on 'topdownr' which is not available
 TransOmicsData#source#propagate: UNNEEDED, same version is already published

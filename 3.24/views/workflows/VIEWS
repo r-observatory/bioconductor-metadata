@@ -317,7 +317,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/ExpHunterSuite/inst/doc/hunter.R
-dependencyCount: 316
+dependencyCount: 307
 
 Package: ExpressionNormalizationWorkflow
 Version: 1.40.0
@@ -355,7 +355,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/ExpressionNormalizationWorkflow/inst/doc/genExpNrm.R
-dependencyCount: 97
+dependencyCount: 96
 
 Package: fluentGenomics
 Version: 1.26.0
@@ -443,7 +443,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/generegulation/inst/doc/generegulation.R
-dependencyCount: 122
+dependencyCount: 121
 
 Package: GeoMxWorkflows
 Version: 1.20.0
@@ -746,7 +746,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/RNAseq123/inst/doc/designmatrices.R,
         vignettes/RNAseq123/inst/doc/limmaWorkflow_CHN.R,
         vignettes/RNAseq123/inst/doc/limmaWorkflow.R
-dependencyCount: 147
+dependencyCount: 146
 
 Package: rnaseqDTU
 Version: 1.34.0
@@ -866,7 +866,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/RnaSeqGeneEdgeRQL/inst/doc/edgeRQL.R
-dependencyCount: 74
+dependencyCount: 73
 
 Package: savingBiocObjects
 Version: 1.0.0
@@ -1113,7 +1113,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/variants/inst/doc/Annotating_Genomic_Variants.R
-dependencyCount: 83
+dependencyCount: 82
 
 Package: annotation
 Version: 1.38.0

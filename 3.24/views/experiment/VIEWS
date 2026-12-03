@@ -628,7 +628,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/AssessORFData/inst/doc/AssessORFDataGuide.R
 suggestsMe: AssessORF
-dependencyCount: 31
+dependencyCount: 30
 
 Package: AWAggregatorData
 Version: 1.4.0
@@ -733,7 +733,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/beadarrayExampleData/inst/doc/beadarrayExampleData.R
 suggestsMe: beadarray, MiRaGE
-dependencyCount: 67
+dependencyCount: 66
 
 Package: BeadArrayUseCases
 Version: 1.51.0
@@ -1630,7 +1630,7 @@ Rfiles: vignettes/celarefData/inst/doc/celarefData.R
 dependencyCount: 0
 
 Package: celldex
-Version: 1.23.0
+Version: 1.24.0
 Depends: SummarizedExperiment
 Imports: utils, methods, Matrix, ExperimentHub, AnnotationHub,
         AnnotationDbi, S4Vectors, DelayedArray, DelayedMatrixStats,
@@ -1639,7 +1639,7 @@ Imports: utils, methods, Matrix, ExperimentHub, AnnotationHub,
 Suggests: testthat, knitr, rmarkdown, BiocStyle, DT, jsonvalidate,
         BiocManager, ensembldb
 License: GPL-3
-MD5sum: 0d66e36da68884a223dc3553bf5763f9
+MD5sum: b653585c14294ff8d273862cfca9e313
 NeedsCompilation: no
 Title: Index of Reference Cell Type Datasets
 Description: Provides a collection of reference expression datasets
@@ -1655,11 +1655,11 @@ URL: https://github.com/LTLA/celldex
 VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/
 git_url: https://git.bioconductor.org/packages/celldex
-git_branch: devel
-git_last_commit: 4740fc9
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-30
-source.ver: src/contrib/celldex_1.23.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: 3c7d475
+git_last_commit_date: 2026-11-23
+Date/Publication: 2026-12-01
+source.ver: src/contrib/celldex_1.24.0.tar.gz
 vignettes: vignettes/celldex/inst/doc/userguide.html
 vignetteTitles: Cell type references
 hasREADME: FALSE
@@ -2492,7 +2492,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/COSMIC.67/inst/doc/COSMIC.67.R
 importsMe: appreci8R
-dependencyCount: 78
+dependencyCount: 77
 
 Package: CRCL18
 Version: 1.34.0
@@ -3216,7 +3216,7 @@ hasREADME: FALSE
 hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 77
+dependencyCount: 76
 
 Package: depmap
 Version: 1.28.0
@@ -3352,7 +3352,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/DeSousa2013/inst/doc/DeSousa2013-Vignette.R
-dependencyCount: 123
+dependencyCount: 122
 
 Package: DExMAdata
 Version: 1.22.0
@@ -3988,7 +3988,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: ecolitk
-dependencyCount: 48
+dependencyCount: 47
 
 Package: EGSEAdata
 Version: 1.42.0
@@ -5809,7 +5809,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: GENESIS, GWASTools
-dependencyCount: 95
+dependencyCount: 65
 
 Package: h5vcData
 Version: 2.34.0
@@ -6222,7 +6222,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/HD2013SGI/inst/doc/HD2013SGI.R
 suggestsMe: splots
-dependencyCount: 91
+dependencyCount: 90
 
 Package: HDCytoData
 Version: 1.34.0
@@ -6746,7 +6746,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/Hiiragi2013/inst/doc/Hiiragi2013.R
-dependencyCount: 68
+dependencyCount: 67
 
 Package: HIVcDNAvantWout03
 Version: 1.54.0
@@ -6945,12 +6945,12 @@ Rfiles: vignettes/humanHippocampus2024/inst/doc/humanHippocampus2024.R
 dependencyCount: 80
 
 Package: HumanRetinaLRSData
-Version: 1.1.0
+Version: 1.2.0
 Depends: R (>= 4.6.0), SummarizedExperiment
 Imports: osfr, BiocFileCache
 Suggests: testthat, knitr, rmarkdown, ggplot2, ggrepel
 License: MIT + file LICENSE
-MD5sum: 023b422942eb105d24319985b025a883
+MD5sum: 9f5b4bc3f2a43c84d04ec12d6a40bd42
 NeedsCompilation: no
 Title: Long-read RNA-seq gene count data from human retinal organoids
 Description: Dataset package containing gene and isoform count
@@ -6974,11 +6974,11 @@ URL: https://github.com/sparthib/HumanRetinaLrsData
 VignetteBuilder: knitr
 BugReports: https://github.com/sparthib/HumanRetinaLrsData/issues
 git_url: https://git.bioconductor.org/packages/HumanRetinaLRSData
-git_branch: devel
-git_last_commit: 85415f6
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-30
-source.ver: src/contrib/HumanRetinaLRSData_1.1.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: e4fc6be
+git_last_commit_date: 2026-11-23
+Date/Publication: 2026-12-01
+source.ver: src/contrib/HumanRetinaLRSData_1.2.0.tar.gz
 vignettes: vignettes/HumanRetinaLRSData/inst/doc/example_analysis.html
 vignetteTitles: Retinal Organoids counts data: Gene and Isoform Level
         Exploration
@@ -7012,7 +7012,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: MiRaGE, rtracklayer
-dependencyCount: 45
+dependencyCount: 44
 
 Package: HuMMANet
 Version: 1.0.0
@@ -9859,7 +9859,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/Neve2006/inst/doc/neve06notes.R
-dependencyCount: 48
+dependencyCount: 47
 
 Package: NGScopyData
 Version: 1.34.0
@@ -10460,7 +10460,7 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 53
+dependencyCount: 52
 
 Package: pepDat
 Version: 1.34.0
@@ -10701,7 +10701,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: PREDA
-dependencyCount: 60
+dependencyCount: 59
 
 Package: ProData
 Version: 1.52.0
@@ -11131,7 +11131,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/pumadata/inst/doc/pumadata.R
 suggestsMe: puma
-dependencyCount: 56
+dependencyCount: 55
 
 Package: PWMEnrich.Dmelanogaster.background
 Version: 4.48.0
@@ -11925,7 +11925,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/RRBSdata/inst/doc/RRBSdata.R
-dependencyCount: 91
+dependencyCount: 90
 
 Package: RTCGA.clinical
 Version: 20151101.41.0
@@ -12347,7 +12347,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/SBGNview.data/inst/doc/SBGNview.data.vignette.R
 dependsOnMe: SBGNview
-dependencyCount: 31
+dependencyCount: 30
 
 Package: scaeData
 Version: 1.10.0
@@ -12591,7 +12591,7 @@ suggestsMe: scp
 dependencyCount: 119
 
 Package: scRNAseq
-Version: 2.27.0
+Version: 2.28.0
 Depends: SingleCellExperiment
 Imports: utils, methods, Matrix, BiocGenerics, S4Vectors, SparseArray,
         DelayedArray, GenomicRanges, SummarizedExperiment,
@@ -12601,7 +12601,7 @@ Imports: utils, methods, Matrix, BiocGenerics, S4Vectors, SparseArray,
 Suggests: BiocStyle, knitr, rmarkdown, testthat, jsonvalidate,
         BiocManager
 License: CC0
-MD5sum: 7a5362dcb84a9816ced784346ead101f
+MD5sum: 829ca63d73aac6e907c6ffa0e9d11d07
 NeedsCompilation: no
 Title: Collection of Public Single-Cell RNA-Seq Datasets
 Description: Gene-level counts for a collection of public scRNA-seq
@@ -12616,11 +12616,11 @@ Author: Davide Risso [aut, cph], Michael Cole [aut], Aaron Lun [ctb,
 Maintainer: Aaron Lun <infinite.monkeys.with.keyboards@gmail.com>
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/scRNAseq
-git_branch: devel
-git_last_commit: 8f1f471
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-30
-source.ver: src/contrib/scRNAseq_2.27.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: b72ec04
+git_last_commit_date: 2026-11-23
+Date/Publication: 2026-12-01
+source.ver: src/contrib/scRNAseq_2.28.0.tar.gz
 vignettes: vignettes/scRNAseq/inst/doc/scRNAseq.html
 vignetteTitles: User's Guide
 hasREADME: FALSE
@@ -14534,7 +14534,7 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 43
+dependencyCount: 42
 
 Package: tissueTreg
 Version: 1.34.0
@@ -14858,7 +14858,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/VariantToolsData/inst/doc/intro.R
-dependencyCount: 78
+dependencyCount: 77
 
 Package: VectraPolarisData
 Version: 1.18.0
@@ -15098,7 +15098,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/XhybCasneuf/inst/doc/Xhyb.R
-dependencyCount: 51
+dependencyCount: 50
 
 Package: yeastCC
 Version: 1.54.0

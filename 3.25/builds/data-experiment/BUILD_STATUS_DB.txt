@@ -134,8 +134,8 @@ celarefData#nebbiolo1#install: OK
 celarefData#nebbiolo1#buildsrc: OK
 celarefData#nebbiolo1#checksrc: OK
 celldex#nebbiolo1#install: OK
-celldex#nebbiolo1#buildsrc: ERROR
-celldex#nebbiolo1#checksrc: skipped
+celldex#nebbiolo1#buildsrc: OK
+celldex#nebbiolo1#checksrc: OK
 CellMapperData#nebbiolo1#install: OK
 CellMapperData#nebbiolo1#buildsrc: OK
 CellMapperData#nebbiolo1#checksrc: OK
@@ -318,7 +318,7 @@ dyebiasexamples#nebbiolo1#buildsrc: OK
 dyebiasexamples#nebbiolo1#checksrc: WARNINGS
 easierData#nebbiolo1#install: OK
 easierData#nebbiolo1#buildsrc: OK
-easierData#nebbiolo1#checksrc: OK
+easierData#nebbiolo1#checksrc: ERROR
 EatonEtAlChIPseq#nebbiolo1#install: OK
 EatonEtAlChIPseq#nebbiolo1#buildsrc: OK
 EatonEtAlChIPseq#nebbiolo1#checksrc: WARNINGS
@@ -899,8 +899,8 @@ prostateCancerVarambally#nebbiolo1#install: OK
 prostateCancerVarambally#nebbiolo1#buildsrc: OK
 prostateCancerVarambally#nebbiolo1#checksrc: WARNINGS
 ProteinGymR#nebbiolo1#install: OK
-ProteinGymR#nebbiolo1#buildsrc: ERROR
-ProteinGymR#nebbiolo1#checksrc: skipped
+ProteinGymR#nebbiolo1#buildsrc: OK
+ProteinGymR#nebbiolo1#checksrc: OK
 PscanRBackgrounds#nebbiolo1#install: OK
 PscanRBackgrounds#nebbiolo1#buildsrc: OK
 PscanRBackgrounds#nebbiolo1#checksrc: OK
@@ -1010,8 +1010,8 @@ scpdata#nebbiolo1#install: OK
 scpdata#nebbiolo1#buildsrc: OK
 scpdata#nebbiolo1#checksrc: OK
 scRNAseq#nebbiolo1#install: OK
-scRNAseq#nebbiolo1#buildsrc: ERROR
-scRNAseq#nebbiolo1#checksrc: skipped
+scRNAseq#nebbiolo1#buildsrc: OK
+scRNAseq#nebbiolo1#checksrc: ERROR
 scTHI.data#nebbiolo1#install: OK
 scTHI.data#nebbiolo1#buildsrc: OK
 scTHI.data#nebbiolo1#checksrc: OK

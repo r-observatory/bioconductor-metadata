@@ -2950,7 +2950,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/anansi/inst/doc/adjacency_matrices.R,
         vignettes/anansi/inst/doc/anansi.R,
         vignettes/anansi/inst/doc/differential_associations.R
-dependencyCount: 101
+dependencyCount: 100
 
 Package: Anaquin
 Version: 2.38.0
@@ -3892,8 +3892,8 @@ suggestsMe: APAlyzer, ASURAT, autonomics, bambu, BiocGenerics,
         wiggleplotr, BioPlex, BloodCancerMultiOmics2017,
         curatedAdipoChIP, RforProteomics, CALANGO, conos, craftgrn,
         diffwrap, DIscBIO, DSGEr, easylabel, enrichit, genekitr, goat,
-        locuszoomr, pagoda2, pctax, rliger, scPairs, SurprisalAnalysis,
-        tinyarray, UKBAnalytica, WayFindR
+        locuszoomr, pagoda2, pctax, rliger, scITD, scPairs,
+        SurprisalAnalysis, tinyarray, UKBAnalytica, WayFindR
 dependencyCount: 40
 
 Package: AnnotationFilter
@@ -3945,15 +3945,16 @@ suggestsMe: GenomicDistributions, GenomicFeatures, TFutils, wiggleplotr
 dependencyCount: 13
 
 Package: AnnotationForge
-Version: 1.56.0
+Version: 1.56.1
 Depends: R (>= 3.5.0), methods, utils, BiocGenerics (>= 0.15.10),
         Biobase (>= 1.17.0), AnnotationDbi (>= 1.33.14)
 Imports: DBI, RSQLite, XML, S4Vectors, RCurl
 Suggests: biomaRt, httr, GenomeInfoDb (>= 1.17.1), Biostrings, affy,
         hgu95av2.db, human.db0, org.Hs.eg.db, Homo.sapiens, GO.db,
-        rmarkdown, BiocStyle, knitr, BiocManager, BiocFileCache, RUnit
+        rmarkdown, BiocStyle, knitr, litedown, BiocManager,
+        BiocFileCache, RUnit
 License: Artistic-2.0
-MD5sum: e8d1221e01263a05c6e04e98348dec27
+MD5sum: fc508c727e969fe19daa60c3c084df56
 NeedsCompilation: no
 Title: Tools for building SQLite-based annotation data packages
 Description: Provides code for generating Annotation packages and their
@@ -3970,10 +3971,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/AnnotationForge/issues
 git_url: https://git.bioconductor.org/packages/AnnotationForge
 git_branch: RELEASE_3_24
-git_last_commit: d2893dc
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/AnnotationForge_1.56.0.tar.gz
+git_last_commit: 6d25a43
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/AnnotationForge_1.56.1.tar.gz
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationForge_1.55.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -10030,7 +10031,7 @@ suggestsMe: ExpoRiskR, GEOfastq, packFinder, preciseTAD,
 dependencyCount: 74
 
 Package: BiocDuckDB
-Version: 1.0.1
+Version: 1.0.4
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, DuckDBArray,
         DuckDBGRanges
 Imports: BiocGenerics, BiocParallel, Matrix, S4Vectors, IRanges,
@@ -10038,13 +10039,13 @@ Imports: BiocGenerics, BiocParallel, Matrix, S4Vectors, IRanges,
         SummarizedExperiment, SingleCellExperiment,
         MultiAssayExperiment, MultiAssaySpatialExperiment,
         BiocBaseUtils, metapod, beachmat, BiocSingular, scran, scuttle,
-        DBI, dplyr, dbplyr, duckdb, arrow, jsonlite
+        DBI, dplyr, dbplyr, duckdb, arrow, jsonlite, utils
 Suggests: knitr, rmarkdown, BiocStyle, testthat, jsonvalidate,
         grDevices, matrixStats, nanoparquet, png, sf, sfarrow,
         S4Arrays, SpatialExperiment, DuckDBSpatial, ExperimentHub,
         HDF5Array, ZarrArray, irlba, scater, airway, scRNAseq
 License: MIT + file LICENSE
-MD5sum: 3b2f50c2af855a24237e0c6d382cc1ff
+MD5sum: e33b12843e9cfcc2d56d93ffc0276995
 NeedsCompilation: no
 Title: Bioconductor DuckDB Integration and High-Level I/O
 Description: Integration package providing high-level Parquet I/O
@@ -10067,10 +10068,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/BiocDuckDB/issues
 git_url: https://git.bioconductor.org/packages/BiocDuckDB
 git_branch: RELEASE_3_24
-git_last_commit: 7dd8ddb
-git_last_commit_date: 2026-11-25
-Date/Publication: 2026-11-26
-source.ver: src/contrib/BiocDuckDB_1.0.1.tar.gz
+git_last_commit: a8dbc23
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/BiocDuckDB_1.0.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocDuckDB_0.99.34.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.1.tgz
@@ -10224,7 +10225,7 @@ suggestsMe: anndataR, AnnotationForge, bambu, Bioc.gff, BiocSet,
 dependencyCount: 41
 
 Package: BiocGenerics
-Version: 0.60.0
+Version: 0.60.1
 Depends: R (>= 4.0.0), methods, utils, graphics, stats, generics
 Suggests: datasets, Biobase, S4Vectors, IRanges, S4Arrays, SparseArray,
         DelayedArray, HDF5Array, ZarrArray, GenomicRanges, pwalign,
@@ -10232,7 +10233,7 @@ Suggests: datasets, Biobase, S4Vectors, IRanges, S4Arrays, SparseArray,
         MSnbase, annotate, MultipleAlignment, MultiAssayExperiment,
         msa, RUnit
 License: Artistic-2.0
-MD5sum: 43ed232e58d239d7841e93b8755063fb
+MD5sum: 203ca0ce6dbf90e95a1d529f7a1f04c5
 NeedsCompilation: no
 Title: S4 generic functions used in Bioconductor
 Description: The package defines many S4 generic functions used in
@@ -10250,10 +10251,10 @@ URL: https://bioconductor.org/packages/BiocGenerics
 BugReports: https://github.com/Bioconductor/BiocGenerics/issues
 git_url: https://git.bioconductor.org/packages/BiocGenerics
 git_branch: RELEASE_3_24
-git_last_commit: eca2524
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/BiocGenerics_0.60.0.tar.gz
+git_last_commit: 7a7eca2
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/BiocGenerics_0.60.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocGenerics_0.60.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocGenerics_0.60.0.tgz
@@ -11848,7 +11849,7 @@ Rfiles: vignettes/BioGA/inst/doc/Introduction.R
 dependencyCount: 80
 
 Package: biomaRt
-Version: 2.69.3
+Version: 2.70.1
 Depends: methods, R (>= 4.5.0)
 Imports: AnnotationDbi, BiocFileCache, curl, httr2, progress, stringr,
         utils, xml2
@@ -11856,7 +11857,7 @@ Suggests: BiocStyle, httptest2, knitr, mockery, rmarkdown, testthat (>=
         3.0.0), withr
 License: Artistic-2.0
 Archs: x64
-MD5sum: 1b92b7213aa13358c082aaa67dcb24fe
+MD5sum: bc993356aa74fbfde5d47ce3596a80e0
 NeedsCompilation: no
 Title: Interface to BioMart databases (i.e. Ensembl)
 Description: In recent years a wealth of biological data has become
@@ -11885,11 +11886,11 @@ URL: https://github.com/Huber-group-EMBL/biomaRt,
 VignetteBuilder: knitr
 BugReports: https://github.com/Huber-group-EMBL/biomaRt/issues
 git_url: https://git.bioconductor.org/packages/biomaRt
-git_branch: devel
-git_last_commit: d35c83d
-git_last_commit_date: 2026-09-17
-Date/Publication: 2026-09-20
-source.ver: src/contrib/biomaRt_2.69.3.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: 0be76e6
+git_last_commit_date: 2026-12-01
+Date/Publication: 2026-12-01
+source.ver: src/contrib/biomaRt_2.70.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/biomaRt_2.69.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/biomaRt_2.69.5.tgz
@@ -12535,7 +12536,7 @@ suggestsMe: alabaster.files, annotate, AnnotationForge, AnnotationHub,
         bbl, bio3d, BOLDconnectR, BOLDNODE, demulticoder, file2meco,
         geneviewer, ggchord, gkmSVM, gwas2crispr, inDAGO, karyotapR,
         maGUI, msaR, NameNeedle, orthGS, phangorn, polyRAD, protr,
-        sigminer, Signac, tidysq, vectra, ViralEntropR
+        sigminer, Signac, tidysq, vectra
 linksToMe: DECIPHER, kebabs, MatrixRider, posDemux, pwalign, Rsamtools,
         ShortRead, triplex, VariantAnnotation, VariantFiltering
 dependencyCount: 14
@@ -13384,7 +13385,7 @@ Rfiles: vignettes/breakpointR/inst/doc/breakpointR.R
 dependencyCount: 73
 
 Package: BreastSubtypeR
-Version: 1.6.1
+Version: 1.6.2
 Depends: R (>= 4.5.0)
 Imports: methods, Biobase, tidyselect, dplyr, ggplot2, magrittr, rlang,
         stringr, withr, edgeR, ComplexHeatmap, data.table (>= 1.16.0),
@@ -13394,21 +13395,27 @@ Suggests: S4Vectors, bit64, haven, vctrs, htmltools, lifecycle,
         tidyverse, shiny (>= 1.9.1), bslib (>= 0.8.0), BiocStyle,
         knitr, rmarkdown, testthat (>= 3.2.0)
 License: GPL-3
-MD5sum: ec85dd9420f1e1cb405802461c06995a
+MD5sum: c6f7a688e4c7db7b4110049b24258bb7
 NeedsCompilation: no
-Title: Cohort-aware methods for intrinsic molecular subtyping of breast
-        cancer
-Description: BreastSubtypeR provides an assumption-aware, multi-method
-        framework for intrinsic molecular subtyping of breast cancer.
-        The package harmonizes several published nearest-centroid (NC)
-        and single-sample predictor (SSP) classifiers, supplies
-        method-specific preprocessing and robust probe-to-gene mapping,
-        and implements a cohort-aware AUTO mode that selectively
-        enables classifiers compatible with the cohort composition. A
-        local Shiny app (iBreastSubtypeR) is included for interactive
-        analyses and to support users without programming experience.
+Title: Cohort-Aware Intrinsic Molecular Subtyping of Breast Cancer
+Description: A unified interface supports intrinsic molecular subtyping
+        and research risk-of-recurrence (ROR) analyses in breast
+        cancer. It integrates published nearest-centroid methods,
+        including PAM50 implementations, with AIMS and SSPBC
+        single-sample predictors, allowing users to run individual
+        methods and compare their results. Depending on the method,
+        outputs include subtype assignments, centroid correlations and
+        research ROR scores, including ROR-S and ROR-P. Gene mapping
+        and method-specific preprocessing support RNA-seq counts and
+        appropriately processed RNA-seq, microarray and nCounter
+        expression data. A cohort-aware AUTO mode selects methods using
+        receptor annotations and subgroup sizes. A local 'Shiny'
+        application, iBreastSubtypeR, supports interactive analysis,
+        visualization and result export. These research outputs do not
+        constitute clinical Prosigna assay results.
 biocViews: RNASeq, Software, GeneExpression, Classification,
-        Preprocessing, Visualization
+        Preprocessing, Visualization, mRNAMicroarray, Transcriptomics,
+        ShinyApps
 Author: Qiao Yang [aut] (ORCID:
         <https://orcid.org/0000-0002-4098-3246>), Emmanouil G. Sifakis
         [aut, cre] (ORCID: <https://orcid.org/0000-0001-9919-4471>)
@@ -13420,15 +13427,15 @@ BugReports:
         https://github.com/JohanHartmanGroupBioteam/BreastSubtypeR/issues
 git_url: https://git.bioconductor.org/packages/BreastSubtypeR
 git_branch: RELEASE_3_24
-git_last_commit: 1cb4bf1
-git_last_commit_date: 2026-11-27
-Date/Publication: 2026-11-27
-source.ver: src/contrib/BreastSubtypeR_1.6.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/BreastSubtypeR_1.6.0.zip
+git_last_commit: b52aeba
+git_last_commit_date: 2026-11-29
+Date/Publication: 2026-11-30
+source.ver: src/contrib/BreastSubtypeR_1.6.2.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/BreastSubtypeR_1.6.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BreastSubtypeR_1.6.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BreastSubtypeR_1.6.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/BreastSubtypeR_1.6.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/BreastSubtypeR_1.6.2.tgz
 vignettes: vignettes/BreastSubtypeR/inst/doc/BreastSubtypeR.html
 vignetteTitles: BreastSubtypeR: Introduction and Workflow
 hasREADME: FALSE
@@ -13482,11 +13489,11 @@ git_last_commit: 1c48b33
 git_last_commit_date: 2026-11-27
 Date/Publication: 2026-11-29
 source.ver: src/contrib/BreedingExperiment_1.0.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/BreedingExperiment_1.0.0.zip
+win.binary.ver: bin/windows/contrib/4.6/BreedingExperiment_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BreedingExperiment_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BreedingExperiment_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/BreedingExperiment_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/BreedingExperiment_1.0.1.tgz
 vignettes:
         vignettes/BreedingExperiment/inst/doc/BreedingExperiment.html
 vignetteTitles: Breeding data and relationship matrices
@@ -14207,9 +14214,9 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/bugsigdbr_1.20.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/bugsigdbr_1.20.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/bugsigdbr_1.19.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/bugsigdbr_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/bugsigdbr_1.19.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/bugsigdbr_1.20.0.tgz
 vignettes: vignettes/bugsigdbr/inst/doc/bugsigdbr.html
 vignetteTitles: R-side access to BugSigDB
 hasREADME: FALSE
@@ -16088,7 +16095,7 @@ hasNEWS: FALSE
 hasINSTALL: TRUE
 hasLICENSE: TRUE
 Rfiles: vignettes/CBN2Path/inst/doc/CBN2Path.R
-dependencyCount: 133
+dependencyCount: 132
 
 Package: CBNplot
 Version: 1.14.0
@@ -16137,7 +16144,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CBNplot/inst/doc/CBNplot_basic_usage.R
-dependencyCount: 169
+dependencyCount: 168
 
 Package: cbpManager
 Version: 1.22.0
@@ -16381,7 +16388,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/CCPlotR/inst/doc/CCPlotR_visualisations.R
 suggestsMe: OSTA
-dependencyCount: 97
+dependencyCount: 96
 
 Package: CCPROMISE
 Version: 1.40.0
@@ -17530,7 +17537,7 @@ Rfiles: vignettes/ceRNAnetsim/inst/doc/auxiliary_commands.R,
         vignettes/ceRNAnetsim/inst/doc/basic_usage.R,
         vignettes/ceRNAnetsim/inst/doc/convenient_iteration.R,
         vignettes/ceRNAnetsim/inst/doc/mirtarbase_example.R
-dependencyCount: 68
+dependencyCount: 67
 
 Package: CeTF
 Version: 1.26.0
@@ -18357,7 +18364,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/chevreulPlot/inst/doc/chevreulPlot.R,
         vignettes/chevreulPlot/inst/doc/visualization.R
 dependsOnMe: chevreulShiny
-dependencyCount: 232
+dependencyCount: 231
 
 Package: chevreulProcess
 Version: 1.6.0
@@ -18458,7 +18465,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/chevreulShiny/inst/doc/chevreulShiny.R,
         vignettes/chevreulShiny/inst/doc/shiny_app.R
-dependencyCount: 270
+dependencyCount: 269
 
 Package: Chicago
 Version: 1.42.0
@@ -19584,10 +19591,10 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CIMICE/inst/doc/CIMICE_SHORT.R,
         vignettes/CIMICE/inst/doc/CIMICER.R
-dependencyCount: 93
+dependencyCount: 92
 
 Package: circaTime
-Version: 1.0.4
+Version: 1.0.5
 Depends: R (>= 4.4)
 Imports: graphics, S4Vectors, SummarizedExperiment, methods, stats,
         utils, withr
@@ -19596,7 +19603,7 @@ Suggests: testthat (>= 3.0.0), knitr, rmarkdown, BiocStyle, GEOquery,
         callr, pkgload
 License: Artistic-2.0
 Archs: x64
-MD5sum: 6d8c7aaf5bc157942ff8a088b6dc12e4
+MD5sum: ce0bc97402ddf647b4f00d23343c9cb5
 NeedsCompilation: no
 Title: Unified Inference of Circadian Phase from Bulk and Pseudobulk
         Transcriptomes
@@ -19624,19 +19631,19 @@ VignetteBuilder: knitr
 BugReports: https://github.com/dralperenuysal/circaTime/issues
 git_url: https://git.bioconductor.org/packages/circaTime
 git_branch: RELEASE_3_24
-git_last_commit: fae1ae7
-git_last_commit_date: 2026-11-29
-Date/Publication: 2026-11-29
-source.ver: src/contrib/circaTime_1.0.4.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/circaTime_1.0.0.zip
+git_last_commit: d9060ff
+git_last_commit_date: 2026-12-01
+Date/Publication: 2026-12-01
+source.ver: src/contrib/circaTime_1.0.5.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/circaTime_1.0.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/circaTime_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/circaTime_1.0.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/circaTime_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/circaTime_1.0.4.tgz
 vignettes: vignettes/circaTime/inst/doc/circaTime.html
 vignetteTitles: Introduction to circaTime
 hasREADME: FALSE
-hasNEWS: FALSE
+hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/circaTime/inst/doc/circaTime.R
@@ -20091,7 +20098,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/clevRvis/inst/doc/clevRvis.R
-dependencyCount: 124
+dependencyCount: 123
 
 Package: clippda
 Version: 1.64.0
@@ -22864,7 +22871,7 @@ importsMe: airpart, ASURAT, barbieQ, bettr, BindingSiteFinder, BioNERO,
         coda4microbiome, conos, DeSciDe, GAPR, GSSTDA, karyotapR,
         MetaHD, mineSweepR, missoNet, MitoHEAR, MKomics, ogrdbstats,
         Path.Analysis, PCAPAM50, pkgndep, rCISSVAE, RepeatedHighDim,
-        rKOMICS, RNAseqQC, SingleCellComplexHeatMap, spatialGE,
+        rKOMICS, RNAseqQC, scITD, SingleCellComplexHeatMap, spatialGE,
         spiralize, tidyHeatmap, TransProR, visxhclust, wilson
 suggestsMe: artMS, bambu, ClusterGVis, clustifyr, CNVRanger, Coralysis,
         demuxSNP, dittoSeq, EnrichmentBrowser, FlowSOM, gtrellis,
@@ -25106,7 +25113,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/CRISPRseek/inst/doc/CRISPRseek.R
 importsMe: GUIDEseq, multicrispr
-dependencyCount: 141
+dependencyCount: 142
 
 Package: crisprShiny
 Version: 1.10.0
@@ -33760,7 +33767,7 @@ importsMe: rifiComparative
 dependencyCount: 5
 
 Package: DuckDBArray
-Version: 1.0.1
+Version: 1.0.3
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, DelayedArray,
         SparseArray
 Imports: BiocGenerics, S4Vectors, IRanges, S4Arrays, Matrix,
@@ -33770,7 +33777,7 @@ Suggests: knitr, rmarkdown, BiocStyle, testthat, nanoparquet,
         ExperimentHub, HDF5Array, sparseMatrixStats,
         SummarizedExperiment, TileDBArray, airway
 License: MIT + file LICENSE
-MD5sum: c49fcbc6a3aca49d7df6944bd52fe2dc
+MD5sum: abb726fa93665f83664800a6d7af9d63
 NeedsCompilation: no
 Title: DuckDB-Backed DelayedArray Implementation
 Description: Provides DuckDB-backed implementations of DelayedArray and
@@ -33788,10 +33795,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBArray/issues
 git_url: https://git.bioconductor.org/packages/DuckDBArray
 git_branch: RELEASE_3_24
-git_last_commit: 65ab4ef
-git_last_commit_date: 2026-11-25
-Date/Publication: 2026-11-26
-source.ver: src/contrib/DuckDBArray_1.0.1.tar.gz
+git_last_commit: cba1ce5
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/DuckDBArray_1.0.3.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBArray_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBArray_1.0.1.tgz
@@ -33811,14 +33818,15 @@ Rfiles: vignettes/DuckDBArray/inst/doc/DuckDBArray-backend.R,
         vignettes/DuckDBArray/inst/doc/DuckDBArray.R
 
 Package: DuckDBDataFrame
-Version: 1.0.2
-Depends: R (>= 4.6.0), methods, stats, bit64, S4Vectors, IRanges
-Imports: tools, BiocGenerics, S4Arrays, SparseArray, DelayedArray,
-        Matrix, DBI, rlang, dplyr, dbplyr, duckdb, arrow, tibble
+Version: 1.0.5
+Depends: R (>= 4.6.0), methods, stats, S4Vectors, IRanges
+Imports: tools, bit64, BiocGenerics, S4Arrays, SparseArray,
+        DelayedArray, Matrix, DBI, rlang, dplyr, dbplyr, duckdb, arrow,
+        tibble
 Suggests: knitr, rmarkdown, BiocStyle, testthat, nanoarrow, nanoparquet
 License: MIT + file LICENSE
 Archs: x64
-MD5sum: bf8b7d819b9e8b7162b76f11721e0864
+MD5sum: 679dc5d287ef7e3c723199e001715786
 NeedsCompilation: no
 Title: DuckDB-Backed DataFrame and Table Structures
 Description: Provides DuckDB-backed implementations of core tabular
@@ -33837,10 +33845,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBDataFrame/issues
 git_url: https://git.bioconductor.org/packages/DuckDBDataFrame
 git_branch: RELEASE_3_24
-git_last_commit: 1d5bdf7
-git_last_commit_date: 2026-11-25
-Date/Publication: 2026-11-26
-source.ver: src/contrib/DuckDBDataFrame_1.0.2.tar.gz
+git_last_commit: 5b7285f
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/DuckDBDataFrame_1.0.5.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBDataFrame_0.99.35.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBDataFrame_1.0.2.tgz
@@ -34787,7 +34795,7 @@ importsMe: affycoretools, ATACseqQC, autonomics, AWFisher, BatchQC,
         xcore, yarn, zinbwave, emtdata, spatialLIBD, ExpHunterSuite,
         recountWorkflow, aIc, cinaR, CoreMicrobiomeR, cpam, diffwrap,
         hicream, HTSCluster, idiffomix, influential, microbial, pathdb,
-        RCPA, ssizeRNA, TransProR, TSGS, XYomics
+        RCPA, scITD, ssizeRNA, TransProR, TSGS, XYomics
 suggestsMe: ABSSeq, biobroom, ClassifyR, cqn, cydar, dcanr, dearseq,
         DEScan2, DiffBind, dittoSeq, DSS, easyreporting, EDASeq, gage,
         gCrisprTools, GenomicAlignments, GenomicRanges, GeoTcgaData,
@@ -35644,7 +35652,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/ENmix/inst/doc/ENmix.R
-dependencyCount: 163
+dependencyCount: 162
 
 Package: EnrichDO
 Version: 1.8.0
@@ -36421,7 +36429,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/EpiMix/inst/doc/Methylation_Modeling.R
 importsMe: Moonlight2R
-dependencyCount: 130
+dependencyCount: 129
 
 Package: epimutacions
 Version: 1.18.0
@@ -36686,7 +36694,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/epiregulon.extra/inst/doc/Data_visualization.R
-dependencyCount: 199
+dependencyCount: 198
 
 Package: epiRomics
 Version: 1.2.0
@@ -38503,7 +38511,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/famat/inst/doc/famat.R
-dependencyCount: 187
+dependencyCount: 186
 
 Package: Fancy
 Version: 1.0.0
@@ -38682,7 +38690,7 @@ Rfiles: vignettes/fastRanges/inst/doc/fastRanges.R
 dependencyCount: 23
 
 Package: fastreeR
-Version: 2.4.0
+Version: 2.4.1
 Depends: R (>= 4.4)
 Imports: ape, data.table, dynamicTreeCut, methods, R.utils, rJava,
         stats, stringr, utils
@@ -38690,7 +38698,7 @@ Suggests: BiocFileCache, BiocStyle, ggtree, graphics, knitr, memuse,
         rmarkdown, spelling, testthat (>= 3.0.0)
 License: GPL-3
 Archs: x64
-MD5sum: bc9fe588a49fd31eb46e9de9ca74798b
+MD5sum: 50afeb2aa8bb436f8b3a77de6f91d9fe
 NeedsCompilation: no
 Title: Phylogenetic, Distance and Other Calculations on VCF and Fasta
         Files
@@ -38710,15 +38718,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gkanogiannis/fastreeR/issues
 git_url: https://git.bioconductor.org/packages/fastreeR
 git_branch: RELEASE_3_24
-git_last_commit: 6aae34c
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/fastreeR_2.4.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/fastreeR_2.4.0.zip
+git_last_commit: b07c413
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/fastreeR_2.4.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/fastreeR_2.4.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/fastreeR_2.4.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/fastreeR_2.4.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/fastreeR_2.4.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/fastreeR_2.4.1.tgz
 vignettes: vignettes/fastreeR/inst/doc/fastreeR_vignette.html
 vignetteTitles: fastreeR
 hasREADME: FALSE
@@ -39044,7 +39052,7 @@ Rfiles: vignettes/FeatSeekR/inst/doc/FeatSeekR-vignette.R
 dependencyCount: 39
 
 Package: FELLA
-Version: 1.33.0
+Version: 1.34.0
 Depends: R (>= 3.5.0)
 Imports: methods, igraph, Matrix, KEGGREST, plyr, stats, graphics,
         utils
@@ -39053,7 +39061,7 @@ Suggests: shiny, DT, magrittr, visNetwork, knitr, BiocStyle, rmarkdown,
         GOSemSim
 License: GPL-3
 Archs: x64
-MD5sum: f1f6eab6d83f751d3deae5d6ab42f128
+MD5sum: 51b7f93983d70b66cbfe83454854f0fa
 NeedsCompilation: no
 Title: Interpretation and enrichment for metabolomics data
 Description: Enrichment of metabolomics data using KEGG entries. Given
@@ -39068,11 +39076,11 @@ Author: Sergio Picart-Armada [aut, cre], Francesc Fernandez-Albert
 Maintainer: Sergio Picart-Armada <sergi.picart@upc.edu>
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/FELLA
-git_branch: devel
-git_last_commit: 9254e7d
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/FELLA_1.33.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: 3fb68a1
+git_last_commit_date: 2026-11-23
+Date/Publication: 2026-12-01
+source.ver: src/contrib/FELLA_1.34.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/FELLA_1.34.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/FELLA_1.34.0.tgz
@@ -39324,7 +39332,7 @@ importsMe: BioNAR, CelliD, CEMiTool, clustifyr, CoGAPS, cTRAP,
         MIRit, Moonlight2R, MPAC, multiGSEA, NanoTube, nipalsMCIA,
         omicsViewer, pairedGSEA, pathlinkR, phantasus, piano, plaid,
         POMA, postNet, projectR, RegEnrich, RegionalST,
-        signatureSearch, ViSEAGO, cinaR, DTSEA, mulea
+        signatureSearch, ViSEAGO, cinaR, DTSEA, mulea, scITD
 suggestsMe: Cepo, decoupleR, escape, gatom, gCrisprTools, iSEEpathways,
         mdp, pathMED, sparrow, SpliceWiz, TaxSEA, ttgsea, craftgrn,
         easybio, easyLSEA, enrichit, futurize, genekitr, GeneNMF,
@@ -40398,7 +40406,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/flowGraph/inst/doc/flowGraph.R
-dependencyCount: 83
+dependencyCount: 77
 
 Package: flowMatch
 Version: 1.50.0
@@ -41161,7 +41169,7 @@ Rfiles: vignettes/fobitools/inst/doc/Dietary_data_annotation.R,
         vignettes/fobitools/inst/doc/food_enrichment_analysis.R,
         vignettes/fobitools/inst/doc/MW_ST000291_enrichment.R,
         vignettes/fobitools/inst/doc/MW_ST000629_enrichment.R
-dependencyCount: 124
+dependencyCount: 123
 
 Package: fourSynergy
 Version: 1.2.0
@@ -42534,7 +42542,7 @@ Rfiles: vignettes/gDNAx/inst/doc/gDNAx.R
 dependencyCount: 102
 
 Package: gDR
-Version: 1.12.1
+Version: 1.12.2
 Depends: R (>= 4.2), gDRcore (>= 1.11.29), gDRimport (>= 1.7.1),
         gDRutils (>= 1.7.1)
 Imports: BumpyMatrix, checkmate, data.table, MultiAssayExperiment, qs2,
@@ -42545,7 +42553,7 @@ Suggests: BiocStyle, futile.logger, gDRstyle (>= 1.7.1), gDRtestData
         patchwork, purrr, RColorBrewer, stringr, summarytools,
         testthat, writexl, yaml
 License: Artistic-2.0
-MD5sum: 4734d0e8bb56eeca4fb7201239170e75
+MD5sum: 01a0f54a7d910a6bf3ed3a07a2b15d14
 NeedsCompilation: no
 Title: Umbrella package for R packages in the gDR suite
 Description: Package is a part of the gDR suite. It reexports functions
@@ -42568,10 +42576,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gdrplatform/gDR/issues
 git_url: https://git.bioconductor.org/packages/gDR
 git_branch: RELEASE_3_24
-git_last_commit: 850e0d3
-git_last_commit_date: 2026-11-24
-Date/Publication: 2026-11-24
-source.ver: src/contrib/gDR_1.12.1.tar.gz
+git_last_commit: 51fc110
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/gDR_1.12.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/gDR_1.11.3.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/gDR_1.11.23.tgz
@@ -42587,7 +42595,7 @@ Rfiles: vignettes/gDR/inst/doc/gDR.R
 dependencyCount: 215
 
 Package: gDRcore
-Version: 1.12.1
+Version: 1.12.2
 Depends: R (>= 4.2)
 Imports: BumpyMatrix, BiocParallel, checkmate, drc, futile.logger,
         gDRutils (>= 1.12.1), jsonlite, MultiAssayExperiment, purrr,
@@ -42596,7 +42604,7 @@ Suggests: BiocStyle, gDRstyle (>= 1.7.1), gDRimport (>= 1.11.9),
         gDRtestData (>= 1.11.11), IRanges, knitr, pkgbuild, qs2,
         testthat, yaml
 License: Artistic-2.0
-MD5sum: 23d9e4cbcbeecc58ff0409eb119eeed4
+MD5sum: 1c84017cced84a472c089de81072af20
 NeedsCompilation: yes
 Title: Processing functions and interface to process and analyze drug
         dose-response data
@@ -42622,15 +42630,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gdrplatform/gDRcore/issues
 git_url: https://git.bioconductor.org/packages/gDRcore
 git_branch: RELEASE_3_24
-git_last_commit: bb8cf82
-git_last_commit_date: 2026-11-24
-Date/Publication: 2026-11-25
-source.ver: src/contrib/gDRcore_1.12.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/gDRcore_1.12.1.zip
+git_last_commit: d77905b
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/gDRcore_1.12.2.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/gDRcore_1.12.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/gDRcore_1.12.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/gDRcore_1.12.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/gDRcore_1.12.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/gDRcore_1.12.2.tgz
 vignettes: vignettes/gDRcore/inst/doc/custom-fitting.html,
         vignettes/gDRcore/inst/doc/gDR-annotation.html,
         vignettes/gDRcore/inst/doc/gDR-data-model.html,
@@ -43033,12 +43041,12 @@ hasLICENSE: FALSE
 Rfiles: vignettes/gdscloud/inst/doc/gdscloud.R
 
 Package: gdsfmt
-Version: 1.50.0
+Version: 1.50.1
 Depends: R (>= 2.15.0), methods
 Suggests: parallel, digest, Matrix, crayon, RUnit, knitr, markdown,
         rmarkdown, BiocGenerics
 License: LGPL-3
-MD5sum: 74ec41369526ee22f1007e0a70cc526e
+MD5sum: 6f0d745acbdaf07d4f21c8d3b45fd748
 NeedsCompilation: yes
 Title: R Interface to CoreArray Genomic Data Structure (GDS) Files
 Description: Provides a high-level R interface to CoreArray Genomic
@@ -43067,15 +43075,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/zhengxwen/gdsfmt/issues
 git_url: https://git.bioconductor.org/packages/gdsfmt
 git_branch: RELEASE_3_24
-git_last_commit: 1521648
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/gdsfmt_1.50.0.tar.gz
+git_last_commit: f49d1a2
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/gdsfmt_1.50.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/gdsfmt_1.49.9.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/gdsfmt_1.50.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/gdsfmt_1.50.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/gdsfmt_1.50.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/gdsfmt_1.50.1.tgz
 vignettes: vignettes/gdsfmt/inst/doc/gdsfmt.html
 vignetteTitles: Introduction to GDS Format
 hasREADME: FALSE
@@ -46852,7 +46860,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/ggkegg/inst/doc/usage_of_ggkegg.R
 importsMe: pathfindR
 suggestsMe: ReporterScore
-dependencyCount: 101
+dependencyCount: 100
 
 Package: ggmanh
 Version: 1.18.0
@@ -47221,13 +47229,13 @@ suggestsMe: compcodeR, CrcBiomeScreen, epiSeeker, fastreeR, syntenet,
 dependencyCount: 79
 
 Package: ggtreeDendro
-Version: 1.16.0
+Version: 1.16.1
 Depends: ggtree (>= 3.5.3)
 Imports: ggplot2, stats, tidytree, utils
-Suggests: aplot, cluster, knitr, MASS, mdendro, prettydoc, pvclust,
-        rmarkdown, testthat (>= 3.0.0), treeio, yulab.utils
+Suggests: aplot, cluster, ggdendro, knitr, MASS, mdendro, prettydoc,
+        pvclust, rmarkdown, testthat (>= 3.0.0), treeio, yulab.utils
 License: Artistic-2.0
-MD5sum: 136e584f0081bc59ceaf530fa6a6ef13
+MD5sum: 4f2db6535165657948dcc8ba33444caa
 NeedsCompilation: no
 Title: Drawing 'dendrogram' using 'ggtree'
 Description: Offers a set of 'autoplot' methods to visualize tree-like
@@ -47245,10 +47253,10 @@ Maintainer: Guangchuang Yu <guangchuangyu@gmail.com>
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/ggtreeDendro
 git_branch: RELEASE_3_24
-git_last_commit: 6cfbf3f
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/ggtreeDendro_1.16.0.tar.gz
+git_last_commit: fcbb628
+git_last_commit_date: 2026-12-01
+Date/Publication: 2026-12-01
+source.ver: src/contrib/ggtreeDendro_1.16.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/ggtreeDendro_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/ggtreeDendro_1.16.0.tgz
@@ -47508,7 +47516,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/gINTomics/inst/doc/gINTomics.R
-dependencyCount: 249
+dependencyCount: 248
 
 Package: GLAD
 Version: 2.78.0
@@ -48368,7 +48376,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/goatea/inst/doc/goatea_GUI.R,
         vignettes/goatea/inst/doc/goatea.R
-dependencyCount: 209
+dependencyCount: 208
 
 Package: GOexpress
 Version: 1.48.0
@@ -50429,7 +50437,7 @@ Rfiles: vignettes/GSRI/inst/doc/gsri.R
 dependencyCount: 63
 
 Package: GSVA
-Version: 3.0.2
+Version: 3.0.4
 Depends: R (>= 4.0.0)
 Imports: methods, stats, utils, graphics, tools, parallel,
         BiocGenerics, MatrixGenerics, S4Vectors, S4Arrays, HDF5Array,
@@ -50446,21 +50454,21 @@ Suggests: RUnit, BiocStyle, knitr, rmarkdown, limma, RColorBrewer,
         shinydashboard, data.table, plotly, future, promises,
         shinybusy, shinyjs, batchtools, foreach, doParallel, parallelly
 License: Artistic-2.0
-MD5sum: 5025b474424152aa8d623dcba688a9e6
+MD5sum: 2b9be3a7d698b6f0bcb915ac6a53a5f8
 NeedsCompilation: yes
-Title: Gene Set Variation Analysis for Microarray and RNA-Seq Data
-Description: Gene Set Variation Analysis (GSVA) is a non-parametric,
-        unsupervised method for estimating variation of gene set
-        enrichment through the samples of a expression data set. GSVA
-        performs a change in coordinate systems, transforming the data
-        from a gene by sample matrix to a gene-set by sample matrix,
-        thereby allowing the evaluation of pathway enrichment for each
-        sample. This new matrix of GSVA enrichment scores facilitates
-        applying standard analytical methods like functional
-        enrichment, survival analysis, clustering, CNV-pathway analysis
-        or cross-tissue pathway analysis, in a pathway-centric manner.
+Title: Gene Set Variation Analysis for Bulk, Single-Cell and
+        Spatially-Resolved Omics Data
+Description: Gene Set Variation Analysis (GSVA) reshapes
+        high-throughput molecular data, from bulk RNA-seq and
+        proteomics to single-cell and spatially-resolved
+        transcriptomics, by shifting the unit of analysis from
+        individual genes to pathways and cell-type programs. This
+        change converts a gene-by-sample expression matrix into a
+        pathway-by-sample activity matrix, enabling an intuitive
+        pathway-centric biological interpretation of complex omics
+        experiments across the full spectrum of biomedical research.
 biocViews: FunctionalGenomics, Microarray, RNASeq, Pathways,
-        GeneSetEnrichment, GPU
+        GeneSetEnrichment, GPU, GeneExpression
 Author: Robert Castelo [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2229-4508>), Justin Guinney [aut],
         Alexey Sergushichev [ctb], Pablo Sebastian Rodriguez [ctb],
@@ -50475,10 +50483,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/rcastelo/GSVA/issues
 git_url: https://git.bioconductor.org/packages/GSVA
 git_branch: RELEASE_3_24
-git_last_commit: dbdc2d9
-git_last_commit_date: 2026-11-29
-Date/Publication: 2026-11-29
-source.ver: src/contrib/GSVA_3.0.2.tar.gz
+git_last_commit: 389a372
+git_last_commit_date: 2026-12-01
+Date/Publication: 2026-12-01
+source.ver: src/contrib/GSVA_3.0.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/GSVA_3.0.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/GSVA_3.0.0.tgz
@@ -54142,7 +54150,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/Ibex/inst/doc/Ibex.R
-dependencyCount: 136
+dependencyCount: 134
 
 Package: ibh
 Version: 1.62.0
@@ -54906,7 +54914,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/IFAA/inst/doc/IFAA.R
-dependencyCount: 98
+dependencyCount: 99
 
 Package: igblastr
 Version: 1.4.1
@@ -55587,7 +55595,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/imcRtools/inst/doc/imcRtools.R
 importsMe: OSTA
 suggestsMe: spicyR
-dependencyCount: 183
+dependencyCount: 182
 
 Package: IMMAN
 Version: 1.34.0
@@ -58081,7 +58089,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/iSEEtree/inst/doc/iSEEtree.R,
         vignettes/iSEEtree/inst/doc/panels.R
 importsMe: miaDash
-dependencyCount: 201
+dependencyCount: 200
 
 Package: iSEEu
 Version: 1.26.0
@@ -58983,13 +58991,13 @@ Rfiles: vignettes/jazzPanda/inst/doc/jazzPanda.R
 dependencyCount: 132
 
 Package: jvecfor
-Version: 1.2.0
+Version: 1.2.1
 Depends: R (>= 4.6.0)
 Imports: BiocNeighbors, BiocParallel, Matrix, bluster, data.table,
         methods, processx
 Suggests: BiocStyle, igraph, knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL-3
-MD5sum: 0a8897472549fee7c28dda10e0baee9c
+MD5sum: 53849aef925d00aff08bbbf3d7db1c7c
 NeedsCompilation: no
 Title: Fast K-Nearest Neighbor Search for Single-Cell Analysis
 Description: Drop-in replacement for BiocNeighbors::findKNN using the
@@ -59015,10 +59023,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gkanogiannis/jvecfor/issues
 git_url: https://git.bioconductor.org/packages/jvecfor
 git_branch: RELEASE_3_24
-git_last_commit: 9095569
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/jvecfor_1.2.0.tar.gz
+git_last_commit: f26d969
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/jvecfor_1.2.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/jvecfor_1.2.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/jvecfor_1.2.0.tgz
@@ -64855,7 +64863,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/MEAT/inst/doc/MEAT.R
-dependencyCount: 180
+dependencyCount: 179
 
 Package: MEB
 Version: 1.28.0
@@ -65580,14 +65588,14 @@ Rfiles: vignettes/metabCombiner/inst/doc/metabCombiner_vignette.R
 dependencyCount: 85
 
 Package: metabinR
-Version: 2.2.0
+Version: 2.2.1
 Depends: R (>= 4.4), methods
 Imports: BiocGenerics, BiocParallel, Biostrings, checkmate, cli, rJava,
         S4Vectors, ShortRead, utils
 Suggests: BiocStyle, covr, cvms, data.table, dplyr, ggplot2, gridExtra,
         knitr, R.utils, rmarkdown, sabre, spelling, testthat (>= 3.0.0)
 License: GPL-3
-MD5sum: 09ba0ea296287399d8af529d954fb581
+MD5sum: 29a8939286f822d034487ec218b7a699
 NeedsCompilation: no
 Title: Abundance and Compositional Based Binning of Metagenomes
 Description: Provide functions for performing abundance and
@@ -65608,15 +65616,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gkanogiannis/metabinR/issues
 git_url: https://git.bioconductor.org/packages/metabinR
 git_branch: RELEASE_3_24
-git_last_commit: 849a027
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/metabinR_2.2.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/metabinR_2.2.0.zip
+git_last_commit: fd9ca68
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/metabinR_2.2.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/metabinR_2.2.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/metabinR_2.2.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/metabinR_2.2.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/metabinR_2.2.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/metabinR_2.2.1.tgz
 vignettes: vignettes/metabinR/inst/doc/metabinR_vignette.html
 vignetteTitles: metabinR
 hasREADME: FALSE
@@ -67115,7 +67123,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/methylclock/inst/doc/methylclock.R
-dependencyCount: 304
+dependencyCount: 303
 
 Package: methylGSA
 Version: 1.32.0
@@ -67369,7 +67377,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MethylMix/inst/doc/vignettes.R
 importsMe: gINTomics
-dependencyCount: 40
+dependencyCount: 39
 
 Package: methylMnM
 Version: 1.52.0
@@ -68244,7 +68252,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/miaDash/inst/doc/miaDash.R
-dependencyCount: 202
+dependencyCount: 201
 
 Package: miaSim
 Version: 1.20.0
@@ -68400,7 +68408,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/miaViz/inst/doc/miaViz.R
 importsMe: iSEEtree
 suggestsMe: HoloFoodR, MGnifyR, mia, miaSim, miaTime, OMA
-dependencyCount: 169
+dependencyCount: 168
 
 Package: MiCARA
 Version: 1.0.0
@@ -70216,7 +70224,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/mitology/inst/doc/mitology.R
-dependencyCount: 167
+dependencyCount: 166
 
 Package: mixOmics
 Version: 6.38.0
@@ -72084,7 +72092,7 @@ Rfiles: vignettes/MPRAnalyze/inst/doc/vignette.R
 dependencyCount: 46
 
 Package: MRCCC
-Version: 1.0.0
+Version: 1.0.1
 Depends: R (>= 4.6.0)
 Imports: methods, stats, utils, Rcpp, SummarizedExperiment, S4Vectors,
         GenomicRanges, IRanges, BiocParallel, ggplot2 (>= 3.4.0), withr
@@ -72093,7 +72101,7 @@ LinkingTo: Rcpp, RcppArmadillo
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown, BiocStyle,
         SingleCellExperiment, scuttle, VariantAnnotation
 License: MIT + file LICENSE
-MD5sum: ac57e68392dd4cf737aaa7f099ea7613
+MD5sum: 31da6a0387e7e93ca5266d35e4f9b83e
 NeedsCompilation: yes
 Title: Bayesian Mendelian Randomization for Causal Cell-Cell
         Communication
@@ -72126,15 +72134,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/bitansa/MRCCC/issues
 git_url: https://git.bioconductor.org/packages/MRCCC
 git_branch: RELEASE_3_24
-git_last_commit: bba60b0
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/MRCCC_1.0.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/MRCCC_1.0.0.zip
+git_last_commit: 1a3600c
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/MRCCC_1.0.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/MRCCC_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MRCCC_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MRCCC_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/MRCCC_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/MRCCC_1.0.1.tgz
 vignettes: vignettes/MRCCC/inst/doc/MRCCC.html
 vignetteTitles: Introduction to MRCCC
 hasREADME: FALSE
@@ -74478,7 +74486,7 @@ suggestsMe: BatchQC, BiocGenerics, CNVRanger, funOmics, maftools,
 dependencyCount: 45
 
 Package: MultiAssaySpatialExperiment
-Version: 1.0.0
+Version: 1.0.1
 Depends: R (>= 4.6.0), methods, MultiAssayExperiment
 Imports: tools, BiocGenerics, BiocParallel, S4Vectors, MatrixGenerics,
         SummarizedExperiment, SingleCellExperiment, SpatialExperiment,
@@ -74488,7 +74496,7 @@ Suggests: knitr, rmarkdown, BiocStyle, testthat, arrow, DropletUtils,
         SpatialFeatureExperiment, spatialdataR, duckspatial, DBI,
         spdep, zellkonverter
 License: MIT + file LICENSE
-MD5sum: ad7e8ed0446c739913b06a9c6bc1ad63
+MD5sum: 67483c04557588f7a244cdcb5fd83da7
 NeedsCompilation: no
 Title: Multi-Assay Experiment with Spatial Context
 Description: Extends MultiAssayExperiment with spatial context elements
@@ -74509,10 +74517,10 @@ BugReports:
 git_url:
         https://git.bioconductor.org/packages/MultiAssaySpatialExperiment
 git_branch: RELEASE_3_24
-git_last_commit: 96b2173
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.0.tar.gz
+git_last_commit: 3006b07
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.1.tar.gz
 win.binary.ver:
         bin/windows/contrib/4.6/MultiAssaySpatialExperiment_1.0.0.zip
 mac.binary.big-sur-x86_64.ver:
@@ -75397,7 +75405,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/multiWGCNA/inst/doc/astrocyte_map_v2.R,
         vignettes/multiWGCNA/inst/doc/autism_full_workflow.R
 suggestsMe: multiWGCNAdata
-dependencyCount: 140
+dependencyCount: 139
 
 Package: multtest
 Version: 2.70.0
@@ -76474,7 +76482,7 @@ Rfiles: vignettes/NanoStringNCTools/inst/doc/Introduction.R
 dependsOnMe: GeomxTools, GeoMxWorkflows
 importsMe: GeoDiff
 suggestsMe: NACHO
-dependencyCount: 77
+dependencyCount: 75
 
 Package: NanoTube
 Version: 1.20.0
@@ -78980,7 +78988,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/omada/inst/doc/omada-vignette.R
-dependencyCount: 139
+dependencyCount: 130
 
 Package: OmaDB
 Version: 2.30.0
@@ -81882,14 +81890,14 @@ Rfiles: vignettes/panp/inst/doc/panp.R
 dependencyCount: 12
 
 Package: panpathAudit
-Version: 1.0.0
+Version: 1.0.1
 Depends: R (>= 4.6.0)
 Imports: methods, Rcpp, S4Vectors
 LinkingTo: Rcpp
 Suggests: BiocCheck, Biostrings, BiocStyle, knitr, rmarkdown, testthat
         (>= 3.0.0)
 License: MIT + file LICENSE
-MD5sum: 92db2ff238246ec066cb47fdfd238c34
+MD5sum: 64d3ae67ebd4ddc0021beff03b830f0b
 NeedsCompilation: yes
 Title: Audit Sequence Preservation in GFA Traversals
 Description: Audits source FASTA sequences against named paths and
@@ -81911,15 +81919,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gkanogiannis/panpathAudit/issues
 git_url: https://git.bioconductor.org/packages/panpathAudit
 git_branch: RELEASE_3_24
-git_last_commit: 246c06a
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/panpathAudit_1.0.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/panpathAudit_1.0.0.zip
+git_last_commit: e4da97f
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-11-30
+source.ver: src/contrib/panpathAudit_1.0.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/panpathAudit_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/panpathAudit_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/panpathAudit_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/panpathAudit_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/panpathAudit_1.0.1.tgz
 vignettes: vignettes/panpathAudit/inst/doc/panpathAudit.html
 vignetteTitles: Auditing GFA traversals
 hasREADME: FALSE
@@ -82310,7 +82318,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/pathlinkR/inst/doc/pathlinkR.R
-dependencyCount: 177
+dependencyCount: 176
 
 Package: PathNet
 Version: 1.54.0
@@ -84591,7 +84599,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/Pigengene/inst/doc/Pigengene_inference.R
 importsMe: iNETgrate
-dependencyCount: 194
+dependencyCount: 193
 
 Package: PinPath
 Version: 1.0.0
@@ -86272,7 +86280,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/powerTCR/inst/doc/powerTCR.R
-dependencyCount: 36
+dependencyCount: 34
 
 Package: POWSC
 Version: 1.22.0
@@ -90831,11 +90839,11 @@ git_last_commit: 8b7bc4c
 git_last_commit_date: 2026-11-28
 Date/Publication: 2026-11-29
 source.ver: src/contrib/Rarr_2.2.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/Rarr_2.2.0.zip
+win.binary.ver: bin/windows/contrib/4.6/Rarr_2.2.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Rarr_2.2.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Rarr_2.2.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/Rarr_2.2.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/Rarr_2.2.1.tgz
 vignettes: vignettes/Rarr/inst/doc/design.html,
         vignettes/Rarr/inst/doc/features.html,
         vignettes/Rarr/inst/doc/Rarr.html,
@@ -92476,7 +92484,7 @@ importsMe: bioCancer, famat, gINTomics, miRSM, miRspongeR, mitology,
         Pigengene, scTensor, ExpHunterSuite
 suggestsMe: CBNplot, ChIPseeker, cola, epiSeeker, GeDi, GRaNIE, scGPS,
         scGraphVerse, XYomics
-dependencyCount: 144
+dependencyCount: 143
 
 Package: ReadqPCR
 Version: 1.60.0
@@ -98892,14 +98900,14 @@ hasLICENSE: FALSE
 Rfiles: vignettes/S4Cartographer/inst/doc/S4Cartographer.R
 
 Package: S4Vectors
-Version: 0.52.0
+Version: 0.52.1
 Depends: R (>= 4.1.0), methods, utils, stats, stats4, BiocGenerics (>=
         0.59.5)
 Suggests: IRanges, GenomicRanges, SummarizedExperiment, Matrix,
         DelayedArray, ShortRead, graph, data.table, RUnit, BiocStyle,
         knitr
 License: Artistic-2.0
-MD5sum: 2d2b7ad1f9a3d901f4d6bf9fe9148c7f
+MD5sum: 9ba196b9f3a92f8f1b5375511e2b64dd
 NeedsCompilation: yes
 Title: Foundation of vector-like and list-like containers in
         Bioconductor
@@ -98922,10 +98930,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/S4Vectors/issues
 git_url: https://git.bioconductor.org/packages/S4Vectors
 git_branch: RELEASE_3_24
-git_last_commit: 62f1fb4
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/S4Vectors_0.52.0.tar.gz
+git_last_commit: 33168d2
+git_last_commit_date: 2026-12-01
+Date/Publication: 2026-12-01
+source.ver: src/contrib/S4Vectors_0.52.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/S4Vectors_0.52.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/S4Vectors_0.52.0.tgz
@@ -102229,7 +102237,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/scLANE/inst/doc/scLANE.R
-dependencyCount: 112
+dependencyCount: 110
 
 Package: scLang
 Version: 1.2.0
@@ -102273,7 +102281,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/scLang/inst/doc/scLang.R
 importsMe: GSABenchmark, hammers
-dependencyCount: 107
+dependencyCount: 106
 
 Package: scmap
 Version: 1.36.0
@@ -102799,7 +102807,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/SCOPE/inst/doc/SCOPE_vignette.R
-dependencyCount: 113
+dependencyCount: 114
 
 Package: scoreInvHap
 Version: 1.36.0
@@ -103645,7 +103653,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/scRepertoire/inst/doc/vignette.R
 importsMe: Ibex
 suggestsMe: dandelionR, immApex, immLynx
-dependencyCount: 118
+dependencyCount: 116
 
 Package: scRNAseqApp
 Version: 1.14.0
@@ -103910,7 +103918,7 @@ Rfiles:
         vignettes/scTensor/inst/doc/scTensor_3_CCI_Simulation.R,
         vignettes/scTensor/inst/doc/scTensor_4_Reanalysis.R,
         vignettes/scTensor/inst/doc/scTensor.R
-dependencyCount: 233
+dependencyCount: 232
 
 Package: scTGIF
 Version: 1.28.0
@@ -107404,7 +107412,7 @@ hasREADME: FALSE
 hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
-suggestsMe: cola, InteractiveComplexHeatmap, simona
+suggestsMe: cola, InteractiveComplexHeatmap, simona, scITD
 dependencyCount: 93
 
 Package: sincell
@@ -110421,25 +110429,26 @@ suggestsMe: concordexR, imageFeatureTCGA, imageTCGAutils, jazzPanda,
 dependencyCount: 159
 
 Package: spatialHeatmap
-Version: 2.19.2
-Depends: R (>= 4.1.0)
-Imports: data.table, dplyr, edgeR, genefilter, ggplot2, grImport, grid,
-        gridExtra, igraph, methods, Matrix, rsvg, shiny, grDevices,
-        graphics, ggplotify, parallel, reshape2, stats,
+Version: 2.20.1
+Depends: R (>= 4.6.0)
+Imports: data.table, dplyr, edgeR, genefilter, ggplot2, grImport2,
+        grid, gridExtra, igraph, methods, Matrix, rsvg, shiny,
+        grDevices, graphics, ggplotify, parallel, reshape2, stats,
         SummarizedExperiment, SingleCellExperiment, shinydashboard,
         S4Vectors, spsComps (>= 0.3.3.0), tibble, utils, xml2
-Suggests: AnnotationDbi, av, BiocParallel, BiocFileCache, BiocGenerics,
-        BiocStyle, BiocSingular, Biobase, bluster, cachem, DESeq2,
-        dendextend, DT, dynamicTreeCut, DelayedArray, flashClust,
-        gplots, ggdendro, HDF5Array, htmltools, htmlwidgets, jsonlite,
+Suggests: AnnotationDbi, av, animation, BiocParallel, BiocFileCache,
+        BiocGenerics, BiocStyle, BiocSingular, Biobase, bluster,
+        cachem, clusterProfiler, DESeq2, dendextend, DT,
+        dynamicTreeCut, DelayedArray, enrichplot, flashClust, gplots,
+        ggdendro, HDF5Array, htmltools, htmlwidgets, jsonlite,
         kableExtra, knitr, limma, magick, memoise, ExpressionAtlas,
         GEOquery, org.Hs.eg.db, org.Mm.eg.db, org.At.tair.db,
         org.Dr.eg.db, org.Dm.eg.db, pROC, plotly, rmarkdown, rappdirs,
         RUnit, Rtsne, rhdf5, scater, scrapper, shinyWidgets, shinyjs,
-        shinyBS, sortable, Seurat, sparkline, spsUtil, uwot, UpSetR,
-        visNetwork, WGCNA, xlsx, yaml
+        shinyBS, shinydashboardPlus, sortable, Seurat, sparkline,
+        spsUtil, uwot, UpSetR, visNetwork, WGCNA, xlsx, yaml
 License: Artistic-2.0
-MD5sum: 2d0c2c65fdc92f1eac4d0c0647756a28
+MD5sum: f1d3468cbf7461e554eb5e40035907fb
 NeedsCompilation: no
 Title: spatialHeatmap: Visualizing Spatial Assays in Anatomical Images
         and Large-Scale Data Extensions
@@ -110463,15 +110472,16 @@ URL: https://spatialheatmap.org,
 VignetteBuilder: knitr
 BugReports: https://github.com/jianhaizhang/spatialHeatmap/issues
 git_url: https://git.bioconductor.org/packages/spatialHeatmap
-git_branch: devel
-git_last_commit: 9b077b1
-git_last_commit_date: 2026-05-12
-Date/Publication: 2026-05-13
-source.ver: src/contrib/spatialHeatmap_2.19.2.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: d0aacee
+git_last_commit_date: 2026-11-29
+Date/Publication: 2026-11-30
+source.ver: src/contrib/spatialHeatmap_2.20.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/spatialHeatmap_2.20.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/spatialHeatmap_2.19.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/spatialHeatmap_2.20.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/spatialHeatmap_2.19.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/spatialHeatmap_2.20.1.tgz
 vignettes: vignettes/spatialHeatmap/inst/doc/covisualize.html,
         vignettes/spatialHeatmap/inst/doc/custom_SVGs.html,
         vignettes/spatialHeatmap/inst/doc/spatialHeatmap.html
@@ -110627,6 +110637,7 @@ Depends: R (>= 4.1), DBI (>= 0.5), methods (>= 3.3), protViz (>= 0.7),
 Suggests: BiocGenerics, BiocStyle (>= 2.2), knitr (>= 1.15), rmarkdown,
         RUnit (>= 0.4)
 License: GPL-3
+Archs: x64
 MD5sum: 6cb9832bff50f6b06c7531d1001ff9b9
 NeedsCompilation: no
 Title: specL - Prepare Peptide Spectrum Matches for Use in Targeted
@@ -110720,7 +110731,6 @@ Suggests: testthat, knitr (>= 1.1.0), MsDataHub, roxygen2, BiocStyle
         (>= 2.5.19), mzR (>= 2.19.6), rhdf5 (>= 2.32.0), rmarkdown,
         vdiffr (>= 1.0.0), msentropy, patrick
 License: Artistic-2.0
-Archs: x64
 MD5sum: 4df2e5dc699ac8708dd6afb157d2f064
 NeedsCompilation: no
 Title: Spectra Infrastructure for Mass Spectrometry Data
@@ -111223,6 +111233,7 @@ Suggests: SummarizedExperiment, plotly, dplyr, SingleCellExperiment,
         spatstat.geom, spatstat.explore, SpatialDatasets, BiocStyle,
         knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL (>=2)
+Archs: x64
 MD5sum: fa81ab1764fc79a98cf613b2eafc359f
 NeedsCompilation: yes
 Title: Test Changes in the Co-Localisation of Cell Types Between Groups
@@ -111286,7 +111297,6 @@ LinkingTo: Rcpp, RcppArmadillo
 Suggests: parallel, boot, igraph, batchtools, testthat, covr, knitr,
         BiocStyle, rmarkdown, RefManageR, sessioninfo, magick
 License: GPL (>= 3)
-Archs: x64
 MD5sum: 8ee31525056d02c4946ed229f1b40f9f
 NeedsCompilation: yes
 Title: Sparse Inverse Covariance for Ecological Statistical Inference
@@ -111337,6 +111347,7 @@ Package: spikeLI
 Version: 2.74.0
 Imports: graphics, grDevices, stats, utils
 License: GPL-2
+Archs: x64
 MD5sum: 0c117775f90e2feba05b40a4df937715
 NeedsCompilation: no
 Title: Affymetrix Spike-in Langmuir Isotherm Data Analysis Tool
@@ -111434,7 +111445,6 @@ Imports: dplyr, tibble, tidyselect, stats, ggplot2, tidyr,
 Suggests: knitr, rmarkdown, cowplot, testthat (>= 3.0.0), BiocStyle,
         hexbin
 License: LGPL-3
-Archs: x64
 MD5sum: 91ed74553a16339013236c38bde43eac
 NeedsCompilation: no
 Title: Spillover Compensation in Mass Cytometry Data
@@ -111635,7 +111645,7 @@ Rfiles: vignettes/SpliceImpactR/inst/doc/SpliceImpactR.R,
 dependencyCount: 152
 
 Package: splicelogic
-Version: 1.2.0
+Version: 1.2.1
 Depends: R (>= 4.5.0), plyranges
 Imports: dplyr, magrittr, GenomicRanges, tibble, IRanges, S4Vectors,
         rlang, methods, stats
@@ -111643,7 +111653,7 @@ Suggests: knitr, rmarkdown, testthat (>= 3.0.0), readr, wiggleplotr,
         GenomicFeatures, AnnotationHub, ggplot2, AnnotationDbi,
         Seqinfo, BSgenome, Biostrings, BSgenome.Hsapiens.UCSC.hg38
 License: MIT + file LICENSE
-MD5sum: 7a262fb38f61961012395cfdee12cd3a
+MD5sum: 633f8ae6ba719e45cd9618762e9e57fe
 NeedsCompilation: no
 Title: splicelogic: differential transcripts to splice events
 Description: Translate differential transcript usage results into
@@ -111653,7 +111663,7 @@ biocViews: AlternativeSplicing, DifferentialSplicing, Transcriptomics,
 Author: Beatriz Campillo [aut, cre] (ORCID:
         <https://orcid.org/0000-0001-7323-9125>), Michael Love [aut]
         (ORCID: <https://orcid.org/0000-0001-8401-0545>), NIH NHGRI
-        [fnd], Wellcome Trust [fnd]
+        [fnd] (grant: R01HG009937), Wellcome Trust [fnd]
 Maintainer: Beatriz Campillo <beatrizcampillo29@gmail.com>
 URL: https://github.com/thelovelab/splicelogic,
         https://thelovelab.github.io/splicelogic
@@ -111661,10 +111671,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/thelovelab/splicelogic/issues
 git_url: https://git.bioconductor.org/packages/splicelogic
 git_branch: RELEASE_3_24
-git_last_commit: 70eacff
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/splicelogic_1.2.0.tar.gz
+git_last_commit: 074de47
+git_last_commit_date: 2026-11-30
+Date/Publication: 2026-12-01
+source.ver: src/contrib/splicelogic_1.2.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/splicelogic_1.2.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/splicelogic_1.2.0.tgz
@@ -112814,7 +112824,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/sSNAPPY/inst/doc/sSNAPPY.R
-dependencyCount: 105
+dependencyCount: 104
 
 Package: ssPATHS
 Version: 1.28.0
@@ -112854,7 +112864,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/ssPATHS/inst/doc/ssPATHS.R
-dependencyCount: 129
+dependencyCount: 117
 
 Package: ssrch
 Version: 1.30.0
@@ -114649,7 +114659,7 @@ importsMe: ASSIGN, ballgown, BatChef, BatchQC, BERT, BioNERO, bnbc,
         PAA, pairedGSEA, POMA, proBatch, PROPS, qsmooth, qsvaR,
         RFGeneRank, SEtools, singleCellTK, DeSousa2013,
         ExpressionNormalizationWorkflow, causalBatch, cinaR,
-        oncoPredict, seqgendiff, TransProR
+        oncoPredict, scITD, seqgendiff, TransProR
 suggestsMe: compcodeR, GSVA, Harman, iasva, randRotation, RnBeads, scp,
         SomaticSignatures, TBSignatureProfiler, TCGAbiolinks, tidybulk,
         curatedBladderData, curatedCRCData, curatedOvarianData,
@@ -123087,7 +123097,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/vissE/inst/doc/vissE.R
 suggestsMe: msigdb
-dependencyCount: 139
+dependencyCount: 138
 
 Package: VISTA
 Version: 1.2.0
@@ -126750,7 +126760,7 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 185
+dependencyCount: 180
 
 Package: rqubic
 Version: 1.60.0

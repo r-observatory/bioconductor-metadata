@@ -46,6 +46,7 @@ CardinalWorkflows#source#propagate: UNNEEDED, same version is already published
 ccdata#source#propagate: UNNEEDED, same version is already published
 CCl4#source#propagate: UNNEEDED, same version is already published
 celarefData#source#propagate: UNNEEDED, same version is already published
+celldex#source#propagate: YES
 CellMapperData#source#propagate: UNNEEDED, same version is already published
 cfToolsData#source#propagate: UNNEEDED, same version is already published
 ChAMPdata#source#propagate: UNNEEDED, same version is already published
@@ -156,7 +157,6 @@ GSE13015#source#propagate: UNNEEDED, same version is already published
 GSE142512#source#propagate: UNNEEDED, same version is already published
 GSE159526#source#propagate: UNNEEDED, same version is already published
 GSE280465#source#propagate: UNNEEDED, same version is already published
-GSE62944#source#propagate: UNNEEDED, same version is already published
 GSVAdata#source#propagate: UNNEEDED, same version is already published
 GWASdata#source#propagate: UNNEEDED, same version is already published
 h5vcData#source#propagate: UNNEEDED, same version is already published
@@ -191,6 +191,7 @@ HMP16SData#source#propagate: UNNEEDED, same version is already published
 HSMMSingleCell#source#propagate: UNNEEDED, same version is already published
 HumanAffyData#source#propagate: UNNEEDED, same version is already published
 humanHippocampus2024#source#propagate: UNNEEDED, same version is already published
+HumanRetinaLRSData#source#propagate: YES
 humanStemCell#source#propagate: UNNEEDED, same version is already published
 HuMMANet#source#propagate: UNNEEDED, same version is already published
 IHWpaper#source#propagate: UNNEEDED, same version is already published
@@ -339,6 +340,7 @@ scATAC.Explorer#source#propagate: UNNEEDED, same version is already published
 SCLCBam#source#propagate: UNNEEDED, same version is already published
 scMultiome#source#propagate: UNNEEDED, same version is already published
 scpdata#source#propagate: UNNEEDED, same version is already published
+scRNAseq#source#propagate: YES
 scTHI.data#source#propagate: UNNEEDED, same version is already published
 seq2pathway.data#source#propagate: UNNEEDED, same version is already published
 seqc#source#propagate: UNNEEDED, same version is already published
@@ -370,7 +372,6 @@ SubcellularSpatialData#source#propagate: UNNEEDED, same version is already publi
 SVM2CRMdata#source#propagate: UNNEEDED, same version is already published
 systemPipeRdata#source#propagate: UNNEEDED, same version is already published
 TabulaMurisData#source#propagate: UNNEEDED, same version is already published
-TabulaMurisSenisData#source#propagate: UNNEEDED, same version is already published
 TargetScoreData#source#propagate: UNNEEDED, same version is already published
 TargetSearchData#source#propagate: UNNEEDED, same version is already published
 tartare#source#propagate: UNNEEDED, same version is already published
@@ -382,6 +383,7 @@ TCGAMethylation450k#source#propagate: UNNEEDED, same version is already publishe
 TCGAWorkflowData#source#propagate: UNNEEDED, same version is already published
 TENET.ExperimentHub#source#propagate: UNNEEDED, same version is already published
 TENxBUSData#source#propagate: UNNEEDED, same version is already published
+TENxPBMCData#source#propagate: UNNEEDED, same version is already published
 TENxVisiumData#source#propagate: UNNEEDED, same version is already published
 TENxXeniumData#source#propagate: UNNEEDED, same version is already published
 timecoursedata#source#propagate: UNNEEDED, same version is already published

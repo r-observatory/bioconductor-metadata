@@ -303,7 +303,7 @@ aroma.light#nebbiolo1#buildsrc: OK
 aroma.light#nebbiolo1#checksrc: OK
 ArrayExpress#nebbiolo1#install: OK
 ArrayExpress#nebbiolo1#buildsrc: OK
-ArrayExpress#nebbiolo1#checksrc: OK
+ArrayExpress#nebbiolo1#checksrc: ERROR
 arrayMvout#nebbiolo1#install: OK
 arrayMvout#nebbiolo1#buildsrc: OK
 arrayMvout#nebbiolo1#checksrc: OK
@@ -513,7 +513,7 @@ bcSeq#nebbiolo1#buildsrc: ERROR
 bcSeq#nebbiolo1#checksrc: skipped
 beachmat#nebbiolo1#install: OK
 beachmat#nebbiolo1#buildsrc: OK
-beachmat#nebbiolo1#checksrc: OK
+beachmat#nebbiolo1#checksrc: WARNINGS
 beachmat.hdf5#nebbiolo1#install: OK
 beachmat.hdf5#nebbiolo1#buildsrc: OK
 beachmat.hdf5#nebbiolo1#checksrc: OK
@@ -621,7 +621,7 @@ BiocFHIR#nebbiolo1#buildsrc: OK
 BiocFHIR#nebbiolo1#checksrc: OK
 BiocFileCache#nebbiolo1#install: OK
 BiocFileCache#nebbiolo1#buildsrc: OK
-BiocFileCache#nebbiolo1#checksrc: ERROR
+BiocFileCache#nebbiolo1#checksrc: OK
 BiocGenerics#nebbiolo1#install: OK
 BiocGenerics#nebbiolo1#buildsrc: OK
 BiocGenerics#nebbiolo1#checksrc: WARNINGS
@@ -744,7 +744,7 @@ blacksheepr#nebbiolo1#buildsrc: OK
 blacksheepr#nebbiolo1#checksrc: OK
 blase#nebbiolo1#install: OK
 blase#nebbiolo1#buildsrc: OK
-blase#nebbiolo1#checksrc: OK
+blase#nebbiolo1#checksrc: WARNINGS
 blima#nebbiolo1#install: OK
 blima#nebbiolo1#buildsrc: OK
 blima#nebbiolo1#checksrc: OK
@@ -836,8 +836,8 @@ BUScorrect#nebbiolo1#install: OK
 BUScorrect#nebbiolo1#buildsrc: OK
 BUScorrect#nebbiolo1#checksrc: OK
 BUSpaRse#nebbiolo1#install: OK
-BUSpaRse#nebbiolo1#buildsrc: ERROR
-BUSpaRse#nebbiolo1#checksrc: skipped
+BUSpaRse#nebbiolo1#buildsrc: OK
+BUSpaRse#nebbiolo1#checksrc: ERROR
 BUSseq#nebbiolo1#install: OK
 BUSseq#nebbiolo1#buildsrc: OK
 BUSseq#nebbiolo1#checksrc: OK
@@ -987,7 +987,7 @@ cellmigRation#nebbiolo1#buildsrc: OK
 cellmigRation#nebbiolo1#checksrc: OK
 CellMixS#nebbiolo1#install: OK
 CellMixS#nebbiolo1#buildsrc: OK
-CellMixS#nebbiolo1#checksrc: OK
+CellMixS#nebbiolo1#checksrc: WARNINGS
 cellNexus#nebbiolo1#install: OK
 cellNexus#nebbiolo1#buildsrc: OK
 cellNexus#nebbiolo1#checksrc: OK
@@ -1242,7 +1242,7 @@ ClustIRR#nebbiolo1#buildsrc: OK
 ClustIRR#nebbiolo1#checksrc: OK
 clustSIGNAL#nebbiolo1#install: OK
 clustSIGNAL#nebbiolo1#buildsrc: OK
-clustSIGNAL#nebbiolo1#checksrc: OK
+clustSIGNAL#nebbiolo1#checksrc: WARNINGS
 CMA#nebbiolo1#install: OK
 CMA#nebbiolo1#buildsrc: OK
 CMA#nebbiolo1#checksrc: OK
@@ -1430,8 +1430,8 @@ corral#nebbiolo1#install: OK
 corral#nebbiolo1#buildsrc: OK
 corral#nebbiolo1#checksrc: OK
 coseq#nebbiolo1#install: OK
-coseq#nebbiolo1#buildsrc: OK
-coseq#nebbiolo1#checksrc: ERROR
+coseq#nebbiolo1#buildsrc: ERROR
+coseq#nebbiolo1#checksrc: skipped
 CoSIA#nebbiolo1#install: OK
 CoSIA#nebbiolo1#buildsrc: OK
 CoSIA#nebbiolo1#checksrc: OK
@@ -1641,7 +1641,7 @@ Damsel#nebbiolo1#buildsrc: ERROR
 Damsel#nebbiolo1#checksrc: skipped
 dandelionR#nebbiolo1#install: OK
 dandelionR#nebbiolo1#buildsrc: OK
-dandelionR#nebbiolo1#checksrc: OK
+dandelionR#nebbiolo1#checksrc: WARNINGS
 DAPAR#nebbiolo1#install: OK
 DAPAR#nebbiolo1#buildsrc: OK
 DAPAR#nebbiolo1#checksrc: OK
@@ -1659,7 +1659,7 @@ DAssemble#nebbiolo1#buildsrc: OK
 DAssemble#nebbiolo1#checksrc: OK
 daVis#nebbiolo1#install: OK
 daVis#nebbiolo1#buildsrc: OK
-daVis#nebbiolo1#checksrc: ERROR
+daVis#nebbiolo1#checksrc: OK
 dbSequence#nebbiolo1#install: OK
 dbSequence#nebbiolo1#buildsrc: OK
 dbSequence#nebbiolo1#checksrc: OK
@@ -1680,7 +1680,7 @@ ddPCRclust#nebbiolo1#buildsrc: OK
 ddPCRclust#nebbiolo1#checksrc: OK
 dearseq#nebbiolo1#install: OK
 dearseq#nebbiolo1#buildsrc: OK
-dearseq#nebbiolo1#checksrc: ERROR
+dearseq#nebbiolo1#checksrc: OK
 debrowser#nebbiolo1#install: OK
 debrowser#nebbiolo1#buildsrc: OK
 debrowser#nebbiolo1#checksrc: OK
@@ -2210,8 +2210,8 @@ epivizrData#nebbiolo1#install: OK
 epivizrData#nebbiolo1#buildsrc: OK
 epivizrData#nebbiolo1#checksrc: OK
 epivizrServer#nebbiolo1#install: OK
-epivizrServer#nebbiolo1#buildsrc: OK
-epivizrServer#nebbiolo1#checksrc: WARNINGS
+epivizrServer#nebbiolo1#buildsrc: ERROR
+epivizrServer#nebbiolo1#checksrc: skipped
 epivizrStandalone#nebbiolo1#install: OK
 epivizrStandalone#nebbiolo1#buildsrc: OK
 epivizrStandalone#nebbiolo1#checksrc: WARNINGS
@@ -2808,7 +2808,7 @@ GGPA#nebbiolo1#buildsrc: OK
 GGPA#nebbiolo1#checksrc: OK
 ggsc#nebbiolo1#install: OK
 ggsc#nebbiolo1#buildsrc: OK
-ggsc#nebbiolo1#checksrc: OK
+ggsc#nebbiolo1#checksrc: WARNINGS
 ggseqalign#nebbiolo1#install: OK
 ggseqalign#nebbiolo1#buildsrc: OK
 ggseqalign#nebbiolo1#checksrc: OK
@@ -2958,7 +2958,7 @@ GraphExperiment#nebbiolo1#buildsrc: OK
 GraphExperiment#nebbiolo1#checksrc: OK
 graphite#nebbiolo1#install: OK
 graphite#nebbiolo1#buildsrc: OK
-graphite#nebbiolo1#checksrc: OK
+graphite#nebbiolo1#checksrc: ERROR
 grayleafspotr#nebbiolo1#install: OK
 grayleafspotr#nebbiolo1#buildsrc: OK
 grayleafspotr#nebbiolo1#checksrc: OK
@@ -3070,6 +3070,9 @@ Harman#nebbiolo1#checksrc: OK
 HarmonizR#nebbiolo1#install: OK
 HarmonizR#nebbiolo1#buildsrc: OK
 HarmonizR#nebbiolo1#checksrc: OK
+hcocena#nebbiolo1#install: OK
+hcocena#nebbiolo1#buildsrc: OK
+hcocena#nebbiolo1#checksrc: ERROR
 HDF5Array#nebbiolo1#install: OK
 HDF5Array#nebbiolo1#buildsrc: OK
 HDF5Array#nebbiolo1#checksrc: OK
@@ -3342,7 +3345,7 @@ imcRtools#nebbiolo1#buildsrc: OK
 imcRtools#nebbiolo1#checksrc: OK
 IMMAN#nebbiolo1#install: OK
 IMMAN#nebbiolo1#buildsrc: OK
-IMMAN#nebbiolo1#checksrc: ERROR
+IMMAN#nebbiolo1#checksrc: OK
 immApex#nebbiolo1#install: OK
 immApex#nebbiolo1#buildsrc: OK
 immApex#nebbiolo1#checksrc: OK
@@ -3447,13 +3450,13 @@ iscream#nebbiolo1#buildsrc: OK
 iscream#nebbiolo1#checksrc: OK
 iSEE#nebbiolo1#install: OK
 iSEE#nebbiolo1#buildsrc: OK
-iSEE#nebbiolo1#checksrc: OK
+iSEE#nebbiolo1#checksrc: WARNINGS
 iSEEde#nebbiolo1#install: OK
 iSEEde#nebbiolo1#buildsrc: OK
 iSEEde#nebbiolo1#checksrc: OK
 iSEEfier#nebbiolo1#install: OK
 iSEEfier#nebbiolo1#buildsrc: OK
-iSEEfier#nebbiolo1#checksrc: OK
+iSEEfier#nebbiolo1#checksrc: WARNINGS
 iSEEhex#nebbiolo1#install: OK
 iSEEhex#nebbiolo1#buildsrc: OK
 iSEEhex#nebbiolo1#checksrc: WARNINGS
@@ -3462,7 +3465,7 @@ iSEEhub#nebbiolo1#buildsrc: OK
 iSEEhub#nebbiolo1#checksrc: OK
 iSEEid#nebbiolo1#install: OK
 iSEEid#nebbiolo1#buildsrc: OK
-iSEEid#nebbiolo1#checksrc: OK
+iSEEid#nebbiolo1#checksrc: WARNINGS
 iSEEindex#nebbiolo1#install: OK
 iSEEindex#nebbiolo1#buildsrc: OK
 iSEEindex#nebbiolo1#checksrc: OK
@@ -3471,7 +3474,7 @@ iSEEpathways#nebbiolo1#buildsrc: OK
 iSEEpathways#nebbiolo1#checksrc: OK
 iSEEtree#nebbiolo1#install: OK
 iSEEtree#nebbiolo1#buildsrc: OK
-iSEEtree#nebbiolo1#checksrc: OK
+iSEEtree#nebbiolo1#checksrc: WARNINGS
 iSEEu#nebbiolo1#install: OK
 iSEEu#nebbiolo1#buildsrc: OK
 iSEEu#nebbiolo1#checksrc: WARNINGS
@@ -3900,7 +3903,7 @@ MEAT#nebbiolo1#buildsrc: OK
 MEAT#nebbiolo1#checksrc: WARNINGS
 MEB#nebbiolo1#install: OK
 MEB#nebbiolo1#buildsrc: OK
-MEB#nebbiolo1#checksrc: OK
+MEB#nebbiolo1#checksrc: WARNINGS
 MEDIPS#nebbiolo1#install: OK
 MEDIPS#nebbiolo1#buildsrc: OK
 MEDIPS#nebbiolo1#checksrc: OK
@@ -4107,7 +4110,7 @@ mgsa#nebbiolo1#buildsrc: OK
 mgsa#nebbiolo1#checksrc: ERROR
 mia#nebbiolo1#install: OK
 mia#nebbiolo1#buildsrc: OK
-mia#nebbiolo1#checksrc: OK
+mia#nebbiolo1#checksrc: WARNINGS
 miaDash#nebbiolo1#install: OK
 miaDash#nebbiolo1#buildsrc: OK
 miaDash#nebbiolo1#checksrc: OK
@@ -4119,7 +4122,7 @@ miaTime#nebbiolo1#buildsrc: OK
 miaTime#nebbiolo1#checksrc: WARNINGS
 miaViz#nebbiolo1#install: OK
 miaViz#nebbiolo1#buildsrc: OK
-miaViz#nebbiolo1#checksrc: OK
+miaViz#nebbiolo1#checksrc: WARNINGS
 MiCARA#nebbiolo1#install: OK
 MiCARA#nebbiolo1#buildsrc: OK
 MiCARA#nebbiolo1#checksrc: OK
@@ -4362,7 +4365,7 @@ MsBackendMassIVE#nebbiolo1#buildsrc: OK
 MsBackendMassIVE#nebbiolo1#checksrc: OK
 MsBackendMetaboLights#nebbiolo1#install: OK
 MsBackendMetaboLights#nebbiolo1#buildsrc: OK
-MsBackendMetaboLights#nebbiolo1#checksrc: OK
+MsBackendMetaboLights#nebbiolo1#checksrc: ERROR
 MsBackendMetabolomicsWorkbench#nebbiolo1#install: OK
 MsBackendMetabolomicsWorkbench#nebbiolo1#buildsrc: ERROR
 MsBackendMetabolomicsWorkbench#nebbiolo1#checksrc: skipped
@@ -4976,8 +4979,8 @@ PCAN#nebbiolo1#install: OK
 PCAN#nebbiolo1#buildsrc: OK
 PCAN#nebbiolo1#checksrc: OK
 PCAtools#nebbiolo1#install: OK
-PCAtools#nebbiolo1#buildsrc: ERROR
-PCAtools#nebbiolo1#checksrc: skipped
+PCAtools#nebbiolo1#buildsrc: OK
+PCAtools#nebbiolo1#checksrc: OK
 PDATK#nebbiolo1#install: OK
 PDATK#nebbiolo1#buildsrc: OK
 PDATK#nebbiolo1#checksrc: WARNINGS
@@ -5871,7 +5874,7 @@ RProtoBufLib#nebbiolo1#buildsrc: OK
 RProtoBufLib#nebbiolo1#checksrc: WARNINGS
 rpx#nebbiolo1#install: OK
 rpx#nebbiolo1#buildsrc: OK
-rpx#nebbiolo1#checksrc: OK
+rpx#nebbiolo1#checksrc: ERROR
 Rqc#nebbiolo1#install: OK
 Rqc#nebbiolo1#buildsrc: OK
 Rqc#nebbiolo1#checksrc: OK
@@ -6090,7 +6093,7 @@ scDataviz#nebbiolo1#buildsrc: OK
 scDataviz#nebbiolo1#checksrc: OK
 scDblFinder#nebbiolo1#install: OK
 scDblFinder#nebbiolo1#buildsrc: OK
-scDblFinder#nebbiolo1#checksrc: OK
+scDblFinder#nebbiolo1#checksrc: WARNINGS
 scDD#nebbiolo1#install: OK
 scDD#nebbiolo1#buildsrc: OK
 scDD#nebbiolo1#checksrc: OK
@@ -6105,7 +6108,7 @@ scDesign3#nebbiolo1#buildsrc: OK
 scDesign3#nebbiolo1#checksrc: OK
 scDiagnostics#nebbiolo1#install: OK
 scDiagnostics#nebbiolo1#buildsrc: OK
-scDiagnostics#nebbiolo1#checksrc: OK
+scDiagnostics#nebbiolo1#checksrc: WARNINGS
 scDotPlot#nebbiolo1#install: OK
 scDotPlot#nebbiolo1#buildsrc: OK
 scDotPlot#nebbiolo1#checksrc: OK
@@ -6207,16 +6210,16 @@ scPipe#nebbiolo1#buildsrc: OK
 scPipe#nebbiolo1#checksrc: OK
 scProkaR#nebbiolo1#install: OK
 scProkaR#nebbiolo1#buildsrc: OK
-scProkaR#nebbiolo1#checksrc: OK
+scProkaR#nebbiolo1#checksrc: ERROR
 scQTLtools#nebbiolo1#install: OK
 scQTLtools#nebbiolo1#buildsrc: OK
 scQTLtools#nebbiolo1#checksrc: OK
 scran#nebbiolo1#install: OK
 scran#nebbiolo1#buildsrc: OK
 scran#nebbiolo1#checksrc: ERROR
-scrapper#nebbiolo1#install: OK
-scrapper#nebbiolo1#buildsrc: OK
-scrapper#nebbiolo1#checksrc: WARNINGS
+scrapper#nebbiolo1#install: ERROR
+scrapper#nebbiolo1#buildsrc: ERROR
+scrapper#nebbiolo1#checksrc: skipped
 scReClassify#nebbiolo1#install: OK
 scReClassify#nebbiolo1#buildsrc: OK
 scReClassify#nebbiolo1#checksrc: OK
@@ -6390,7 +6393,7 @@ ShortRead#nebbiolo1#buildsrc: OK
 ShortRead#nebbiolo1#checksrc: WARNINGS
 SIAMCAT#nebbiolo1#install: OK
 SIAMCAT#nebbiolo1#buildsrc: OK
-SIAMCAT#nebbiolo1#checksrc: OK
+SIAMCAT#nebbiolo1#checksrc: ERROR
 SICtools#nebbiolo1#install: OK
 SICtools#nebbiolo1#buildsrc: OK
 SICtools#nebbiolo1#checksrc: WARNINGS
@@ -6453,7 +6456,7 @@ simona#nebbiolo1#buildsrc: OK
 simona#nebbiolo1#checksrc: OK
 simPIC#nebbiolo1#install: OK
 simPIC#nebbiolo1#buildsrc: OK
-simPIC#nebbiolo1#checksrc: OK
+simPIC#nebbiolo1#checksrc: WARNINGS
 simpleSeg#nebbiolo1#install: OK
 simpleSeg#nebbiolo1#buildsrc: OK
 simpleSeg#nebbiolo1#checksrc: OK
@@ -6477,7 +6480,7 @@ SingleCellSignalR#nebbiolo1#buildsrc: OK
 SingleCellSignalR#nebbiolo1#checksrc: OK
 singleCellTK#nebbiolo1#install: OK
 singleCellTK#nebbiolo1#buildsrc: OK
-singleCellTK#nebbiolo1#checksrc: OK
+singleCellTK#nebbiolo1#checksrc: WARNINGS
 SingleMoleculeFootprinting#nebbiolo1#install: ERROR
 SingleMoleculeFootprinting#nebbiolo1#buildsrc: ERROR
 SingleMoleculeFootprinting#nebbiolo1#checksrc: skipped
@@ -6705,7 +6708,7 @@ spillR#nebbiolo1#buildsrc: OK
 spillR#nebbiolo1#checksrc: OK
 spiSEE#nebbiolo1#install: OK
 spiSEE#nebbiolo1#buildsrc: OK
-spiSEE#nebbiolo1#checksrc: OK
+spiSEE#nebbiolo1#checksrc: WARNINGS
 spkTools#nebbiolo1#install: OK
 spkTools#nebbiolo1#buildsrc: OK
 spkTools#nebbiolo1#checksrc: OK
@@ -6807,7 +6810,7 @@ stageR#nebbiolo1#buildsrc: ERROR
 stageR#nebbiolo1#checksrc: skipped
 standR#nebbiolo1#install: OK
 standR#nebbiolo1#buildsrc: OK
-standR#nebbiolo1#checksrc: OK
+standR#nebbiolo1#checksrc: WARNINGS
 staRgate#nebbiolo1#install: OK
 staRgate#nebbiolo1#buildsrc: ERROR
 staRgate#nebbiolo1#checksrc: skipped
@@ -6996,7 +6999,7 @@ TDbasedUFEadv#nebbiolo1#buildsrc: OK
 TDbasedUFEadv#nebbiolo1#checksrc: OK
 TEKRABber#nebbiolo1#install: OK
 TEKRABber#nebbiolo1#buildsrc: OK
-TEKRABber#nebbiolo1#checksrc: ERROR
+TEKRABber#nebbiolo1#checksrc: OK
 TENET#nebbiolo1#install: OK
 TENET#nebbiolo1#buildsrc: OK
 TENET#nebbiolo1#checksrc: OK
@@ -7281,7 +7284,7 @@ tximport#nebbiolo1#buildsrc: OK
 tximport#nebbiolo1#checksrc: OK
 UCell#nebbiolo1#install: OK
 UCell#nebbiolo1#buildsrc: OK
-UCell#nebbiolo1#checksrc: OK
+UCell#nebbiolo1#checksrc: WARNINGS
 UCSC.utils#nebbiolo1#install: OK
 UCSC.utils#nebbiolo1#buildsrc: OK
 UCSC.utils#nebbiolo1#checksrc: OK
@@ -7395,7 +7398,7 @@ vmrseq#nebbiolo1#buildsrc: OK
 vmrseq#nebbiolo1#checksrc: OK
 Voyager#nebbiolo1#install: OK
 Voyager#nebbiolo1#buildsrc: OK
-Voyager#nebbiolo1#checksrc: OK
+Voyager#nebbiolo1#checksrc: WARNINGS
 VplotR#nebbiolo1#install: OK
 VplotR#nebbiolo1#buildsrc: OK
 VplotR#nebbiolo1#checksrc: OK

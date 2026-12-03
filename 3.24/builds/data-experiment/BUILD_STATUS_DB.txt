@@ -146,8 +146,8 @@ celarefData#nebbiolo2#install: OK
 celarefData#nebbiolo2#buildsrc: OK
 celarefData#nebbiolo2#checksrc: OK
 celldex#nebbiolo2#install: OK
-celldex#nebbiolo2#buildsrc: ERROR
-celldex#nebbiolo2#checksrc: skipped
+celldex#nebbiolo2#buildsrc: OK
+celldex#nebbiolo2#checksrc: OK
 CellMapperData#nebbiolo2#install: OK
 CellMapperData#nebbiolo2#buildsrc: OK
 CellMapperData#nebbiolo2#checksrc: OK
@@ -459,7 +459,7 @@ genomationData#nebbiolo2#buildsrc: OK
 genomationData#nebbiolo2#checksrc: OK
 GenomicDistributionsData#nebbiolo2#install: OK
 GenomicDistributionsData#nebbiolo2#buildsrc: OK
-GenomicDistributionsData#nebbiolo2#checksrc: OK
+GenomicDistributionsData#nebbiolo2#checksrc: WARNINGS
 GeuvadisTranscriptExpr#nebbiolo2#install: OK
 GeuvadisTranscriptExpr#nebbiolo2#buildsrc: OK
 GeuvadisTranscriptExpr#nebbiolo2#checksrc: OK
@@ -495,7 +495,7 @@ GSE280465#nebbiolo2#buildsrc: OK
 GSE280465#nebbiolo2#checksrc: OK
 GSE62944#nebbiolo2#install: OK
 GSE62944#nebbiolo2#buildsrc: OK
-GSE62944#nebbiolo2#checksrc: OK
+GSE62944#nebbiolo2#checksrc: ERROR
 GSVAdata#nebbiolo2#install: OK
 GSVAdata#nebbiolo2#buildsrc: OK
 GSVAdata#nebbiolo2#checksrc: OK
@@ -609,7 +609,7 @@ humanHippocampus2024#nebbiolo2#buildsrc: OK
 humanHippocampus2024#nebbiolo2#checksrc: OK
 HumanRetinaLRSData#nebbiolo2#install: OK
 HumanRetinaLRSData#nebbiolo2#buildsrc: OK
-HumanRetinaLRSData#nebbiolo2#checksrc: ERROR
+HumanRetinaLRSData#nebbiolo2#checksrc: OK
 humanStemCell#nebbiolo2#install: OK
 humanStemCell#nebbiolo2#buildsrc: OK
 humanStemCell#nebbiolo2#checksrc: WARNINGS
@@ -1091,8 +1091,8 @@ scpdata#nebbiolo2#install: OK
 scpdata#nebbiolo2#buildsrc: OK
 scpdata#nebbiolo2#checksrc: OK
 scRNAseq#nebbiolo2#install: OK
-scRNAseq#nebbiolo2#buildsrc: ERROR
-scRNAseq#nebbiolo2#checksrc: skipped
+scRNAseq#nebbiolo2#buildsrc: OK
+scRNAseq#nebbiolo2#checksrc: OK
 scTHI.data#nebbiolo2#install: OK
 scTHI.data#nebbiolo2#buildsrc: OK
 scTHI.data#nebbiolo2#checksrc: OK
@@ -1194,7 +1194,7 @@ TabulaMurisData#nebbiolo2#buildsrc: OK
 TabulaMurisData#nebbiolo2#checksrc: OK
 TabulaMurisSenisData#nebbiolo2#install: OK
 TabulaMurisSenisData#nebbiolo2#buildsrc: OK
-TabulaMurisSenisData#nebbiolo2#checksrc: OK
+TabulaMurisSenisData#nebbiolo2#checksrc: ERROR
 TargetScoreData#nebbiolo2#install: OK
 TargetScoreData#nebbiolo2#buildsrc: OK
 TargetScoreData#nebbiolo2#checksrc: OK
@@ -1233,7 +1233,7 @@ TENxBUSData#nebbiolo2#buildsrc: OK
 TENxBUSData#nebbiolo2#checksrc: OK
 TENxPBMCData#nebbiolo2#install: OK
 TENxPBMCData#nebbiolo2#buildsrc: OK
-TENxPBMCData#nebbiolo2#checksrc: ERROR
+TENxPBMCData#nebbiolo2#checksrc: OK
 TENxVisiumData#nebbiolo2#install: OK
 TENxVisiumData#nebbiolo2#buildsrc: OK
 TENxVisiumData#nebbiolo2#checksrc: OK
