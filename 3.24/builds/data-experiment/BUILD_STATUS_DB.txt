@@ -279,7 +279,7 @@ davidTiling#nebbiolo2#buildsrc: OK
 davidTiling#nebbiolo2#checksrc: WARNINGS
 depmap#nebbiolo2#install: OK
 depmap#nebbiolo2#buildsrc: OK
-depmap#nebbiolo2#checksrc: OK
+depmap#nebbiolo2#checksrc: ERROR
 derfinderData#nebbiolo2#install: OK
 derfinderData#nebbiolo2#buildsrc: OK
 derfinderData#nebbiolo2#checksrc: OK
@@ -459,7 +459,7 @@ genomationData#nebbiolo2#buildsrc: OK
 genomationData#nebbiolo2#checksrc: OK
 GenomicDistributionsData#nebbiolo2#install: OK
 GenomicDistributionsData#nebbiolo2#buildsrc: OK
-GenomicDistributionsData#nebbiolo2#checksrc: WARNINGS
+GenomicDistributionsData#nebbiolo2#checksrc: OK
 GeuvadisTranscriptExpr#nebbiolo2#install: OK
 GeuvadisTranscriptExpr#nebbiolo2#buildsrc: OK
 GeuvadisTranscriptExpr#nebbiolo2#checksrc: OK
@@ -495,7 +495,7 @@ GSE280465#nebbiolo2#buildsrc: OK
 GSE280465#nebbiolo2#checksrc: OK
 GSE62944#nebbiolo2#install: OK
 GSE62944#nebbiolo2#buildsrc: OK
-GSE62944#nebbiolo2#checksrc: ERROR
+GSE62944#nebbiolo2#checksrc: OK
 GSVAdata#nebbiolo2#install: OK
 GSVAdata#nebbiolo2#buildsrc: OK
 GSVAdata#nebbiolo2#checksrc: OK
@@ -539,8 +539,8 @@ HCATonsilData#nebbiolo2#install: OK
 HCATonsilData#nebbiolo2#buildsrc: OK
 HCATonsilData#nebbiolo2#checksrc: OK
 HD2013SGI#nebbiolo2#install: OK
-HD2013SGI#nebbiolo2#buildsrc: OK
-HD2013SGI#nebbiolo2#checksrc: WARNINGS
+HD2013SGI#nebbiolo2#buildsrc: ERROR
+HD2013SGI#nebbiolo2#checksrc: skipped
 HDCytoData#nebbiolo2#install: OK
 HDCytoData#nebbiolo2#buildsrc: OK
 HDCytoData#nebbiolo2#checksrc: OK
@@ -1194,7 +1194,7 @@ TabulaMurisData#nebbiolo2#buildsrc: OK
 TabulaMurisData#nebbiolo2#checksrc: OK
 TabulaMurisSenisData#nebbiolo2#install: OK
 TabulaMurisSenisData#nebbiolo2#buildsrc: OK
-TabulaMurisSenisData#nebbiolo2#checksrc: ERROR
+TabulaMurisSenisData#nebbiolo2#checksrc: OK
 TargetScoreData#nebbiolo2#install: OK
 TargetScoreData#nebbiolo2#buildsrc: OK
 TargetScoreData#nebbiolo2#checksrc: OK

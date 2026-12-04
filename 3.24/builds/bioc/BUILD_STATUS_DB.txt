@@ -249,7 +249,7 @@ annotationTools#nebbiolo2#buildsrc: OK
 annotationTools#nebbiolo2#checksrc: OK
 annotatr#nebbiolo2#install: OK
 annotatr#nebbiolo2#buildsrc: OK
-annotatr#nebbiolo2#checksrc: OK
+annotatr#nebbiolo2#checksrc: ERROR
 anota#nebbiolo2#install: OK
 anota#nebbiolo2#buildsrc: OK
 anota#nebbiolo2#checksrc: OK
@@ -348,7 +348,7 @@ assorthead#nebbiolo2#buildsrc: OK
 assorthead#nebbiolo2#checksrc: OK
 ASURAT#nebbiolo2#install: OK
 ASURAT#nebbiolo2#buildsrc: OK
-ASURAT#nebbiolo2#checksrc: ERROR
+ASURAT#nebbiolo2#checksrc: OK
 asuri#nebbiolo2#install: OK
 asuri#nebbiolo2#buildsrc: OK
 asuri#nebbiolo2#checksrc: OK
@@ -359,8 +359,8 @@ ATACseqQC#nebbiolo2#install: OK
 ATACseqQC#nebbiolo2#buildsrc: OK
 ATACseqQC#nebbiolo2#checksrc: OK
 ATACseqTFEA#nebbiolo2#install: OK
-ATACseqTFEA#nebbiolo2#buildsrc: OK
-ATACseqTFEA#nebbiolo2#checksrc: OK
+ATACseqTFEA#nebbiolo2#buildsrc: ERROR
+ATACseqTFEA#nebbiolo2#checksrc: skipped
 atena#nebbiolo2#install: OK
 atena#nebbiolo2#buildsrc: OK
 atena#nebbiolo2#checksrc: OK
@@ -549,7 +549,7 @@ betaHMM#nebbiolo2#buildsrc: OK
 betaHMM#nebbiolo2#checksrc: OK
 betterChromVAR#nebbiolo2#install: OK
 betterChromVAR#nebbiolo2#buildsrc: OK
-betterChromVAR#nebbiolo2#checksrc: OK
+betterChromVAR#nebbiolo2#checksrc: ERROR
 bettr#nebbiolo2#install: OK
 bettr#nebbiolo2#buildsrc: OK
 bettr#nebbiolo2#checksrc: OK
@@ -723,7 +723,7 @@ Biostrings#nebbiolo2#buildsrc: OK
 Biostrings#nebbiolo2#checksrc: WARNINGS
 BioTIP#nebbiolo2#install: OK
 BioTIP#nebbiolo2#buildsrc: OK
-BioTIP#nebbiolo2#checksrc: ERROR
+BioTIP#nebbiolo2#checksrc: WARNINGS
 biotmle#nebbiolo2#install: OK
 biotmle#nebbiolo2#buildsrc: OK
 biotmle#nebbiolo2#checksrc: OK
@@ -813,7 +813,7 @@ BufferedMatrixMethods#nebbiolo2#buildsrc: OK
 BufferedMatrixMethods#nebbiolo2#checksrc: OK
 bugsigdbr#nebbiolo2#install: OK
 bugsigdbr#nebbiolo2#buildsrc: OK
-bugsigdbr#nebbiolo2#checksrc: OK
+bugsigdbr#nebbiolo2#checksrc: ERROR
 BulkSignalR#nebbiolo2#install: OK
 BulkSignalR#nebbiolo2#buildsrc: OK
 BulkSignalR#nebbiolo2#checksrc: OK
@@ -1431,7 +1431,7 @@ corral#nebbiolo2#buildsrc: OK
 corral#nebbiolo2#checksrc: OK
 coseq#nebbiolo2#install: OK
 coseq#nebbiolo2#buildsrc: OK
-coseq#nebbiolo2#checksrc: ERROR
+coseq#nebbiolo2#checksrc: OK
 CoSIA#nebbiolo2#install: OK
 CoSIA#nebbiolo2#buildsrc: OK
 CoSIA#nebbiolo2#checksrc: OK
@@ -1976,8 +1976,8 @@ doubletrouble#nebbiolo2#install: OK
 doubletrouble#nebbiolo2#buildsrc: OK
 doubletrouble#nebbiolo2#checksrc: OK
 drawProteins#nebbiolo2#install: OK
-drawProteins#nebbiolo2#buildsrc: ERROR
-drawProteins#nebbiolo2#checksrc: skipped
+drawProteins#nebbiolo2#buildsrc: OK
+drawProteins#nebbiolo2#checksrc: OK
 dreamlet#nebbiolo2#install: OK
 dreamlet#nebbiolo2#buildsrc: OK
 dreamlet#nebbiolo2#checksrc: OK
@@ -2123,8 +2123,8 @@ EnhancedVolcano#nebbiolo2#install: OK
 EnhancedVolcano#nebbiolo2#buildsrc: OK
 EnhancedVolcano#nebbiolo2#checksrc: OK
 enhancerHomologSearch#nebbiolo2#install: OK
-enhancerHomologSearch#nebbiolo2#buildsrc: OK
-enhancerHomologSearch#nebbiolo2#checksrc: OK
+enhancerHomologSearch#nebbiolo2#buildsrc: ERROR
+enhancerHomologSearch#nebbiolo2#checksrc: skipped
 EnMCB#nebbiolo2#install: OK
 EnMCB#nebbiolo2#buildsrc: OK
 EnMCB#nebbiolo2#checksrc: OK
@@ -2213,8 +2213,8 @@ epivizrData#nebbiolo2#install: OK
 epivizrData#nebbiolo2#buildsrc: OK
 epivizrData#nebbiolo2#checksrc: OK
 epivizrServer#nebbiolo2#install: OK
-epivizrServer#nebbiolo2#buildsrc: OK
-epivizrServer#nebbiolo2#checksrc: WARNINGS
+epivizrServer#nebbiolo2#buildsrc: ERROR
+epivizrServer#nebbiolo2#checksrc: skipped
 epivizrStandalone#nebbiolo2#install: OK
 epivizrStandalone#nebbiolo2#buildsrc: OK
 epivizrStandalone#nebbiolo2#checksrc: WARNINGS
@@ -2703,7 +2703,7 @@ GenomicDistributions#nebbiolo2#buildsrc: OK
 GenomicDistributions#nebbiolo2#checksrc: OK
 GenomicFeatures#nebbiolo2#install: OK
 GenomicFeatures#nebbiolo2#buildsrc: OK
-GenomicFeatures#nebbiolo2#checksrc: OK
+GenomicFeatures#nebbiolo2#checksrc: ERROR
 GenomicFiles#nebbiolo2#install: OK
 GenomicFiles#nebbiolo2#buildsrc: OK
 GenomicFiles#nebbiolo2#checksrc: OK
@@ -2745,7 +2745,7 @@ GeoDiff#nebbiolo2#buildsrc: OK
 GeoDiff#nebbiolo2#checksrc: OK
 GEOfastq#nebbiolo2#install: OK
 GEOfastq#nebbiolo2#buildsrc: OK
-GEOfastq#nebbiolo2#checksrc: ERROR
+GEOfastq#nebbiolo2#checksrc: OK
 GEOmetadb#nebbiolo2#install: OK
 GEOmetadb#nebbiolo2#buildsrc: OK
 GEOmetadb#nebbiolo2#checksrc: WARNINGS
@@ -4371,13 +4371,13 @@ MsBackendMassbank#nebbiolo2#buildsrc: OK
 MsBackendMassbank#nebbiolo2#checksrc: OK
 MsBackendMassIVE#nebbiolo2#install: OK
 MsBackendMassIVE#nebbiolo2#buildsrc: OK
-MsBackendMassIVE#nebbiolo2#checksrc: OK
+MsBackendMassIVE#nebbiolo2#checksrc: ERROR
 MsBackendMetaboLights#nebbiolo2#install: OK
 MsBackendMetaboLights#nebbiolo2#buildsrc: ERROR
 MsBackendMetaboLights#nebbiolo2#checksrc: skipped
 MsBackendMetabolomicsWorkbench#nebbiolo2#install: OK
 MsBackendMetabolomicsWorkbench#nebbiolo2#buildsrc: OK
-MsBackendMetabolomicsWorkbench#nebbiolo2#checksrc: OK
+MsBackendMetabolomicsWorkbench#nebbiolo2#checksrc: ERROR
 MsBackendMgf#nebbiolo2#install: OK
 MsBackendMgf#nebbiolo2#buildsrc: OK
 MsBackendMgf#nebbiolo2#checksrc: OK
@@ -4436,8 +4436,8 @@ msPurity#nebbiolo2#install: OK
 msPurity#nebbiolo2#buildsrc: OK
 msPurity#nebbiolo2#checksrc: OK
 msqrob2#nebbiolo2#install: OK
-msqrob2#nebbiolo2#buildsrc: OK
-msqrob2#nebbiolo2#checksrc: OK
+msqrob2#nebbiolo2#buildsrc: ERROR
+msqrob2#nebbiolo2#checksrc: skipped
 MsQuality#nebbiolo2#install: OK
 MsQuality#nebbiolo2#buildsrc: OK
 MsQuality#nebbiolo2#checksrc: OK
@@ -4517,8 +4517,8 @@ MultiMed#nebbiolo2#install: OK
 MultiMed#nebbiolo2#buildsrc: OK
 MultiMed#nebbiolo2#checksrc: OK
 multiMiR#nebbiolo2#install: OK
-multiMiR#nebbiolo2#buildsrc: OK
-multiMiR#nebbiolo2#checksrc: OK
+multiMiR#nebbiolo2#buildsrc: ERROR
+multiMiR#nebbiolo2#checksrc: skipped
 MultimodalExperiment#nebbiolo2#install: OK
 MultimodalExperiment#nebbiolo2#buildsrc: OK
 MultimodalExperiment#nebbiolo2#checksrc: OK
@@ -5169,7 +5169,7 @@ pmm#nebbiolo2#buildsrc: OK
 pmm#nebbiolo2#checksrc: OK
 pmp#nebbiolo2#install: OK
 pmp#nebbiolo2#buildsrc: OK
-pmp#nebbiolo2#checksrc: OK
+pmp#nebbiolo2#checksrc: ERROR
 PMScanR#nebbiolo2#install: OK
 PMScanR#nebbiolo2#buildsrc: OK
 PMScanR#nebbiolo2#checksrc: OK
@@ -5678,8 +5678,8 @@ rexposome#nebbiolo2#install: OK
 rexposome#nebbiolo2#buildsrc: OK
 rexposome#nebbiolo2#checksrc: WARNINGS
 rfaRm#nebbiolo2#install: OK
-rfaRm#nebbiolo2#buildsrc: TIMEOUT
-rfaRm#nebbiolo2#checksrc: skipped
+rfaRm#nebbiolo2#buildsrc: OK
+rfaRm#nebbiolo2#checksrc: TIMEOUT
 Rfastp#nebbiolo2#install: OK
 Rfastp#nebbiolo2#buildsrc: OK
 Rfastp#nebbiolo2#checksrc: WARNINGS
@@ -6714,7 +6714,7 @@ SPICEY#nebbiolo2#buildsrc: OK
 SPICEY#nebbiolo2#checksrc: OK
 spicyR#nebbiolo2#install: OK
 spicyR#nebbiolo2#buildsrc: OK
-spicyR#nebbiolo2#checksrc: ERROR
+spicyR#nebbiolo2#checksrc: OK
 SpiecEasi#nebbiolo2#install: OK
 SpiecEasi#nebbiolo2#buildsrc: OK
 SpiecEasi#nebbiolo2#checksrc: OK
@@ -7007,8 +7007,8 @@ TCC#nebbiolo2#install: OK
 TCC#nebbiolo2#buildsrc: OK
 TCC#nebbiolo2#checksrc: OK
 TCGAbiolinks#nebbiolo2#install: OK
-TCGAbiolinks#nebbiolo2#buildsrc: OK
-TCGAbiolinks#nebbiolo2#checksrc: WARNINGS
+TCGAbiolinks#nebbiolo2#buildsrc: ERROR
+TCGAbiolinks#nebbiolo2#checksrc: skipped
 TCGAutils#nebbiolo2#install: OK
 TCGAutils#nebbiolo2#buildsrc: OK
 TCGAutils#nebbiolo2#checksrc: OK
@@ -7038,7 +7038,7 @@ TEQC#nebbiolo2#buildsrc: OK
 TEQC#nebbiolo2#checksrc: WARNINGS
 terapadog#nebbiolo2#install: OK
 terapadog#nebbiolo2#buildsrc: OK
-terapadog#nebbiolo2#checksrc: WARNINGS
+terapadog#nebbiolo2#checksrc: ERROR
 ternarynet#nebbiolo2#install: OK
 ternarynet#nebbiolo2#buildsrc: OK
 ternarynet#nebbiolo2#checksrc: OK
@@ -7304,8 +7304,8 @@ txcutr#nebbiolo2#install: OK
 txcutr#nebbiolo2#buildsrc: OK
 txcutr#nebbiolo2#checksrc: OK
 txdbmaker#nebbiolo2#install: OK
-txdbmaker#nebbiolo2#buildsrc: OK
-txdbmaker#nebbiolo2#checksrc: ERROR
+txdbmaker#nebbiolo2#buildsrc: ERROR
+txdbmaker#nebbiolo2#checksrc: skipped
 tximeta#nebbiolo2#install: OK
 tximeta#nebbiolo2#buildsrc: OK
 tximeta#nebbiolo2#checksrc: OK
@@ -7317,7 +7317,7 @@ UCell#nebbiolo2#buildsrc: OK
 UCell#nebbiolo2#checksrc: OK
 UCSC.utils#nebbiolo2#install: OK
 UCSC.utils#nebbiolo2#buildsrc: OK
-UCSC.utils#nebbiolo2#checksrc: OK
+UCSC.utils#nebbiolo2#checksrc: ERROR
 Ularcirc#nebbiolo2#install: OK
 Ularcirc#nebbiolo2#buildsrc: OK
 Ularcirc#nebbiolo2#checksrc: WARNINGS
@@ -7431,7 +7431,7 @@ Voyager#nebbiolo2#buildsrc: OK
 Voyager#nebbiolo2#checksrc: OK
 VplotR#nebbiolo2#install: OK
 VplotR#nebbiolo2#buildsrc: OK
-VplotR#nebbiolo2#checksrc: OK
+VplotR#nebbiolo2#checksrc: ERROR
 vsclust#nebbiolo2#install: OK
 vsclust#nebbiolo2#buildsrc: OK
 vsclust#nebbiolo2#checksrc: WARNINGS
@@ -7515,7 +7515,7 @@ Xeva#nebbiolo2#buildsrc: OK
 Xeva#nebbiolo2#checksrc: OK
 XINA#nebbiolo2#install: OK
 XINA#nebbiolo2#buildsrc: OK
-XINA#nebbiolo2#checksrc: WARNINGS
+XINA#nebbiolo2#checksrc: ERROR
 xmapbridge#nebbiolo2#install: OK
 xmapbridge#nebbiolo2#buildsrc: OK
 xmapbridge#nebbiolo2#checksrc: OK
