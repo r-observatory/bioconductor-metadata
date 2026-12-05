@@ -140,8 +140,8 @@ CellMapperData#nebbiolo1#install: OK
 CellMapperData#nebbiolo1#buildsrc: OK
 CellMapperData#nebbiolo1#checksrc: OK
 CENTREprecomputed#nebbiolo1#install: OK
-CENTREprecomputed#nebbiolo1#buildsrc: OK
-CENTREprecomputed#nebbiolo1#checksrc: OK
+CENTREprecomputed#nebbiolo1#buildsrc: ERROR
+CENTREprecomputed#nebbiolo1#checksrc: skipped
 cfToolsData#nebbiolo1#install: OK
 cfToolsData#nebbiolo1#buildsrc: OK
 cfToolsData#nebbiolo1#checksrc: OK
@@ -258,7 +258,7 @@ davidTiling#nebbiolo1#buildsrc: OK
 davidTiling#nebbiolo1#checksrc: WARNINGS
 depmap#nebbiolo1#install: OK
 depmap#nebbiolo1#buildsrc: OK
-depmap#nebbiolo1#checksrc: OK
+depmap#nebbiolo1#checksrc: ERROR
 derfinderData#nebbiolo1#install: OK
 derfinderData#nebbiolo1#buildsrc: OK
 derfinderData#nebbiolo1#checksrc: OK
@@ -318,7 +318,7 @@ dyebiasexamples#nebbiolo1#buildsrc: OK
 dyebiasexamples#nebbiolo1#checksrc: WARNINGS
 easierData#nebbiolo1#install: OK
 easierData#nebbiolo1#buildsrc: OK
-easierData#nebbiolo1#checksrc: ERROR
+easierData#nebbiolo1#checksrc: OK
 EatonEtAlChIPseq#nebbiolo1#install: OK
 EatonEtAlChIPseq#nebbiolo1#buildsrc: OK
 EatonEtAlChIPseq#nebbiolo1#checksrc: WARNINGS
@@ -597,7 +597,7 @@ IlluminaDataTestFiles#nebbiolo1#buildsrc: OK
 IlluminaDataTestFiles#nebbiolo1#checksrc: OK
 imcdatasets#nebbiolo1#install: OK
 imcdatasets#nebbiolo1#buildsrc: OK
-imcdatasets#nebbiolo1#checksrc: OK
+imcdatasets#nebbiolo1#checksrc: TIMEOUT
 ITALICSData#nebbiolo1#install: OK
 ITALICSData#nebbiolo1#buildsrc: OK
 ITALICSData#nebbiolo1#checksrc: WARNINGS
@@ -1011,7 +1011,7 @@ scpdata#nebbiolo1#buildsrc: OK
 scpdata#nebbiolo1#checksrc: OK
 scRNAseq#nebbiolo1#install: OK
 scRNAseq#nebbiolo1#buildsrc: OK
-scRNAseq#nebbiolo1#checksrc: ERROR
+scRNAseq#nebbiolo1#checksrc: OK
 scTHI.data#nebbiolo1#install: OK
 scTHI.data#nebbiolo1#buildsrc: OK
 scTHI.data#nebbiolo1#checksrc: OK
@@ -1078,7 +1078,7 @@ SpatialDatasets#nebbiolo1#checksrc: WARNINGS
 spatialDmelxsim#nebbiolo1#install: OK
 spatialDmelxsim#nebbiolo1#buildsrc: OK
 spatialDmelxsim#nebbiolo1#checksrc: OK
-spatialLIBD#nebbiolo1#install: ERROR
+spatialLIBD#nebbiolo1#install: OK
 spatialLIBD#nebbiolo1#buildsrc: ERROR
 spatialLIBD#nebbiolo1#checksrc: skipped
 SpikeIn#nebbiolo1#install: OK
@@ -1139,8 +1139,8 @@ TENET.ExperimentHub#nebbiolo1#install: OK
 TENET.ExperimentHub#nebbiolo1#buildsrc: OK
 TENET.ExperimentHub#nebbiolo1#checksrc: OK
 TENxBrainData#nebbiolo1#install: OK
-TENxBrainData#nebbiolo1#buildsrc: ERROR
-TENxBrainData#nebbiolo1#checksrc: skipped
+TENxBrainData#nebbiolo1#buildsrc: OK
+TENxBrainData#nebbiolo1#checksrc: OK
 TENxBUSData#nebbiolo1#install: OK
 TENxBUSData#nebbiolo1#buildsrc: OK
 TENxBUSData#nebbiolo1#checksrc: OK

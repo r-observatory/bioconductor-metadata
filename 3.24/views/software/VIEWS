@@ -3362,7 +3362,7 @@ Date/Publication: 2026-11-23
 Config/Bioconductor/UnsupportedPlatforms: windows
 source.ver: src/contrib/annmap_1.56.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/annmap_1.55.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/annmap_1.56.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/annmap_1.55.1.tgz
 vignettes: vignettes/annmap/inst/doc/annmap.pdf,
@@ -3976,7 +3976,7 @@ git_last_commit_date: 2026-11-30
 Date/Publication: 2026-12-01
 source.ver: src/contrib/AnnotationForge_1.56.1.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationForge_1.55.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationForge_1.56.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/AnnotationForge_1.55.0.tgz
 vignettes:
@@ -6901,37 +6901,40 @@ suggestsMe: NanoporeRNASeq
 dependencyCount: 93
 
 Package: BamScale
-Version: 1.0.0
+Version: 1.0.1
 Imports: BiocGenerics, BiocParallel, Biostrings, GenomeInfoDb,
         GenomicAlignments, GenomicRanges, IRanges, methods, ompBAM,
-        Rcpp, Rsamtools, S4Vectors
+        parallel, Rcpp, Rsamtools, S4Vectors
 LinkingTo: Rcpp, ompBAM, S4Vectors, IRanges, XVector
 Suggests: BiocStyle, chipseqDBData, dplyr, ExperimentHub, ggplot2,
         knitr, readr, rmarkdown, rtracklayer, scales, tibble, testthat
-        (>= 3.0.0), tidyr
+        (>= 3.1.7), tidyr, withr
 License: MIT + file LICENSE
 Archs: x64
-MD5sum: d2184fbd0e848bdd52a99d80cc6672b5
+MD5sum: e4042cb832acaaeaeb7dbd017c53f971
 NeedsCompilation: yes
 Title: Bioconductor-Friendly Multithreaded BAM Processing
 Description: Multithreaded sequential BAM processing built on top of
         the ompBAM C++ engine. BamScale provides user-friendly BAM read
         and scan interfaces designed for compatibility with existing
-        Bioconductor workflows.
+        Bioconductor workflows. From Bioconductor 3.25, BamScale is
+        replaced by BamScaleR, which has the same functions and
+        arguments.
 biocViews: Software, DataImport, Sequencing, Coverage, Alignment,
         QualityControl
 Author: Chirag Parsania [aut, cre]
 Maintainer: Chirag Parsania <chirag.parsania@gmail.com>
-URL: https://cparsania.github.io/BamScale/
-SystemRequirements: C++17, OpenMP
+URL: https://cparsania.github.io/BamScaleR/
+SystemRequirements: C++17, OpenMP (optional; enables multithreaded
+        reading)
 VignetteBuilder: knitr
-BugReports: https://github.com/cparsania/BamScale/issues
+BugReports: https://github.com/cparsania/BamScaleR/issues
 git_url: https://git.bioconductor.org/packages/BamScale
 git_branch: RELEASE_3_24
-git_last_commit: 410262b
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/BamScale_1.0.0.tar.gz
+git_last_commit: 7a6cc3b
+git_last_commit_date: 2026-12-02
+Date/Publication: 2026-12-03
+source.ver: src/contrib/BamScale_1.0.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BamScale_1.0.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BamScale_1.0.0.tgz
@@ -9487,11 +9490,11 @@ git_last_commit: b64d89c
 git_last_commit_date: 2026-12-01
 Date/Publication: 2026-12-02
 source.ver: src/contrib/Biobase_2.74.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/Biobase_2.74.0.zip
+win.binary.ver: bin/windows/contrib/4.6/Biobase_2.74.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Biobase_2.74.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Biobase_2.74.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/Biobase_2.74.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/Biobase_2.74.1.tgz
 vignettes: vignettes/Biobase/inst/doc/ExpressionSetIntroduction.pdf,
         vignettes/Biobase/inst/doc/BiobaseDevelopment.html,
         vignettes/Biobase/inst/doc/esApply.html
@@ -10031,7 +10034,7 @@ suggestsMe: ExpoRiskR, GEOfastq, packFinder, preciseTAD,
 dependencyCount: 74
 
 Package: BiocDuckDB
-Version: 1.0.5
+Version: 1.0.6
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, DuckDBArray,
         DuckDBGRanges
 Imports: BiocGenerics, BiocParallel, Matrix, S4Vectors, IRanges,
@@ -10045,7 +10048,7 @@ Suggests: knitr, rmarkdown, BiocStyle, testthat, jsonvalidate,
         S4Arrays, SpatialExperiment, DuckDBSpatial, ExperimentHub,
         HDF5Array, ZarrArray, irlba, scater, airway, scRNAseq
 License: MIT + file LICENSE
-MD5sum: bdfae3d91e901ca8405269e61b977433
+MD5sum: 700e4833c76735cf6e99e370a494aca8
 NeedsCompilation: no
 Title: Bioconductor DuckDB Integration and High-Level I/O
 Description: Integration package providing high-level Parquet I/O
@@ -10068,10 +10071,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/BiocDuckDB/issues
 git_url: https://git.bioconductor.org/packages/BiocDuckDB
 git_branch: RELEASE_3_24
-git_last_commit: 01c28c4
+git_last_commit: b408ba6
 git_last_commit_date: 2026-12-02
-Date/Publication: 2026-12-02
-source.ver: src/contrib/BiocDuckDB_1.0.5.tar.gz
+Date/Publication: 2026-12-03
+source.ver: src/contrib/BiocDuckDB_1.0.6.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocDuckDB_0.99.34.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.1.tgz
@@ -11199,7 +11202,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/BiocStyle_2.42.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BiocStyle_2.41.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BiocStyle_2.42.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/BiocStyle_2.41.0.tgz
 vignettes: vignettes/BiocStyle/inst/doc/LatexStyle2.pdf,
@@ -11893,7 +11896,7 @@ Date/Publication: 2026-12-02
 source.ver: src/contrib/biomaRt_2.70.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/biomaRt_2.69.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/biomaRt_2.69.5.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/biomaRt_2.70.3.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/biomaRt_2.69.0.tgz
 vignettes: vignettes/biomaRt/inst/doc/accessing_ensembl.html,
@@ -12322,7 +12325,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/biosigner_1.42.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/biosigner_1.42.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/biosigner_1.41.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/biosigner_1.42.0.tgz
 vignettes: vignettes/biosigner/inst/doc/biosigner-vignette.html
 vignetteTitles: biosigner-vignette
 hasREADME: FALSE
@@ -13333,7 +13336,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/branchpointer_1.40.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/branchpointer_1.39.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/branchpointer_1.39.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/branchpointer_1.40.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/branchpointer_1.39.0.tgz
 vignettes: vignettes/branchpointer/inst/doc/branchpointer.pdf
@@ -14580,7 +14583,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/BUSpaRse_1.28.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BUSpaRse_1.27.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BUSpaRse_1.27.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BUSpaRse_1.28.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/BUSpaRse_1.27.0.tgz
 vignettes: vignettes/BUSpaRse/inst/doc/sparse-matrix.html,
@@ -18200,7 +18203,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/ChemmineOB_1.52.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/ChemmineOB_1.51.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/ChemmineOB_1.52.0.tgz
 vignettes: vignettes/ChemmineOB/inst/doc/ChemmineOB.html
 vignetteTitles: ChemmineOB
 hasREADME: FALSE
@@ -19429,7 +19432,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/CHRONOS_1.42.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/CHRONOS_1.42.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/CHRONOS_1.41.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/CHRONOS_1.42.0.tgz
 vignettes: vignettes/CHRONOS/inst/doc/CHRONOS.pdf
 vignetteTitles: CHRONOS
 hasREADME: FALSE
@@ -20585,7 +20588,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/clustComp_1.42.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/clustComp_1.41.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/clustComp_1.42.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/clustComp_1.41.0.tgz
 vignettes: vignettes/clustComp/inst/doc/clustComp.pdf
@@ -22390,7 +22393,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/Cogito_1.20.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Cogito_1.19.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Cogito_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Cogito_1.19.0.tgz
 vignettes: vignettes/Cogito/inst/doc/Cogito.html
@@ -23433,9 +23436,9 @@ git_last_commit: 0786d3e
 git_last_commit_date: 2026-12-02
 Date/Publication: 2026-12-02
 source.ver: src/contrib/consensusRegions_1.0.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/consensusRegions_1.0.0.zip
+win.binary.ver: bin/windows/contrib/4.6/consensusRegions_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/consensusRegions_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/consensusRegions_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/consensusRegions_1.0.0.tgz
 vignettes:
@@ -24127,7 +24130,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-24
 source.ver: src/contrib/coseq_1.38.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/coseq_1.37.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/coseq_1.38.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/coseq_1.37.0.tgz
 vignettes: vignettes/coseq/inst/doc/coseq.html
@@ -24480,7 +24483,7 @@ Date/Publication: 2026-11-23
 Config/Bioconductor/UnsupportedPlatforms: windows
 source.ver: src/contrib/CoverageView_1.52.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/CoverageView_1.51.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/CoverageView_1.52.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/CoverageView_1.51.1.tgz
 vignettes: vignettes/CoverageView/inst/doc/CoverageView.pdf
@@ -25102,7 +25105,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/CRISPRseek_1.54.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/CRISPRseek_1.54.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/CRISPRseek_1.53.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/CRISPRseek_1.54.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/CRISPRseek_1.53.2.tgz
 vignettes: vignettes/CRISPRseek/inst/doc/CRISPRseek.html
@@ -25240,7 +25243,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/crisprVerse_1.16.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/crisprVerse_1.15.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/crisprVerse_1.15.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/crisprVerse_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/crisprVerse_1.15.0.tgz
 vignettes: vignettes/crisprVerse/inst/doc/crisprVerse.html
@@ -25638,7 +25641,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/csdR_1.20.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/csdR_1.19.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/csdR_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/csdR_1.20.0.tgz
 vignettes: vignettes/csdR/inst/doc/csdR.html
@@ -26016,7 +26019,7 @@ Date/Publication: 2026-11-24
 source.ver: src/contrib/cTRAP_1.32.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/cTRAP_1.31.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/cTRAP_1.31.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/cTRAP_1.32.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/cTRAP_1.31.0.tgz
 vignettes: vignettes/cTRAP/inst/doc/cTRAP.html
@@ -28419,7 +28422,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/decompTumor2Sig_3.0.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/decompTumor2Sig_3.0.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/decompTumor2Sig_2.99.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/decompTumor2Sig_3.0.0.tgz
 vignettes: vignettes/decompTumor2Sig/inst/doc/decompTumor2Sig.html
 vignetteTitles: A brief introduction to decompTumor2Sig
 hasREADME: FALSE
@@ -29892,7 +29895,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/DEP_4.0.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DEP_3.99.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DEP_4.0.0.tgz
 vignettes: vignettes/DEP/inst/doc/DEP.html,
         vignettes/DEP/inst/doc/MissingValues.html
 vignetteTitles: DEP: Introduction, DEP: Missing value handling
@@ -30310,11 +30313,11 @@ git_last_commit: fdea375
 git_last_commit_date: 2026-12-02
 Date/Publication: 2026-12-02
 source.ver: src/contrib/DESeq2_1.54.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/DESeq2_1.54.0.zip
+win.binary.ver: bin/windows/contrib/4.6/DESeq2_1.54.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DESeq2_1.54.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DESeq2_1.54.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/DESeq2_1.54.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/DESeq2_1.54.1.tgz
 vignettes: vignettes/DESeq2/inst/doc/DESeq2.html
 vignetteTitles: Analyzing RNA-seq data with DESeq2
 hasREADME: FALSE
@@ -31283,7 +31286,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/diggit_1.46.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/diggit_1.45.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/diggit_1.46.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/diggit_1.45.0.tgz
 vignettes: vignettes/diggit/inst/doc/diggit.pdf
@@ -32104,7 +32107,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/DMRcate_3.10.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DMRcate_3.9.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DMRcate_3.10.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/DMRcate_3.9.0.tgz
 vignettes: vignettes/DMRcate/inst/doc/EPICv1_and_450K.pdf,
@@ -32699,7 +32702,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/DominoEffect_1.34.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DominoEffect_1.33.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DominoEffect_1.33.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DominoEffect_1.34.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/DominoEffect_1.33.0.tgz
 vignettes: vignettes/DominoEffect/inst/doc/Vignette.html
@@ -33562,7 +33565,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/DrugVsDisease_2.56.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DrugVsDisease_2.56.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DrugVsDisease_2.55.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DrugVsDisease_2.56.0.tgz
 vignettes: vignettes/DrugVsDisease/inst/doc/DrugVsDisease.pdf
 vignetteTitles: DrugVsDisease
 hasREADME: FALSE
@@ -33767,7 +33770,7 @@ importsMe: rifiComparative
 dependencyCount: 5
 
 Package: DuckDBArray
-Version: 1.0.4
+Version: 1.0.5
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, DelayedArray,
         SparseArray
 Imports: BiocGenerics, S4Vectors, IRanges, S4Arrays, Matrix,
@@ -33777,7 +33780,7 @@ Suggests: knitr, rmarkdown, BiocStyle, testthat, nanoparquet,
         ExperimentHub, HDF5Array, sparseMatrixStats,
         SummarizedExperiment, TileDBArray, airway
 License: MIT + file LICENSE
-MD5sum: bf45753c9ad33be8ae2da4722851dcb8
+MD5sum: f51fd5d51b01c88a693024bf986ddfb6
 NeedsCompilation: no
 Title: DuckDB-Backed DelayedArray Implementation
 Description: Provides DuckDB-backed implementations of DelayedArray and
@@ -33795,13 +33798,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBArray/issues
 git_url: https://git.bioconductor.org/packages/DuckDBArray
 git_branch: RELEASE_3_24
-git_last_commit: b9d6d95
+git_last_commit: 4f6397a
 git_last_commit_date: 2026-12-02
-Date/Publication: 2026-12-02
-source.ver: src/contrib/DuckDBArray_1.0.4.tar.gz
+Date/Publication: 2026-12-03
+source.ver: src/contrib/DuckDBArray_1.0.5.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBArray_1.0.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBArray_1.0.3.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBArray_1.0.5.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/DuckDBArray_1.0.3.tgz
 vignettes: vignettes/DuckDBArray/inst/doc/DuckDBArray-backend.html,
@@ -33818,7 +33821,7 @@ Rfiles: vignettes/DuckDBArray/inst/doc/DuckDBArray-backend.R,
         vignettes/DuckDBArray/inst/doc/DuckDBArray.R
 
 Package: DuckDBDataFrame
-Version: 1.0.6
+Version: 1.0.7
 Depends: R (>= 4.6.0), methods, stats, S4Vectors, IRanges
 Imports: tools, bit64, BiocGenerics, S4Arrays, SparseArray,
         DelayedArray, Matrix, DBI, rlang, dplyr, dbplyr, duckdb, arrow,
@@ -33826,7 +33829,7 @@ Imports: tools, bit64, BiocGenerics, S4Arrays, SparseArray,
 Suggests: knitr, rmarkdown, BiocStyle, testthat, nanoarrow, nanoparquet
 License: MIT + file LICENSE
 Archs: x64
-MD5sum: 739de9bdb94f2559701bc4841309f203
+MD5sum: f4cc165ba955aa12b3c3914be7b06f3c
 NeedsCompilation: no
 Title: DuckDB-Backed DataFrame and Table Structures
 Description: Provides DuckDB-backed implementations of core tabular
@@ -33845,13 +33848,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBDataFrame/issues
 git_url: https://git.bioconductor.org/packages/DuckDBDataFrame
 git_branch: RELEASE_3_24
-git_last_commit: d6c30ef
+git_last_commit: 876cacc
 git_last_commit_date: 2026-12-02
-Date/Publication: 2026-12-02
-source.ver: src/contrib/DuckDBDataFrame_1.0.6.tar.gz
+Date/Publication: 2026-12-03
+source.ver: src/contrib/DuckDBDataFrame_1.0.7.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBDataFrame_0.99.35.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBDataFrame_1.0.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBDataFrame_1.0.7.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/DuckDBDataFrame_1.0.2.tgz
 vignettes:
@@ -33993,7 +33996,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/Dune_1.26.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/Dune_1.26.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Dune_1.25.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Dune_1.26.0.tgz
 vignettes: vignettes/Dune/inst/doc/Dune.html
 vignetteTitles: Dune Vignette
 hasREADME: FALSE
@@ -35788,7 +35791,7 @@ Date/Publication: 2026-11-25
 source.ver: src/contrib/EnrichmentBrowser_2.44.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/EnrichmentBrowser_2.43.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/EnrichmentBrowser_2.43.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/EnrichmentBrowser_2.44.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/EnrichmentBrowser_2.43.0.tgz
 vignettes: vignettes/EnrichmentBrowser/inst/doc/EnrichmentBrowser.html
@@ -36526,7 +36529,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/epiNEM_1.38.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/epiNEM_1.37.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/epiNEM_1.38.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/epiNEM_1.37.0.tgz
 vignettes: vignettes/epiNEM/inst/doc/epiNEM.html
@@ -37047,7 +37050,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/epivizrChart_1.36.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/epivizrChart_1.35.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/epivizrChart_1.36.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/epivizrChart_1.35.0.tgz
 vignettes: vignettes/epivizrChart/inst/doc/IntegrationWithIGVjs.html,
@@ -41776,7 +41779,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/GA4GHclient_1.38.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GA4GHclient_1.37.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GA4GHclient_1.38.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/GA4GHclient_1.37.0.tgz
 vignettes: vignettes/GA4GHclient/inst/doc/GA4GHclient.html
@@ -41819,7 +41822,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/GA4GHshiny_1.36.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GA4GHshiny_1.35.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GA4GHshiny_1.36.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/GA4GHshiny_1.35.0.tgz
 vignettes: vignettes/GA4GHshiny/inst/doc/GA4GHshiny.html
@@ -42134,7 +42137,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/gatom_1.12.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/gatom_1.12.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/gatom_1.11.4.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/gatom_1.12.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/gatom_1.11.4.tgz
 vignettes: vignettes/gatom/inst/doc/gatom-tutorial.html
@@ -43697,7 +43700,7 @@ Date/Publication: 2026-11-23
 Config/Bioconductor/UnsupportedPlatforms: windows
 source.ver: src/contrib/GeneGA_1.64.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GeneGA_1.63.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GeneGA_1.64.0.tgz
 vignettes: vignettes/GeneGA/inst/doc/GeneGA.pdf
 vignetteTitles: GeneGA
 hasREADME: FALSE
@@ -44279,7 +44282,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/GeneticsPed_1.76.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/GeneticsPed_1.76.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GeneticsPed_1.75.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GeneticsPed_1.76.0.tgz
 vignettes: vignettes/GeneticsPed/inst/doc/geneticRelatedness.pdf,
         vignettes/GeneticsPed/inst/doc/pedigreeHandling.pdf,
         vignettes/GeneticsPed/inst/doc/quanGenAnimalModel.pdf
@@ -46299,7 +46302,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/GeoTcgaData_2.14.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/GeoTcgaData_2.14.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GeoTcgaData_2.13.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GeoTcgaData_2.14.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/GeoTcgaData_2.13.0.tgz
 vignettes: vignettes/GeoTcgaData/inst/doc/GeoTcgaData.html
@@ -47143,7 +47146,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/ggspavis_1.20.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/ggspavis_1.20.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/ggspavis_1.19.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/ggspavis_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/ggspavis_1.19.1.tgz
 vignettes: vignettes/ggspavis/inst/doc/ggspavis_overview.html
@@ -50742,7 +50745,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/Gviz_1.58.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/Gviz_1.57.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Gviz_1.57.4.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Gviz_1.58.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Gviz_1.57.4.tgz
 vignettes: vignettes/Gviz/inst/doc/Gviz.html
@@ -51854,7 +51857,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/Herper_1.24.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Herper_1.23.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Herper_1.24.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Herper_1.23.0.tgz
 vignettes: vignettes/Herper/inst/doc/QuickStart.html
@@ -52382,7 +52385,7 @@ Date/Publication: 2026-10-08
 source.ver: src/contrib/HiContacts_1.15.3.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/HiContacts_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/HiContacts_1.15.3.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/HiContacts_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/HiContacts_1.15.3.tgz
 vignettes: vignettes/HiContacts/inst/doc/HiContacts.html
@@ -52671,7 +52674,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/hierinf_1.32.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/hierinf_1.31.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/hierinf_1.32.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/hierinf_1.31.0.tgz
 vignettes: vignettes/hierinf/inst/doc/vignette-hierinf.pdf
@@ -53937,7 +53940,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/hypeR_2.12.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/hypeR_2.12.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/hypeR_2.11.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/hypeR_2.12.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/hypeR_2.11.1.tgz
 vignettes: vignettes/hypeR/inst/doc/hypeR.html
@@ -54439,7 +54442,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/iClusterPlus_1.50.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/iClusterPlus_1.49.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/iClusterPlus_1.50.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/iClusterPlus_1.49.0.tgz
 vignettes: vignettes/iClusterPlus/inst/doc/iClusterPlus.pdf,
@@ -54917,16 +54920,17 @@ Rfiles: vignettes/IFAA/inst/doc/IFAA.R
 dependencyCount: 99
 
 Package: igblastr
-Version: 1.4.1
+Version: 1.4.2
 Depends: R (>= 4.2.0), tibble, Biostrings
 Imports: methods, utils, stats, tools, R.utils, curl, httr, xml2,
         rvest, xtable, jsonlite, BiocGenerics, S4Vectors, IRanges,
         GenomeInfoDb
-Suggests: Peptides, GenomicAlignments, parallel, testthat, knitr,
-        rmarkdown, BiocStyle, ggplot2, dplyr, scales, ggseqlogo, airr
+Suggests: Peptides, cigarillo, parallel, testthat, knitr, rmarkdown,
+        BiocStyle, ggplot2, dplyr, scales, ggseqlogo, airr
+Enhances: GenomicAlignments
 License: Artistic-2.0
 Archs: x64
-MD5sum: 116ba778d2eb22d200ee01c2b00fb603
+MD5sum: b7ad827a7678c4ef7cded6c3d1b8a327
 NeedsCompilation: no
 Title: User-friendly R Wrapper to IgBLAST
 Description: The igblastr package provides functions to conveniently
@@ -54958,14 +54962,14 @@ VignetteBuilder: knitr
 BugReports: https://github.com/HyrienLab/igblastr/issues
 git_url: https://git.bioconductor.org/packages/igblastr
 git_branch: RELEASE_3_24
-git_last_commit: 71d8440
-git_last_commit_date: 2026-11-24
-Date/Publication: 2026-11-24
+git_last_commit: a5777cc
+git_last_commit_date: 2026-12-02
+Date/Publication: 2026-12-03
 Config/Bioconductor/UnsupportedPlatforms: aarch64-linux-gnu
-source.ver: src/contrib/igblastr_1.4.1.tar.gz
+source.ver: src/contrib/igblastr_1.4.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/igblastr_1.4.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/igblastr_1.4.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/igblastr_1.4.2.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/igblastr_1.4.1.tgz
 vignettes: vignettes/igblastr/inst/doc/igblastr_overview.html
@@ -57863,7 +57867,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/iSEEhub_1.16.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/iSEEhub_1.15.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/iSEEhub_1.15.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/iSEEhub_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/iSEEhub_1.15.0.tgz
 vignettes: vignettes/iSEEhub/inst/doc/contributing.html,
@@ -61247,7 +61251,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/lipidr_2.28.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/lipidr_2.27.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/lipidr_2.28.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/lipidr_2.27.0.tgz
 vignettes: vignettes/lipidr/inst/doc/workflow.html
@@ -63041,7 +63045,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/MANOR_1.86.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MANOR_1.85.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MANOR_1.86.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MANOR_1.85.0.tgz
 vignettes: vignettes/MANOR/inst/doc/MANOR.html
@@ -63481,7 +63485,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/martini_1.34.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/martini_1.33.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/martini_1.34.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/martini_1.33.0.tgz
 vignettes: vignettes/martini/inst/doc/scones_usage.html,
@@ -64731,7 +64735,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/MDTS_1.34.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MDTS_1.33.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MDTS_1.34.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MDTS_1.33.0.tgz
 vignettes: vignettes/MDTS/inst/doc/mdts.html
@@ -66302,7 +66306,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/metahdep_1.72.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/metahdep_1.71.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/metahdep_1.72.0.tgz
 vignettes: vignettes/metahdep/inst/doc/metahdep.pdf
 vignetteTitles: metahdep Primer
 hasREADME: FALSE
@@ -66628,7 +66632,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/metaseqR2_1.26.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/metaseqR2_1.26.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/metaseqR2_1.25.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/metaseqR2_1.26.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/metaseqR2_1.26.0.tgz
 vignettes: vignettes/metaseqR2/inst/doc/metaseqr2-annotation.html,
@@ -66678,7 +66682,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/MetCirc_1.44.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MetCirc_1.43.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MetCirc_1.44.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MetCirc_1.43.0.tgz
 vignettes: vignettes/MetCirc/inst/doc/MetCirc.html
@@ -68029,7 +68033,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/MGFR_1.40.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/MGFR_1.39.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MGFR_1.39.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MGFR_1.40.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MGFR_1.39.0.tgz
 vignettes: vignettes/MGFR/inst/doc/MGFR.pdf
@@ -68866,7 +68870,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/midasHLA_1.22.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/midasHLA_1.22.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/midasHLA_1.21.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/midasHLA_1.22.0.tgz
 vignettes: vignettes/midasHLA/inst/doc/MiDAS_tutorial.html,
         vignettes/midasHLA/inst/doc/MiDAS_vignette.html
 vignetteTitles: MiDAS tutorial, MiDAS quick start
@@ -70059,7 +70063,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/mistyR_1.22.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/mistyR_1.22.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/mistyR_1.21.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/mistyR_1.22.0.tgz
 vignettes: vignettes/mistyR/inst/doc/mistyR.html
 vignetteTitles: Getting started
 hasREADME: FALSE
@@ -70396,7 +70400,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/MLP_1.62.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/MLP_1.62.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MLP_1.61.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MLP_1.62.0.tgz
 vignettes: vignettes/MLP/inst/doc/UsingMLP.pdf
 vignetteTitles: UsingMLP
 hasREADME: FALSE
@@ -70577,7 +70581,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/mnem_1.30.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/mnem_1.29.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/mnem_1.29.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/mnem_1.30.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/mnem_1.29.0.tgz
 vignettes: vignettes/mnem/inst/doc/mnem.html
@@ -71691,11 +71695,11 @@ git_last_commit: 3f9dc7b
 git_last_commit_date: 2026-11-26
 Date/Publication: 2026-12-02
 source.ver: src/contrib/motifmatchr_1.36.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/motifmatchr_1.36.0.zip
+win.binary.ver: bin/windows/contrib/4.6/motifmatchr_1.36.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/motifmatchr_1.36.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/motifmatchr_1.36.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/motifmatchr_1.36.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/motifmatchr_1.36.1.tgz
 vignettes: vignettes/motifmatchr/inst/doc/motifmatchr.html
 vignetteTitles: motifmatchr
 hasREADME: FALSE
@@ -71959,7 +71963,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/MPAC_1.8.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MPAC_1.7.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MPAC_1.8.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MPAC_1.7.0.tgz
 vignettes: vignettes/MPAC/inst/doc/MPAC.html
@@ -72731,7 +72735,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/MsBackendRawFileReader_1.20.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MsBackendRawFileReader_1.19.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MsBackendRawFileReader_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MsBackendRawFileReader_1.19.0.tgz
 vignettes:
@@ -73144,7 +73148,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/mslp_1.16.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/mslp_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/mslp_1.15.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/mslp_1.16.0.tgz
 vignettes: vignettes/mslp/inst/doc/mslp.html
 vignetteTitles: mslp
 hasREADME: FALSE
@@ -73282,7 +73286,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/MSnbase_2.40.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/MSnbase_2.40.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MSnbase_2.39.5.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MSnbase_2.40.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MSnbase_2.39.1.tgz
 vignettes: vignettes/MSnbase/inst/doc/v01-MSnbase-demo.html,
@@ -74485,7 +74489,7 @@ suggestsMe: BatchQC, BiocGenerics, CNVRanger, funOmics, maftools,
 dependencyCount: 45
 
 Package: MultiAssaySpatialExperiment
-Version: 1.0.1
+Version: 1.0.2
 Depends: R (>= 4.6.0), methods, MultiAssayExperiment
 Imports: tools, BiocGenerics, BiocParallel, S4Vectors, MatrixGenerics,
         SummarizedExperiment, SingleCellExperiment, SpatialExperiment,
@@ -74495,7 +74499,7 @@ Suggests: knitr, rmarkdown, BiocStyle, testthat, arrow, DropletUtils,
         SpatialFeatureExperiment, spatialdataR, duckspatial, DBI,
         spdep, zellkonverter
 License: MIT + file LICENSE
-MD5sum: 67483c04557588f7a244cdcb5fd83da7
+MD5sum: 1121074e061d21d0125ec5d947322c97
 NeedsCompilation: no
 Title: Multi-Assay Experiment with Spatial Context
 Description: Extends MultiAssayExperiment with spatial context elements
@@ -74516,14 +74520,14 @@ BugReports:
 git_url:
         https://git.bioconductor.org/packages/MultiAssaySpatialExperiment
 git_branch: RELEASE_3_24
-git_last_commit: 3006b07
-git_last_commit_date: 2026-11-30
-Date/Publication: 2026-12-01
-source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.1.tar.gz
+git_last_commit: 1b88a26
+git_last_commit_date: 2026-12-02
+Date/Publication: 2026-12-03
+source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.2.tar.gz
 win.binary.ver:
         bin/windows/contrib/4.6/MultiAssaySpatialExperiment_1.0.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MultiAssaySpatialExperiment_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MultiAssaySpatialExperiment_1.0.2.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/MultiAssaySpatialExperiment_1.0.0.tgz
 vignettes:
@@ -75655,7 +75659,7 @@ Date/Publication: 2026-04-28
 source.ver: src/contrib/muscle_3.55.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/muscle_3.55.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/muscle_3.55.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/muscle_3.56.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/muscle_3.55.0.tgz
 vignettes: vignettes/muscle/inst/doc/muscle-vignette.pdf
@@ -79478,7 +79482,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/omicsViewer_1.18.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/omicsViewer_1.17.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/omicsViewer_1.18.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/omicsViewer_1.17.0.tgz
 vignettes: vignettes/omicsViewer/inst/doc/quickStart.html
@@ -80501,7 +80505,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/OrderedList_1.86.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/OrderedList_1.85.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/OrderedList_1.86.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/OrderedList_1.85.0.tgz
 vignettes: vignettes/OrderedList/inst/doc/tr_2006_01.pdf
@@ -81704,7 +81708,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/pandaR_1.46.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/pandaR_1.45.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/pandaR_1.46.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/pandaR_1.45.0.tgz
 vignettes: vignettes/pandaR/inst/doc/pandaR.html
@@ -84587,7 +84591,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/Pigengene_1.40.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/Pigengene_1.39.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Pigengene_1.39.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Pigengene_1.40.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Pigengene_1.39.0.tgz
 vignettes: vignettes/Pigengene/inst/doc/Pigengene_inference.pdf
@@ -85615,7 +85619,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/pmp_1.26.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/pmp_1.26.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/pmp_1.25.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/pmp_1.26.0.tgz
 vignettes:
         vignettes/pmp/inst/doc/pmp_vignette_peak_matrix_processing_for_metabolomics_datasets.html,
         vignettes/pmp/inst/doc/pmp_vignette_sbc_spectral_quality_assessment.html,
@@ -86434,7 +86438,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/PPInfer_1.40.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/PPInfer_1.39.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/PPInfer_1.39.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/PPInfer_1.40.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/PPInfer_1.39.0.tgz
 vignettes: vignettes/PPInfer/inst/doc/PPInfer.pdf
@@ -88099,7 +88103,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/psichomics_1.40.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/psichomics_1.39.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/psichomics_1.39.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/psichomics_1.40.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/psichomics_1.39.1.tgz
 vignettes: vignettes/psichomics/inst/doc/AS_events_preparation.html,
@@ -90788,7 +90792,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/RareVariantVis_2.42.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/RareVariantVis_2.42.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/RareVariantVis_2.41.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/RareVariantVis_2.42.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/RareVariantVis_2.41.0.tgz
 vignettes: vignettes/RareVariantVis/inst/doc/RareVariantsVis.pdf
@@ -90801,14 +90805,14 @@ Rfiles: vignettes/RareVariantVis/inst/doc/RareVariantsVis.R
 dependencyCount: 112
 
 Package: Rarr
-Version: 2.2.1
+Version: 2.2.2
 Depends: R (>= 4.2.0)
 Imports: curl, grumpy, jsonlite, paws.storage, R.utils, rlang, utils
 Suggests: BiocStyle, knitr, progressr, rmarkdown, testthat (>= 3.0.0),
         withr
 License: MIT + file LICENSE
 Archs: x64
-MD5sum: 71d56452cbcb9101f442d0e1fbe7b9f6
+MD5sum: 3b64cee2b4250a8b42096ceabbdbfc06
 NeedsCompilation: yes
 Title: A Simple and Performant Native R Reader & Writer for Zarr Arrays
 Description: The Zarr specification defines a format for chunked,
@@ -90834,13 +90838,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Huber-group-EMBL/Rarr/issues
 git_url: https://git.bioconductor.org/packages/Rarr
 git_branch: RELEASE_3_24
-git_last_commit: 8b7bc4c
-git_last_commit_date: 2026-11-28
-Date/Publication: 2026-11-29
-source.ver: src/contrib/Rarr_2.2.1.tar.gz
+git_last_commit: ca8f383
+git_last_commit_date: 2026-12-03
+Date/Publication: 2026-12-03
+source.ver: src/contrib/Rarr_2.2.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/Rarr_2.2.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Rarr_2.2.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Rarr_2.2.2.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Rarr_2.2.1.tgz
 vignettes: vignettes/Rarr/inst/doc/design.html,
@@ -90894,7 +90898,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/rawDiag_1.10.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/rawDiag_1.9.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/rawDiag_1.10.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/rawDiag_1.9.0.tgz
 vignettes: vignettes/rawDiag/inst/doc/rawDiag.html
@@ -90943,7 +90947,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/rawrr_1.22.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/rawrr_1.21.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/rawrr_1.22.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/rawrr_1.21.0.tgz
 vignettes: vignettes/rawrr/inst/doc/rawrr.html
@@ -91562,7 +91566,7 @@ Date/Publication: 2026-11-23
 Config/Bioconductor/UnsupportedPlatforms: windows
 source.ver: src/contrib/Rbwa_1.18.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Rbwa_1.17.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Rbwa_1.18.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Rbwa_1.17.0.tgz
 vignettes: vignettes/Rbwa/inst/doc/Rbwa.html
@@ -93898,7 +93902,7 @@ Rfiles: vignettes/ReUseData/inst/doc/ReUseData_data.R,
 dependencyCount: 123
 
 Package: rexposome
-Version: 1.36.0
+Version: 1.36.1
 Depends: R (>= 3.5), Biobase
 Imports: methods, utils, stats, lsr, FactoMineR, stringr, circlize,
         corrplot, ggplot2, ggridges, reshape2, S4Vectors, imputeLCMD,
@@ -93907,7 +93911,7 @@ Imports: methods, utils, stats, lsr, FactoMineR, stringr, circlize,
 Suggests: mclust, flexmix, testthat, BiocStyle, knitr, formatR,
         rmarkdown
 License: MIT + file LICENSE
-MD5sum: a2f7e7fcd6ec7a1e3d57f2e78bf6ea99
+MD5sum: c94bab5862245589b69a46829ef48923
 NeedsCompilation: no
 Title: Exposome exploration and outcome data analysis
 Description: Package that allows to explore the exposome and to perform
@@ -93921,13 +93925,13 @@ Maintainer: Xavier Escribà Montagut <xavier.escriba@isglobal.org>
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/rexposome
 git_branch: RELEASE_3_24
-git_last_commit: ea07c8b
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/rexposome_1.36.0.tar.gz
+git_last_commit: 1e7dcf4
+git_last_commit_date: 2026-12-03
+Date/Publication: 2026-12-03
+source.ver: src/contrib/rexposome_1.36.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/rexposome_1.36.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/rexposome_1.36.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/rexposome_1.36.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/rexposome_1.36.0.tgz
 vignettes: vignettes/rexposome/inst/doc/exposome_data_analysis.html,
@@ -95846,7 +95850,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/rmspc_1.20.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/rmspc_1.19.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/rmspc_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/rmspc_1.19.0.tgz
 vignettes: vignettes/rmspc/inst/doc/rmpsc.html
@@ -96687,7 +96691,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/RnBeads_2.32.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/RnBeads_2.31.3.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/RnBeads_2.32.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/RnBeads_2.31.1.tgz
 vignettes: vignettes/RnBeads/inst/doc/RnBeads_Annotations.pdf,
@@ -97615,11 +97619,11 @@ git_last_commit: 588b140
 git_last_commit_date: 2026-12-02
 Date/Publication: 2026-12-02
 source.ver: src/contrib/Rsamtools_2.30.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/Rsamtools_2.30.0.zip
+win.binary.ver: bin/windows/contrib/4.6/Rsamtools_2.30.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Rsamtools_2.30.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Rsamtools_2.30.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/Rsamtools_2.30.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/Rsamtools_2.30.1.tgz
 vignettes: vignettes/Rsamtools/inst/doc/Rsamtools-Overview.html
 vignetteTitles: An Introduction to Rsamtools
 hasREADME: FALSE
@@ -98430,7 +98434,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/rTRM_1.52.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/rTRM_1.51.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/rTRM_1.52.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/rTRM_1.51.0.tgz
 vignettes: vignettes/rTRM/inst/doc/Introduction.html
@@ -99412,7 +99416,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/SamSPECTRAL_1.68.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SamSPECTRAL_1.67.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SamSPECTRAL_1.68.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/SamSPECTRAL_1.67.0.tgz
 vignettes: vignettes/SamSPECTRAL/inst/doc/Clustering_by_SamSPECTRAL.pdf
@@ -101162,11 +101166,11 @@ git_last_commit: e909c77
 git_last_commit_date: 2026-12-02
 Date/Publication: 2026-12-02
 source.ver: src/contrib/scDblFinder_1.28.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/scDblFinder_1.28.0.zip
+win.binary.ver: bin/windows/contrib/4.6/scDblFinder_1.28.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/scDblFinder_1.28.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/scDblFinder_1.28.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/scDblFinder_1.28.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/scDblFinder_1.28.1.tgz
 vignettes: vignettes/scDblFinder/inst/doc/computeDoubletDensity.html,
         vignettes/scDblFinder/inst/doc/doubletOrigins.html,
         vignettes/scDblFinder/inst/doc/findDoubletClusters.html,
@@ -109069,7 +109073,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/SomaticSignatures_2.50.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/SomaticSignatures_2.50.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SomaticSignatures_2.49.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SomaticSignatures_2.50.0.tgz
 vignettes:
         vignettes/SomaticSignatures/inst/doc/SomaticSignatures-vignette.html
 vignetteTitles: SomaticSignatures
@@ -109876,7 +109880,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/SpatialArtifacts_1.2.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/SpatialArtifacts_1.1.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SpatialArtifacts_1.1.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SpatialArtifacts_1.2.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/SpatialArtifacts_1.1.0.tgz
 vignettes:
@@ -114900,7 +114904,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/SWATH2stats_1.44.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/SWATH2stats_1.43.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SWATH2stats_1.43.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SWATH2stats_1.44.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/SWATH2stats_1.43.0.tgz
 vignettes:
@@ -114937,7 +114941,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/SwathXtend_2.36.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SwathXtend_2.35.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SwathXtend_2.36.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/SwathXtend_2.35.0.tgz
 vignettes: vignettes/SwathXtend/inst/doc/SwathXtend_vignette.pdf
@@ -116217,7 +116221,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/TCGAbiolinks_2.42.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/TCGAbiolinks_2.41.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/TCGAbiolinks_2.41.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/TCGAbiolinks_2.42.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/TCGAbiolinks_2.41.0.tgz
 vignettes: vignettes/TCGAbiolinks/inst/doc/analysis.html,
@@ -116388,7 +116392,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/TDbasedUFE_1.14.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/TDbasedUFE_1.14.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/TDbasedUFE_1.13.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/TDbasedUFE_1.14.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/TDbasedUFE_1.13.1.tgz
 vignettes: vignettes/TDbasedUFE/inst/doc/QuickStart.html,
@@ -116441,7 +116445,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/TDbasedUFEadv_1.14.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/TDbasedUFEadv_1.14.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/TDbasedUFEadv_1.13.3.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/TDbasedUFEadv_1.14.0.tgz
 vignettes: vignettes/TDbasedUFEadv/inst/doc/Enrichment.html,
         vignettes/TDbasedUFEadv/inst/doc/Explanation_of_TDbasedUFEadv.html,
         vignettes/TDbasedUFEadv/inst/doc/How_to_use_TDbasedUFEadv.html
@@ -116566,7 +116570,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/TENET_1.6.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/TENET_1.6.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/TENET_1.5.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/TENET_1.6.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/TENET_1.5.0.tgz
 vignettes: vignettes/TENET/inst/doc/TENET_vignette.html
@@ -117873,7 +117877,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/tilingArray_1.92.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/tilingArray_1.91.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/tilingArray_1.91.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/tilingArray_1.92.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/tilingArray_1.91.0.tgz
 vignettes: vignettes/tilingArray/inst/doc/assessNorm.pdf,
@@ -118672,7 +118676,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/toppgene_1.2.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/toppgene_1.1.3.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/toppgene_1.2.0.tgz
 vignettes: vignettes/toppgene/inst/doc/toppgene.html
 vignetteTitles: toppgene
 hasREADME: FALSE
@@ -120996,7 +121000,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/twilight_1.90.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/twilight_1.89.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/twilight_1.90.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/twilight_1.89.0.tgz
 vignettes: vignettes/twilight/inst/doc/tr_2004_01.pdf
@@ -122288,7 +122292,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/VariantFiltering_1.50.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/VariantFiltering_1.49.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/VariantFiltering_1.49.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/VariantFiltering_1.50.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/VariantFiltering_1.49.1.tgz
 vignettes:
@@ -122327,6 +122331,8 @@ git_last_commit: fc55941
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/VariantTools_1.56.0.tar.gz
+mac.binary.big-sur-x86_64.ver:
+        bin/macosx/big-sur-x86_64/contrib/4.6/VariantTools_1.56.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/VariantTools_1.55.0.tgz
 vignettes: vignettes/VariantTools/inst/doc/tutorial.pdf,
@@ -123251,7 +123257,7 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/Voyager_1.16.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/Voyager_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Voyager_1.15.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Voyager_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Voyager_1.15.2.tgz
 vignettes: vignettes/Voyager/inst/doc/overview.html
@@ -124273,7 +124279,7 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/XAItest_1.6.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/XAItest_1.5.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/XAItest_1.6.0.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/XAItest_1.5.0.tgz
 vignettes: vignettes/XAItest/inst/doc/XAItest.html
