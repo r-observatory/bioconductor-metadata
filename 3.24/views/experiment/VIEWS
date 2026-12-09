@@ -279,7 +279,7 @@ Rfiles: vignettes/airway/inst/doc/airway.R
 dependsOnMe: rnaseqGene
 importsMe: NetActivity
 suggestsMe: apeglm, augere.core, augere.de, augere.gsea, awst,
-        BiocDuckDB, BioCor, CanvasXpressBio, carnation, CeTF,
+        BiocDuckDB, BioCor, BiocSet, CanvasXpressBio, carnation, CeTF,
         DAssemble, DelayedArray, DESeq2, DNEA, dominatR, DuckDBArray,
         EnhancedVolcano, EnrichmentBrowser, ExperimentSubset,
         exploreSE, funOmics, geyser, gg4way, GSEAlens, ideal, IHW,
@@ -13065,7 +13065,7 @@ Rfiles: vignettes/Single.mTEC.Transcriptomes/inst/doc/mTECs.R
 dependencyCount: 0
 
 Package: SingleCellMultiModal
-Version: 1.26.0
+Version: 1.26.1
 Depends: R (>= 4.2.0), MultiAssayExperiment
 Imports: AnnotationHub, BiocBaseUtils, BiocFileCache, ExperimentHub,
         graphics, HDF5Array, S4Vectors, SingleCellExperiment,
@@ -13073,7 +13073,7 @@ Imports: AnnotationHub, BiocBaseUtils, BiocFileCache, ExperimentHub,
 Suggests: BiocStyle, ggplot2, knitr, RaggedExperiment, rmarkdown,
         scater, scran, UpSetR, uwot
 License: Artistic-2.0
-MD5sum: 8725265306b712cb1c57fbd486dfd462
+MD5sum: 6f2e976a0af1a535cc2f8b1b08d81724
 NeedsCompilation: no
 Title: Integrating Multi-modal Single Cell Experiment datasets
 Description: SingleCellMultiModal is an ExperimentHub package that
@@ -13096,10 +13096,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/waldronlab/SingleCellMultiModal/issues
 git_url: https://git.bioconductor.org/packages/SingleCellMultiModal
 git_branch: RELEASE_3_24
-git_last_commit: 417f5c2
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-25
-source.ver: src/contrib/SingleCellMultiModal_1.26.0.tar.gz
+git_last_commit: b24165d
+git_last_commit_date: 2026-12-05
+Date/Publication: 2026-12-08
+source.ver: src/contrib/SingleCellMultiModal_1.26.1.tar.gz
 vignettes: vignettes/SingleCellMultiModal/inst/doc/CITEseq.html,
         vignettes/SingleCellMultiModal/inst/doc/ECCITEseq.html,
         vignettes/SingleCellMultiModal/inst/doc/GTseq.html,

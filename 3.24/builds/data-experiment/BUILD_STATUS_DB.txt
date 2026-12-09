@@ -539,8 +539,8 @@ HCATonsilData#nebbiolo2#install: OK
 HCATonsilData#nebbiolo2#buildsrc: OK
 HCATonsilData#nebbiolo2#checksrc: OK
 HD2013SGI#nebbiolo2#install: OK
-HD2013SGI#nebbiolo2#buildsrc: ERROR
-HD2013SGI#nebbiolo2#checksrc: skipped
+HD2013SGI#nebbiolo2#buildsrc: OK
+HD2013SGI#nebbiolo2#checksrc: WARNINGS
 HDCytoData#nebbiolo2#install: OK
 HDCytoData#nebbiolo2#buildsrc: OK
 HDCytoData#nebbiolo2#checksrc: OK

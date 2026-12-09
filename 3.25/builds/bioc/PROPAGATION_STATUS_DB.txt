@@ -7,14 +7,14 @@ a4Reporting#source#propagate: UNNEEDED, same version is already published
 ABarray#source#propagate: UNNEEDED, same version is already published
 ABSSeq#source#propagate: UNNEEDED, same version is already published
 acde#source#propagate: UNNEEDED, same version is already published
-ACE#source#propagate: YES
+ACE#source#propagate: UNNEEDED, same version is already published
 aCGH#source#propagate: UNNEEDED, same version is already published
 ACME#source#propagate: UNNEEDED, same version is already published
 ADaCGH2#source#propagate: UNNEEDED, same version is already published
 ADAM#source#propagate: UNNEEDED, same version is already published
 ADAMgui#source#propagate: UNNEEDED, same version is already published
 ADAPT#source#propagate: NO, package depends on 'phyloseq' which is not available
-ADImpute#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ADImpute#source#propagate: UNNEEDED, same version is already published
 adSplit#source#propagate: UNNEEDED, same version is already published
 adverSCarial#source#propagate: UNNEEDED, same version is already published
 Aerith#source#propagate: UNNEEDED, same version is already published
@@ -29,48 +29,48 @@ affyio#source#propagate: UNNEEDED, same version is already published
 affylmGUI#source#propagate: UNNEEDED, same version is already published
 affyPLM#source#propagate: UNNEEDED, same version is already published
 AffyRNADegradation#source#propagate: UNNEEDED, same version is already published
-AGDEX#source#propagate: YES
-aggregateBioVar#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+AGDEX#source#propagate: UNNEEDED, same version is already published
+aggregateBioVar#source#propagate: UNNEEDED, same version is already published
 agilp#source#propagate: UNNEEDED, same version is already published
 AgiMicroRna#source#propagate: NO, package depends on 'affycoretools' which is not available
 AHMassBank#source#propagate: NO, package depends on 'AnnotationHubData' which is not available
 AIMS#source#propagate: UNNEEDED, same version is already published
-airpart#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-alabaster#source#propagate: NO, package depends on 'alabaster.sce' which is not available
+airpart#source#propagate: UNNEEDED, same version is already published
+alabaster#source#propagate: NO, package depends on 'alabaster.vcf' which is not available
 alabaster.base#source#propagate: UNNEEDED, same version is already published
 alabaster.bumpy#source#propagate: UNNEEDED, same version is already published
-alabaster.files#source#propagate: YES
+alabaster.files#source#propagate: UNNEEDED, same version is already published
 alabaster.mae#source#propagate: UNNEEDED, same version is already published
 alabaster.matrix#source#propagate: UNNEEDED, same version is already published
 alabaster.ranges#source#propagate: UNNEEDED, same version is already published
-alabaster.sce#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+alabaster.sce#source#propagate: UNNEEDED, same version is already published
 alabaster.schemas#source#propagate: UNNEEDED, same version is already published
 alabaster.se#source#propagate: UNNEEDED, same version is already published
-alabaster.spatial#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+alabaster.spatial#source#propagate: UNNEEDED, same version is already published
 alabaster.string#source#propagate: UNNEEDED, same version is already published
-alabaster.treese#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
+alabaster.treese#source#propagate: UNNEEDED, same version is already published
 alabaster.vcf#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 ALDEx2#source#propagate: UNNEEDED, same version is already published
 alevinQC#source#propagate: UNNEEDED, same version is already published
 AlphaBeta#source#propagate: UNNEEDED, same version is already published
 altcdfenvs#source#propagate: UNNEEDED, same version is already published
 AMOUNTAIN#source#propagate: UNNEEDED, same version is already published
+amplican#source#propagate: UNNEEDED, same version is already published
 Anaquin#source#propagate: UNNEEDED, same version is already published
 ANCOMBC#source#propagate: UNNEEDED, same version is already published
 ANF#source#propagate: UNNEEDED, same version is already published
-anglemania#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+anglemania#source#propagate: UNNEEDED, same version is already published
 animalcules#source#propagate: UNNEEDED, same version is already published
 annaffy#source#propagate: UNNEEDED, same version is already published
-anndataR#source#propagate: UNNEEDED, same version is already published
-annmap#source#propagate: YES
+annmap#source#propagate: UNNEEDED, same version is already published
 annoLinker#source#propagate: NO, package depends on 'InteractionSet' which is not available
 annotate#source#propagate: UNNEEDED, same version is already published
 AnnotationDbi#source#propagate: UNNEEDED, same version is already published
 AnnotationFilter#source#propagate: UNNEEDED, same version is already published
 AnnotationForge#source#propagate: UNNEEDED, same version is already published
+AnnotationGx#source#propagate: UNNEEDED, same version is already published
 AnnotationHub#source#propagate: UNNEEDED, same version is already published
 annotationTools#source#propagate: UNNEEDED, same version is already published
-annotatr#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 anota#source#propagate: UNNEEDED, same version is already published
 anota2seq#source#propagate: UNNEEDED, same version is already published
 antiProfiles#source#propagate: UNNEEDED, same version is already published
@@ -84,8 +84,8 @@ AnVILWorkflow#source#propagate: UNNEEDED, same version is already published
 apbCatalogR#source#propagate: UNNEEDED, same version is already published
 apComplex#source#propagate: UNNEEDED, same version is already published
 apeglm#source#propagate: UNNEEDED, same version is already published
-APL#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 aroma.light#source#propagate: UNNEEDED, same version is already published
+ArrayExpress#source#propagate: UNNEEDED, same version is already published
 arrayMvout#source#propagate: NO, package depends on 'lumi' which is not available
 arrayQuality#source#propagate: UNNEEDED, same version is already published
 arrayQualityMetrics#source#propagate: UNNEEDED, same version is already published
@@ -98,48 +98,45 @@ ASICS#source#propagate: UNNEEDED, same version is already published
 ASpli#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 AssessORF#source#propagate: UNNEEDED, same version is already published
 ASSET#source#propagate: UNNEEDED, same version is already published
-ASSIGN#source#propagate: NO, package depends on 'sva' which is not available
+ASSIGN#source#propagate: UNNEEDED, same version is already published
 assorthead#source#propagate: UNNEEDED, same version is already published
-ASURAT#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ASURAT#source#propagate: UNNEEDED, same version is already published
 asuri#source#propagate: UNNEEDED, same version is already published
-atacInferCnv#source#propagate: NO, package depends on 'infercnv' which is not available
 ATACseqQC#source#propagate: NO, package depends on 'BSgenome' which is not available
 atena#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 atSNP#source#propagate: NO, package depends on 'BSgenome' which is not available
-attract#source#propagate: YES
-AUCell#source#propagate: YES
+attract#source#propagate: UNNEEDED, same version is already published
+AUCell#source#propagate: UNNEEDED, same version is already published
 augere.core#source#propagate: UNNEEDED, same version is already published
 augere.de#source#propagate: UNNEEDED, same version is already published
 augere.gsea#source#propagate: UNNEEDED, same version is already published
 augere.screen#source#propagate: UNNEEDED, same version is already published
-augere.solo#source#propagate: NO, package depends on 'scater' which is not available
 AWAggregator#source#propagate: UNNEEDED, same version is already published
 AWFisher#source#propagate: UNNEEDED, same version is already published
 awst#source#propagate: UNNEEDED, same version is already published
-BaalChIP#source#propagate: YES
+BaalChIP#source#propagate: UNNEEDED, same version is already published
 bacon#source#propagate: UNNEEDED, same version is already published
 BADER#source#propagate: UNNEEDED, same version is already published
-ballgown#source#propagate: NO, package depends on 'sva' which is not available
+ballgown#source#propagate: NO, package depends on 'rtracklayer' which is not available
 bambu#source#propagate: NO, package depends on 'BSgenome' which is not available
-BamScaleR#source#propagate: YES
+BamScaleR#source#propagate: UNNEEDED, same version is already published
 bamsignals#source#propagate: UNNEEDED, same version is already published
 BANDITS#source#propagate: UNNEEDED, same version is already published
-barbieQ#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+bandle#source#propagate: NO, package depends on 'MSnbase' which is not available
+barbieQ#source#propagate: UNNEEDED, same version is already published
 barmixR#source#propagate: UNNEEDED, same version is already published
 BaseSpaceR#source#propagate: UNNEEDED, same version is already published
-Basic4Cseq#source#propagate: YES
-BASiCS#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+Basic4Cseq#source#propagate: UNNEEDED, same version is already published
 BASiCStan#source#propagate: NO, package depends on 'BASiCS' which is not available
-BasicSTARRseq#source#propagate: YES
+BasicSTARRseq#source#propagate: UNNEEDED, same version is already published
 basilisk#source#propagate: UNNEEDED, same version is already published
 basilisk.utils#source#propagate: UNNEEDED, same version is already published
 batchCorr#source#propagate: UNNEEDED, same version is already published
-batchelor#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 BatchQC#source#propagate: NO, package depends on 'scran' which is not available
-BatchVaria#source#propagate: NO, package depends on 'sva' which is not available
+BatchVaria#source#propagate: UNNEEDED, same version is already published
 Battlefield#source#propagate: UNNEEDED, same version is already published
 BayesKnockdown#source#propagate: UNNEEDED, same version is already published
-bayNorm#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+bayNorm#source#propagate: UNNEEDED, same version is already published
 baySeq#source#propagate: UNNEEDED, same version is already published
 BBCAnalyzer#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 BCRANK#source#propagate: UNNEEDED, same version is already published
@@ -150,28 +147,27 @@ beadarray#source#propagate: UNNEEDED, same version is already published
 BeadDataPackR#source#propagate: UNNEEDED, same version is already published
 BEAT#source#propagate: NO, package depends on 'BSgenome' which is not available
 BEclear#source#propagate: UNNEEDED, same version is already published
-bedbaser#source#propagate: NO, package depends on 'rtracklayer' which is not available
 benchdamic#source#propagate: NO, package depends on 'phyloseq' which is not available
 BenchHub#source#propagate: UNNEEDED, same version is already published
-BERT#source#propagate: NO, package depends on 'sva' which is not available
+BERT#source#propagate: UNNEEDED, same version is already published
 betaHMM#source#propagate: UNNEEDED, same version is already published
-bettr#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+bettr#source#propagate: UNNEEDED, same version is already published
 BG2#source#propagate: UNNEEDED, same version is already published
 BgeeCall#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-bHIVE#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-BicARE#source#propagate: YES
+bHIVE#source#propagate: UNNEEDED, same version is already published
+BicARE#source#propagate: UNNEEDED, same version is already published
 BiFET#source#propagate: UNNEEDED, same version is already published
 bigmelon#source#propagate: NO, package depends on 'wateRmelon' which is not available
-bioassayR#source#propagate: NO, package depends on 'ChemmineR' which is not available
-Biobase#source#propagate: YES
+BindingSiteFinder#source#propagate: NO, package depends on 'rtracklayer' which is not available
+bioassayR#source#propagate: UNNEEDED, same version is already published
+Biobase#source#propagate: UNNEEDED, same version is already published
 bioCancer#source#propagate: NO, package depends on 'cBioPortalData' which is not available
 BioCartaImage#source#propagate: UNNEEDED, same version is already published
 BiocAzul#source#propagate: UNNEEDED, same version is already published
 BiocBaseUtils#source#propagate: UNNEEDED, same version is already published
 BiocBook#source#propagate: UNNEEDED, same version is already published
-BiocBuildReporter#source#propagate: YES
-BiocCheck#source#propagate: YES
-BiocDuckDB#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+BiocBuildReporter#source#propagate: UNNEEDED, same version is already published
+BiocCheck#source#propagate: UNNEEDED, same version is already published
 BiocFHIR#source#propagate: UNNEEDED, same version is already published
 BiocFileCache#source#propagate: UNNEEDED, same version is already published
 BiocGenerics#source#propagate: UNNEEDED, same version is already published
@@ -180,11 +176,12 @@ BiocHubsShiny#source#propagate: UNNEEDED, same version is already published
 BiocIO#source#propagate: UNNEEDED, same version is already published
 biocmake#source#propagate: UNNEEDED, same version is already published
 BiocNeighbors#source#propagate: UNNEEDED, same version is already published
-BioCor#source#propagate: YES
+BioCor#source#propagate: UNNEEDED, same version is already published
 BiocParallel#source#propagate: UNNEEDED, same version is already published
 BiocPkgDash#source#propagate: UNNEEDED, same version is already published
 BiocPkgTools#source#propagate: UNNEEDED, same version is already published
 biocroxytest#source#propagate: UNNEEDED, same version is already published
+BiocSet#source#propagate: UNNEEDED, same version is already published
 BiocSingular#source#propagate: UNNEEDED, same version is already published
 BiocSklearn#source#propagate: UNNEEDED, same version is already published
 BiocStyle#source#propagate: UNNEEDED, same version is already published
@@ -199,7 +196,7 @@ biomformat#source#propagate: UNNEEDED, same version is already published
 BioMVCClass#source#propagate: UNNEEDED, same version is already published
 biomvRCNS#source#propagate: NO, package depends on 'Gviz' which is not available
 BioNAR#source#propagate: UNNEEDED, same version is already published
-BioNERO#source#propagate: NO, package depends on 'sva' which is not available
+BioNERO#source#propagate: UNNEEDED, same version is already published
 BioNet#source#propagate: UNNEEDED, same version is already published
 BioQC#source#propagate: UNNEEDED, same version is already published
 biosigner#source#propagate: UNNEEDED, same version is already published
@@ -209,37 +206,37 @@ biotmle#source#propagate: UNNEEDED, same version is already published
 biovizBase#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 biscuiteer#source#propagate: NO, package depends on 'bsseq' which is not available
 BiSeq#source#propagate: NO, package depends on 'rtracklayer' which is not available
-blacksheepr#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-blase#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+blacksheepr#source#propagate: UNNEEDED, same version is already published
+blase#source#propagate: UNNEEDED, same version is already published
 blima#source#propagate: UNNEEDED, same version is already published
 BLMA#source#propagate: UNNEEDED, same version is already published
-BloodGen3Module#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-bluster#source#propagate: UNNEEDED, same version is already published
-bnbc#source#propagate: NO, package depends on 'sva' which is not available
-bnem#source#propagate: NO, package depends on 'sva' which is not available
+BloodGen3Module#source#propagate: UNNEEDED, same version is already published
+bnbc#source#propagate: UNNEEDED, same version is already published
+bnem#source#propagate: UNNEEDED, same version is already published
 BOBaFIT#source#propagate: NO, package depends on 'ggbio' which is not available
 borealis#source#propagate: NO, package depends on 'bsseq' which is not available
 BRAIN#source#propagate: UNNEEDED, same version is already published
-breakpointR#source#propagate: YES
-BreastSubtypeR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+breakpointR#source#propagate: UNNEEDED, same version is already published
+BreastSubtypeR#source#propagate: UNNEEDED, same version is already published
 BreedingExperiment#source#propagate: UNNEEDED, same version is already published
 brendaDb#source#propagate: UNNEEDED, same version is already published
 BREW3R.r#source#propagate: UNNEEDED, same version is already published
 BridgeDbR#source#propagate: UNNEEDED, same version is already published
-broadSeq#source#propagate: NO, package depends on 'sechm' which is not available
+broadSeq#source#propagate: UNNEEDED, same version is already published
 BrowserViz#source#propagate: UNNEEDED, same version is already published
 BSgenome#source#propagate: NO, package depends on 'rtracklayer' which is not available
 BSgenomeForge#source#propagate: NO, package depends on 'BSgenome' which is not available
 bsseq#source#propagate: NO, package depends on 'BSgenome' which is not available
 BufferedMatrix#source#propagate: UNNEEDED, same version is already published
 BufferedMatrixMethods#source#propagate: UNNEEDED, same version is already published
-BulkSignalR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+bugsigdbr#source#propagate: UNNEEDED, same version is already published
+BulkSignalR#source#propagate: UNNEEDED, same version is already published
 BUMHMM#source#propagate: UNNEEDED, same version is already published
 bumphunter#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 BumpyMatrix#source#propagate: UNNEEDED, same version is already published
 BUS#source#propagate: UNNEEDED, same version is already published
 BUScorrect#source#propagate: UNNEEDED, same version is already published
-BUSseq#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+BUSseq#source#propagate: UNNEEDED, same version is already published
 CaDrA#source#propagate: UNNEEDED, same version is already published
 CAEN#source#propagate: UNNEEDED, same version is already published
 CAFE#source#propagate: NO, package depends on 'biovizBase' which is not available
@@ -249,56 +246,53 @@ CAGEr#source#propagate: NO, package depends on 'BSgenome' which is not available
 CalibraCurve#source#propagate: UNNEEDED, same version is already published
 calm#source#propagate: UNNEEDED, same version is already published
 CAMERA#source#propagate: NO, package depends on 'xcms' which is not available
-CaMutQC#source#propagate: NO, package depends on 'MesKit' which is not available
+CaMutQC#source#propagate: UNNEEDED, same version is already published
 canceR#source#propagate: NO, package depends on 'cBioPortalData' which is not available
 cancerclass#source#propagate: UNNEEDED, same version is already published
 CanvasXpressBio#source#propagate: UNNEEDED, same version is already published
 cardelino#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 Cardinal#source#propagate: UNNEEDED, same version is already published
 CardinalIO#source#propagate: UNNEEDED, same version is already published
-CARDspa#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+CARDspa#source#propagate: UNNEEDED, same version is already published
 carnation#source#propagate: NO, package depends on 'GeneTonic' which is not available
 CARNIVAL#source#propagate: UNNEEDED, same version is already published
 casper#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-Category#source#propagate: YES
-categoryCompare#source#propagate: YES
-CatsCradle#source#propagate: NO, package depends on 'EBImage' which is not available
+Category#source#propagate: UNNEEDED, same version is already published
+categoryCompare#source#propagate: UNNEEDED, same version is already published
+CatsCradle#source#propagate: UNNEEDED, same version is already published
 causalASCEND#source#propagate: UNNEEDED, same version is already published
 CausalR#source#propagate: UNNEEDED, same version is already published
 cbaf#source#propagate: NO, package depends on 'cBioPortalData' which is not available
-cBioPortalData#source#propagate: NO, package depends on 'RaggedExperiment' which is not available
+cBioPortalData#source#propagate: NO, package depends on 'RTCGAToolbox' which is not available
 CBNplot#source#propagate: UNNEEDED, same version is already published
 cbpManager#source#propagate: UNNEEDED, same version is already published
 CCAFE#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
-ccfindR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-ccImpute#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-CCPlotR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-CCPROMISE#source#propagate: YES
-CDI#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-celaref#source#propagate: NO, package depends on 'MAST' which is not available
-celda#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-CellBarcode#source#propagate: YES
-cellbaseR#source#propagate: YES
-CellBench#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ccfindR#source#propagate: UNNEEDED, same version is already published
+CCPlotR#source#propagate: UNNEEDED, same version is already published
+CCPROMISE#source#propagate: UNNEEDED, same version is already published
+CDI#source#propagate: UNNEEDED, same version is already published
+celaref#source#propagate: UNNEEDED, same version is already published
+CellBarcode#source#propagate: UNNEEDED, same version is already published
+cellbaseR#source#propagate: UNNEEDED, same version is already published
+CellBench#source#propagate: UNNEEDED, same version is already published
 cellchatr#source#propagate: UNNEEDED, same version is already published
 cellity#source#propagate: UNNEEDED, same version is already published
 CellMapper#source#propagate: UNNEEDED, same version is already published
-CellMentor#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 cellmig#source#propagate: UNNEEDED, same version is already published
 cellmigRation#source#propagate: UNNEEDED, same version is already published
-CellMixS#source#propagate: NO, package depends on 'scater' which is not available
-cellNexus#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+CellMixS#source#propagate: UNNEEDED, same version is already published
 CellNOptR#source#propagate: UNNEEDED, same version is already published
+cellpaintr#source#propagate: UNNEEDED, same version is already published
 cellscape#source#propagate: UNNEEDED, same version is already published
-CellTrails#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+CellTrails#source#propagate: UNNEEDED, same version is already published
 cellxgenedp#source#propagate: UNNEEDED, same version is already published
 CEMiTool#source#propagate: UNNEEDED, same version is already published
 censcyt#source#propagate: NO, package depends on 'diffcyt' which is not available
 ceRNAnetsim#source#propagate: UNNEEDED, same version is already published
-CeTF#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+CeTF#source#propagate: UNNEEDED, same version is already published
 CexoR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 CFAssay#source#propagate: UNNEEDED, same version is already published
-cfdnakit#source#propagate: YES
+cfdnakit#source#propagate: UNNEEDED, same version is already published
 cfDNAPro#source#propagate: NO, package depends on 'plyranges' which is not available
 cfTools#source#propagate: UNNEEDED, same version is already published
 CGEN#source#propagate: UNNEEDED, same version is already published
@@ -309,20 +303,22 @@ CGHnormaliter#source#propagate: UNNEEDED, same version is already published
 CGHregions#source#propagate: UNNEEDED, same version is already published
 CGRphylo2#source#propagate: UNNEEDED, same version is already published
 ChemmineOB#source#propagate: UNNEEDED, same version is already published
-CHETAH#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-chevreulPlot#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-chevreulProcess#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-chevreulShiny#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ChemmineR#source#propagate: UNNEEDED, same version is already published
+CHETAH#source#propagate: UNNEEDED, same version is already published
+chevreulPlot#source#propagate: NO, package depends on 'chevreulProcess' which is not available
+chevreulProcess#source#propagate: NO, package depends on 'ensembldb' which is not available
+chevreulShiny#source#propagate: NO, package depends on 'chevreulProcess' which is not available
 Chicago#source#propagate: UNNEEDED, same version is already published
+chimeraviz#source#propagate: NO, package depends on 'Gviz' which is not available
 ChIPanalyser#source#propagate: NO, package depends on 'BSgenome' which is not available
 chipenrich#source#propagate: NO, package depends on 'rtracklayer' which is not available
 ChIPexoQual#source#propagate: NO, package depends on 'biovizBase' which is not available
 ChIPpeakAnno#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 ChIPQC#source#propagate: NO, package depends on 'DiffBind' which is not available
 ChIPseeker#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-chipseq#source#propagate: YES
-ChIPseqR#source#propagate: YES
-ChIPsim#source#propagate: YES
+chipseq#source#propagate: UNNEEDED, same version is already published
+ChIPseqR#source#propagate: UNNEEDED, same version is already published
+ChIPsim#source#propagate: UNNEEDED, same version is already published
 chopsticks#source#propagate: UNNEEDED, same version is already published
 Chromatograms#source#propagate: UNNEEDED, same version is already published
 chromDraw#source#propagate: UNNEEDED, same version is already published
@@ -337,8 +333,8 @@ CIMICE#source#propagate: UNNEEDED, same version is already published
 circaTime#source#propagate: UNNEEDED, same version is already published
 circRNAprofiler#source#propagate: NO, package depends on 'rtracklayer' which is not available
 CircSeqAlignTk#source#propagate: NO, package depends on 'Rhisat2' which is not available
-CiteFuse#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-CLAMP#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+CiteFuse#source#propagate: NO, package depends on 'scran' which is not available
+CLAMP#source#propagate: UNNEEDED, same version is already published
 ClassifyR#source#propagate: UNNEEDED, same version is already published
 cleanUpdTSeq#source#propagate: NO, package depends on 'BSgenome' which is not available
 CleanUpRNAseq#source#propagate: NO, package depends on 'BSgenome' which is not available
@@ -352,22 +348,22 @@ ClonalSim#source#propagate: NO, package depends on 'VariantAnnotation' which is 
 clst#source#propagate: UNNEEDED, same version is already published
 clstutils#source#propagate: UNNEEDED, same version is already published
 CluMSID#source#propagate: NO, package depends on 'MSnbase' which is not available
-ClustAll#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+ClustAll#source#propagate: UNNEEDED, same version is already published
 clustComp#source#propagate: UNNEEDED, same version is already published
-ClusterFoldSimilarity#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-ClusterGVis#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ClusterGVis#source#propagate: UNNEEDED, same version is already published
 ClusterJudge#source#propagate: UNNEEDED, same version is already published
 clusterProfiler#source#propagate: UNNEEDED, same version is already published
 clusterSeq#source#propagate: UNNEEDED, same version is already published
 ClusterSignificance#source#propagate: UNNEEDED, same version is already published
 clusterStab#source#propagate: UNNEEDED, same version is already published
-clustifyr#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+clustifyr#source#propagate: UNNEEDED, same version is already published
 ClustIRR#source#propagate: UNNEEDED, same version is already published
-clustSIGNAL#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+clustSIGNAL#source#propagate: UNNEEDED, same version is already published
 CMA#source#propagate: UNNEEDED, same version is already published
 cmapR#source#propagate: NO, package depends on 'flowCore' which is not available
+CMEnt#source#propagate: NO, package depends on 'BSgenome' which is not available
 cn.farms#source#propagate: UNNEEDED, same version is already published
-cn.mops#source#propagate: YES
+cn.mops#source#propagate: UNNEEDED, same version is already published
 CNAnorm#source#propagate: UNNEEDED, same version is already published
 CNEr#source#propagate: NO, package depends on 'rtracklayer' which is not available
 CNORdt#source#propagate: UNNEEDED, same version is already published
@@ -379,35 +375,36 @@ CNVfilteR#source#propagate: NO, package depends on 'regioneR' which is not avail
 cnvGSA#source#propagate: UNNEEDED, same version is already published
 CNViz#source#propagate: UNNEEDED, same version is already published
 CNVMetrics#source#propagate: UNNEEDED, same version is already published
-CNVPanelizer#source#propagate: YES
-CNVRanger#source#propagate: NO, package depends on 'RaggedExperiment' which is not available
-CNVrd2#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
+CNVPanelizer#source#propagate: UNNEEDED, same version is already published
+CNVRanger#source#propagate: UNNEEDED, same version is already published
 CoCiteStats#source#propagate: UNNEEDED, same version is already published
-COCOA#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+COCOA#source#propagate: NO, package depends on 'MIRA' which is not available
 codelink#source#propagate: UNNEEDED, same version is already published
-CODEX#source#propagate: YES
-CoGAPS#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+CODEX#source#propagate: UNNEEDED, same version is already published
+CoGAPS#source#propagate: UNNEEDED, same version is already published
 cogena#source#propagate: UNNEEDED, same version is already published
 cogeqc#source#propagate: UNNEEDED, same version is already published
 Cogito#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 coGPS#source#propagate: UNNEEDED, same version is already published
+cola#source#propagate: UNNEEDED, same version is already published
 comapr#source#propagate: NO, package depends on 'Gviz' which is not available
 combi#source#propagate: NO, package depends on 'phyloseq' which is not available
 coMethDMR#source#propagate: NO, package depends on 'bumphunter' which is not available
 compcodeR#source#propagate: UNNEEDED, same version is already published
 CompensAID#source#propagate: NO, package depends on 'flowCore' which is not available
 compEpiTools#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-CompoundDb#source#propagate: NO, package depends on 'ChemmineR' which is not available
+ComplexHeatmap#source#propagate: UNNEEDED, same version is already published
+CompoundDb#source#propagate: UNNEEDED, same version is already published
 ComPrAn#source#propagate: UNNEEDED, same version is already published
 compSPOT#source#propagate: UNNEEDED, same version is already published
 CONCERTDR#source#propagate: UNNEEDED, same version is already published
-concordexR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-condiments#source#propagate: NO, package depends on 'slingshot' which is not available
-CONFESS#source#propagate: NO, package depends on 'EBImage' which is not available
-conformeR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+concordexR#source#propagate: UNNEEDED, same version is already published
+condiments#source#propagate: UNNEEDED, same version is already published
+CONFESS#source#propagate: NO, package depends on 'flowCore' which is not available
+conformeR#source#propagate: UNNEEDED, same version is already published
 consensus#source#propagate: UNNEEDED, same version is already published
 ConsensusClusterPlus#source#propagate: UNNEEDED, same version is already published
-consensusOV#source#propagate: NO, package depends on 'GSVA' which is not available
+consensusOV#source#propagate: UNNEEDED, same version is already published
 consensusRegions#source#propagate: NO, package depends on 'rtracklayer' which is not available
 consensusSeekeR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 consICA#source#propagate: UNNEEDED, same version is already published
@@ -416,17 +413,16 @@ conumee#source#propagate: NO, package depends on 'minfi' which is not available
 convert#source#propagate: UNNEEDED, same version is already published
 copa#source#propagate: UNNEEDED, same version is already published
 CopyNumberPlots#source#propagate: NO, package depends on 'karyoploteR' which is not available
-Coralysis#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 coRdon#source#propagate: UNNEEDED, same version is already published
 Cormotif#source#propagate: UNNEEDED, same version is already published
 CorNetto#source#propagate: UNNEEDED, same version is already published
-corral#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+corral#source#propagate: UNNEEDED, same version is already published
 coseq#source#propagate: UNNEEDED, same version is already published
 CoSIA#source#propagate: UNNEEDED, same version is already published
 cosmiq#source#propagate: NO, package depends on 'xcms' which is not available
 cosmosR#source#propagate: NO, package depends on 'decoupleR' which is not available
 COSNet#source#propagate: UNNEEDED, same version is already published
-COTAN#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+COTAN#source#propagate: UNNEEDED, same version is already published
 countsimQC#source#propagate: UNNEEDED, same version is already published
 covEB#source#propagate: UNNEEDED, same version is already published
 CoverageView#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -434,9 +430,9 @@ covRNA#source#propagate: UNNEEDED, same version is already published
 CPSM#source#propagate: UNNEEDED, same version is already published
 cpvSNP#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 cqn#source#propagate: UNNEEDED, same version is already published
-CrcBiomeScreen#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
-CRImage#source#propagate: NO, package depends on 'EBImage' which is not available
-CRISPRball#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+CrcBiomeScreen#source#propagate: UNNEEDED, same version is already published
+CRImage#source#propagate: UNNEEDED, same version is already published
+CRISPRball#source#propagate: UNNEEDED, same version is already published
 crisprBase#source#propagate: UNNEEDED, same version is already published
 crisprBowtie#source#propagate: NO, package depends on 'BSgenome' which is not available
 crisprBwa#source#propagate: NO, package depends on 'BSgenome' which is not available
@@ -447,63 +443,62 @@ crisprShiny#source#propagate: NO, package depends on 'BSgenome' which is not ava
 crisprVerse#source#propagate: NO, package depends on 'crisprBowtie' which is not available
 crisprViz#source#propagate: NO, package depends on 'crisprDesign' which is not available
 crossarrayEWAS#source#propagate: UNNEEDED, same version is already published
-crumblr#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+crumblr#source#propagate: UNNEEDED, same version is already published
 crupR#source#propagate: NO, package depends on 'rtracklayer' which is not available
-csaw#source#propagate: YES
+csaw#source#propagate: UNNEEDED, same version is already published
 csdR#source#propagate: UNNEEDED, same version is already published
-CSOA#source#propagate: UNNEEDED, same version is already published
 CSSQ#source#propagate: NO, package depends on 'rtracklayer' which is not available
 ctc#source#propagate: UNNEEDED, same version is already published
 CTdata#source#propagate: UNNEEDED, same version is already published
 CTDquerier#source#propagate: UNNEEDED, same version is already published
-ctdR#source#propagate: NO, package depends on 'GSVA' which is not available
-CTexploreR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+ctdR#source#propagate: UNNEEDED, same version is already published
+CTexploreR#source#propagate: UNNEEDED, same version is already published
 cTRAP#source#propagate: UNNEEDED, same version is already published
 ctsGE#source#propagate: UNNEEDED, same version is already published
-CTSV#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-customCMPdb#source#propagate: NO, package depends on 'ChemmineR' which is not available
+CTSV#source#propagate: UNNEEDED, same version is already published
+customCMPdb#source#propagate: UNNEEDED, same version is already published
 cyanoFilter#source#propagate: NO, package depends on 'flowCore' which is not available
 cycle#source#propagate: UNNEEDED, same version is already published
-cydar#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+cydar#source#propagate: NO, package depends on 'flowCore' which is not available
 cypress#source#propagate: UNNEEDED, same version is already published
-CySA#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+CySA#source#propagate: NO, package depends on 'CATALYST' which is not available
 CytoDx#source#propagate: NO, package depends on 'flowCore' which is not available
 CyTOFpower#source#propagate: NO, package depends on 'diffcyt' which is not available
 cytofQC#source#propagate: NO, package depends on 'CATALYST' which is not available
 CytoGLMM#source#propagate: UNNEEDED, same version is already published
-cytoKernel#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+cytoKernel#source#propagate: UNNEEDED, same version is already published
 cytolib#source#propagate: UNNEEDED, same version is already published
 CytoMDS#source#propagate: NO, package depends on 'flowCore' which is not available
+cytoMEM#source#propagate: NO, package depends on 'flowCore' which is not available
 CytoPipeline#source#propagate: NO, package depends on 'ggcyto' which is not available
 CytoPipelineGUI#source#propagate: NO, package depends on 'CytoPipeline' which is not available
-cytoviewer#source#propagate: NO, package depends on 'EBImage' which is not available
-dada2#source#propagate: YES
+cytoviewer#source#propagate: NO, package depends on 'cytomapper' which is not available
+dada2#source#propagate: UNNEEDED, same version is already published
 dagLogo#source#propagate: NO, package depends on 'motifStack' which is not available
 daMA#source#propagate: UNNEEDED, same version is already published
 DAMEfinder#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 damidBind#source#propagate: NO, package depends on 'ensembldb' which is not available
 DaMiRseq#source#propagate: NO, package depends on 'EDASeq' which is not available
-dandelionR#source#propagate: NO, package depends on 'destiny' which is not available
+dandelionR#source#propagate: UNNEEDED, same version is already published
 DAPAR#source#propagate: NO, package depends on 'MSnbase' which is not available
 DaparToolshed#source#propagate: NO, package depends on 'QFeatures' which is not available
-dar#source#propagate: NO, package depends on 'mia' which is not available
+dar#source#propagate: NO, package depends on 'phyloseq' which is not available
 DART#source#propagate: UNNEEDED, same version is already published
 DAssemble#source#propagate: UNNEEDED, same version is already published
 daVis#source#propagate: UNNEEDED, same version is already published
-dbSequence#source#propagate: NO, package depends on 'rtracklayer' which is not available
 dcanr#source#propagate: UNNEEDED, same version is already published
 DCATS#source#propagate: UNNEEDED, same version is already published
 dcGSA#source#propagate: UNNEEDED, same version is already published
 ddCt#source#propagate: UNNEEDED, same version is already published
 ddPCRclust#source#propagate: NO, package depends on 'flowCore' which is not available
 dearseq#source#propagate: UNNEEDED, same version is already published
-debrowser#source#propagate: NO, package depends on 'sva' which is not available
+debrowser#source#propagate: UNNEEDED, same version is already published
 decemedip#source#propagate: NO, package depends on 'MEDIPS' which is not available
 DECIPHER#source#propagate: UNNEEDED, same version is already published
 decompTumor2Sig#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 decontam#source#propagate: UNNEEDED, same version is already published
 deconvR#source#propagate: NO, package depends on 'methylKit' which is not available
-DeeDeeExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+DeeDeeExperiment#source#propagate: UNNEEDED, same version is already published
 DeepPINCS#source#propagate: UNNEEDED, same version is already published
 deepSNV#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 DeepTarget#source#propagate: UNNEEDED, same version is already published
@@ -511,7 +506,7 @@ DEFormats#source#propagate: UNNEEDED, same version is already published
 DegCre#source#propagate: NO, package depends on 'InteractionSet' which is not available
 DegNorm#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 DEGraph#source#propagate: UNNEEDED, same version is already published
-DEGreport#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+DEGreport#source#propagate: UNNEEDED, same version is already published
 DEGseq#source#propagate: UNNEEDED, same version is already published
 DelayedArray#source#propagate: UNNEEDED, same version is already published
 DelayedDataFrame#source#propagate: UNNEEDED, same version is already published
@@ -522,45 +517,43 @@ DELocal#source#propagate: UNNEEDED, same version is already published
 deltaCaptureC#source#propagate: UNNEEDED, same version is already published
 deltaGseg#source#propagate: UNNEEDED, same version is already published
 DeMAND#source#propagate: UNNEEDED, same version is already published
-DeMixT#source#propagate: NO, package depends on 'sva' which is not available
+DeMixT#source#propagate: UNNEEDED, same version is already published
 demuxmix#source#propagate: UNNEEDED, same version is already published
-demuxSNP#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-DenoIST#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+demuxSNP#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
+DenoIST#source#propagate: UNNEEDED, same version is already published
 densvis#source#propagate: UNNEEDED, same version is already published
 DEP#source#propagate: NO, package depends on 'MSnbase' which is not available
 DepecheR#source#propagate: UNNEEDED, same version is already published
 DepInfeR#source#propagate: UNNEEDED, same version is already published
-DEqMS#source#propagate: UNNEEDED, same version is already published
 derfinder#source#propagate: NO, package depends on 'bumphunter' which is not available
 derfinderHelper#source#propagate: UNNEEDED, same version is already published
 DEScan2#source#propagate: NO, package depends on 'ChIPpeakAnno' which is not available
 DESeq2#source#propagate: UNNEEDED, same version is already published
 DEsingle#source#propagate: UNNEEDED, same version is already published
-destiny#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 DEsubs#source#propagate: UNNEEDED, same version is already published
 DEWSeq#source#propagate: UNNEEDED, same version is already published
-DExMA#source#propagate: NO, package depends on 'sva' which is not available
+DExMA#source#propagate: UNNEEDED, same version is already published
+DEXSeq#source#propagate: UNNEEDED, same version is already published
 DFP#source#propagate: UNNEEDED, same version is already published
 DFplyr#source#propagate: UNNEEDED, same version is already published
 DiffBind#source#propagate: NO, package depends on 'GreyListChIP' which is not available
 diffcoexp#source#propagate: UNNEEDED, same version is already published
 diffcyt#source#propagate: NO, package depends on 'flowCore' which is not available
-DifferentialRegulation#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+DifferentialRegulation#source#propagate: UNNEEDED, same version is already published
 diffGeneAnalysis#source#propagate: UNNEEDED, same version is already published
 diffHic#source#propagate: NO, package depends on 'InteractionSet' which is not available
 DiffLogo#source#propagate: UNNEEDED, same version is already published
 diffuStats#source#propagate: UNNEEDED, same version is already published
-diffUTR#source#propagate: NO, package depends on 'DEXSeq' which is not available
+diffUTR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 diggit#source#propagate: UNNEEDED, same version is already published
-Dino#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-dinoR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-DiPPER#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
+Dino#source#propagate: NO, package depends on 'scran' which is not available
+dinoR#source#propagate: UNNEEDED, same version is already published
+DiPPER#source#propagate: UNNEEDED, same version is already published
 dir.expiry#source#propagate: UNNEEDED, same version is already published
 DirichletMultinomial#source#propagate: UNNEEDED, same version is already published
 discordant#source#propagate: UNNEEDED, same version is already published
 DiscoRhythm#source#propagate: UNNEEDED, same version is already published
-distinct#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-dittoSeq#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+distinct#source#propagate: UNNEEDED, same version is already published
 divergence#source#propagate: UNNEEDED, same version is already published
 dks#source#propagate: UNNEEDED, same version is already published
 DMCFB#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -573,65 +566,61 @@ DNABarcodeCompatibility#source#propagate: UNNEEDED, same version is already publ
 DNABarcodes#source#propagate: UNNEEDED, same version is already published
 DNAcopy#source#propagate: UNNEEDED, same version is already published
 DNAcycP2#source#propagate: UNNEEDED, same version is already published
-dnaEPICO#source#propagate: NO, package depends on 'minfi' which is not available
 DNAshapeR#source#propagate: UNNEEDED, same version is already published
 DNEA#source#propagate: UNNEEDED, same version is already published
 dominatR#source#propagate: UNNEEDED, same version is already published
-dominoSignal#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-doppelgangR#source#propagate: NO, package depends on 'sva' which is not available
+dominoSignal#source#propagate: UNNEEDED, same version is already published
+doppelgangR#source#propagate: UNNEEDED, same version is already published
 Doscheda#source#propagate: UNNEEDED, same version is already published
 DOSE#source#propagate: UNNEEDED, same version is already published
 doseR#source#propagate: UNNEEDED, same version is already published
-DOtools#source#propagate: NO, package depends on 'zellkonverter' which is not available
 DOTSeq#source#propagate: NO, package depends on 'BSgenome' which is not available
 doubletrouble#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 drawProteins#source#propagate: UNNEEDED, same version is already published
-dreamlet#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+dreamlet#source#propagate: NO, package depends on 'zenith' which is not available
 DRIMSeq#source#propagate: UNNEEDED, same version is already published
 DriverNet#source#propagate: UNNEEDED, same version is already published
+drugfindR#source#propagate: UNNEEDED, same version is already published
 drugTargetInteractions#source#propagate: NO, package depends on 'ensembldb' which is not available
 DrugVsDisease#source#propagate: UNNEEDED, same version is already published
 DSS#source#propagate: NO, package depends on 'bsseq' which is not available
 dStruct#source#propagate: UNNEEDED, same version is already published
 DTA#source#propagate: UNNEEDED, same version is already published
-DuckDBArray#source#propagate: YES
-DuckDBGRanges#source#propagate: UNNEEDED, same version is already published
-DuckDBSpatial#source#propagate: UNNEEDED, same version is already published
 Dune#source#propagate: UNNEEDED, same version is already published
 DuplexDiscovereR#source#propagate: NO, package depends on 'InteractionSet' which is not available
 dupRadar#source#propagate: UNNEEDED, same version is already published
 dyebias#source#propagate: UNNEEDED, same version is already published
 DynDoc#source#propagate: UNNEEDED, same version is already published
-easier#source#propagate: NO, package depends on 'progeny' which is not available
 easylift#source#propagate: NO, package depends on 'rtracklayer' which is not available
 easyreporting#source#propagate: UNNEEDED, same version is already published
 easyRNASeq#source#propagate: NO, package depends on 'genomeIntervals' which is not available
 EBarrays#source#propagate: UNNEEDED, same version is already published
 EBcoexpress#source#propagate: UNNEEDED, same version is already published
+EBImage#source#propagate: UNNEEDED, same version is already published
 EBSEA#source#propagate: UNNEEDED, same version is already published
 EBSeq#source#propagate: UNNEEDED, same version is already published
-ECLIPSE#source#propagate: NO, package depends on 'scRepertoire' which is not available
+ECLIPSE#source#propagate: UNNEEDED, same version is already published
 ecolitk#source#propagate: UNNEEDED, same version is already published
 EDASeq#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-edge#source#propagate: NO, package depends on 'sva' which is not available
+edge#source#propagate: UNNEEDED, same version is already published
+edgeR#source#propagate: UNNEEDED, same version is already published
 EDIRquery#source#propagate: NO, package depends on 'InteractionSet' which is not available
 eds#source#propagate: UNNEEDED, same version is already published
 EGAD#source#propagate: UNNEEDED, same version is already published
-EGSEA#source#propagate: NO, package depends on 'GSVA' which is not available
-eiR#source#propagate: NO, package depends on 'ChemmineR' which is not available
+EGSEA#source#propagate: UNNEEDED, same version is already published
+eiR#source#propagate: UNNEEDED, same version is already published
 eisaR#source#propagate: UNNEEDED, same version is already published
 ELMER#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-ELViS#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+ELViS#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 EMDomics#source#propagate: UNNEEDED, same version is already published
 EMMA#source#propagate: UNNEEDED, same version is already published
 EmpiricalBrownsMethod#source#propagate: UNNEEDED, same version is already published
-EMTscore#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+EMTscore#source#propagate: UNNEEDED, same version is already published
 EnhancedVolcano#source#propagate: UNNEEDED, same version is already published
 EnMCB#source#propagate: UNNEEDED, same version is already published
-ENmix#source#propagate: NO, package depends on 'minfi' which is not available
 EnrichDO#source#propagate: UNNEEDED, same version is already published
-EnrichedHeatmap#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-enrichmet#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+EnrichedHeatmap#source#propagate: UNNEEDED, same version is already published
+enrichmet#source#propagate: UNNEEDED, same version is already published
 enrichplot#source#propagate: UNNEEDED, same version is already published
 enrichViewNet#source#propagate: UNNEEDED, same version is already published
 ensembldb#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
@@ -639,13 +628,13 @@ epialleleR#source#propagate: UNNEEDED, same version is already published
 EpiCompare#source#propagate: NO, package depends on 'ChIPseeker' which is not available
 epidecodeR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 EpiDISH#source#propagate: UNNEEDED, same version is already published
-epigenomix#source#propagate: YES
+epigenomix#source#propagate: UNNEEDED, same version is already published
 epigraHMM#source#propagate: NO, package depends on 'rtracklayer' which is not available
 epimutacions#source#propagate: NO, package depends on 'minfi' which is not available
 epiNEM#source#propagate: UNNEEDED, same version is already published
 EpipwR#source#propagate: UNNEEDED, same version is already published
-epiregulon#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-epiregulon.extra#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+epiregulon#source#propagate: NO, package depends on 'motifmatchr' which is not available
+epiregulon.extra#source#propagate: NO, package depends on 'epiregulon' which is not available
 epiRomics#source#propagate: NO, package depends on 'annotatr' which is not available
 epiSeeker#source#propagate: NO, package depends on 'bsseq' which is not available
 epistack#source#propagate: UNNEEDED, same version is already published
@@ -654,22 +643,23 @@ EpiTxDb#source#propagate: NO, package depends on 'GenomicFeatures' which is not 
 epivizr#source#propagate: NO, package depends on 'epivizrData' which is not available
 epivizrChart#source#propagate: NO, package depends on 'epivizrData' which is not available
 epivizrData#source#propagate: NO, package depends on 'OrganismDbi' which is not available
+epivizrServer#source#propagate: UNNEEDED, same version is already published
 epivizrStandalone#source#propagate: NO, package depends on 'epivizr' which is not available
 erccdashboard#source#propagate: UNNEEDED, same version is already published
 ERSSA#source#propagate: UNNEEDED, same version is already published
 esATAC#source#propagate: NO, package depends on 'pipeFrame' which is not available
 escape#source#propagate: UNNEEDED, same version is already published
-escheR#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+escheR#source#propagate: UNNEEDED, same version is already published
 esetVis#source#propagate: UNNEEDED, same version is already published
-eudysbiome#source#propagate: YES
+eudysbiome#source#propagate: UNNEEDED, same version is already published
 evaluomeR#source#propagate: UNNEEDED, same version is already published
 EventPointer#source#propagate: NO, package depends on 'SGSeq' which is not available
-EWCE#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+EWCE#source#propagate: UNNEEDED, same version is already published
 ExCluster#source#propagate: NO, package depends on 'rtracklayer' which is not available
 ExiMiR#source#propagate: UNNEEDED, same version is already published
 ExperimentHub#source#propagate: UNNEEDED, same version is already published
 ExperimentHubData#source#propagate: NO, package depends on 'AnnotationHubData' which is not available
-ExperimentSubset#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ExperimentSubset#source#propagate: UNNEEDED, same version is already published
 ExploreModelMatrix#source#propagate: UNNEEDED, same version is already published
 ExpoRiskR#source#propagate: UNNEEDED, same version is already published
 extraChIPs#source#propagate: NO, package depends on 'InteractionSet' which is not available
@@ -687,26 +677,26 @@ fCCAC#source#propagate: NO, package depends on 'genomation' which is not availab
 fCI#source#propagate: UNNEEDED, same version is already published
 fcScan#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 fdrame#source#propagate: UNNEEDED, same version is already published
-FEAST#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+FEAST#source#propagate: UNNEEDED, same version is already published
 FeatSeekR#source#propagate: UNNEEDED, same version is already published
 fenr#source#propagate: UNNEEDED, same version is already published
 ffpe#source#propagate: NO, package depends on 'lumi' which is not available
 fgga#source#propagate: UNNEEDED, same version is already published
 FGNet#source#propagate: UNNEEDED, same version is already published
 fgsea#source#propagate: UNNEEDED, same version is already published
-FilterFFPE#source#propagate: YES
+FilterFFPE#source#propagate: UNNEEDED, same version is already published
 findIPs#source#propagate: UNNEEDED, same version is already published
 FindIT2#source#propagate: NO, package depends on 'rtracklayer' which is not available
 FinfoMDS#source#propagate: NO, package depends on 'phyloseq' which is not available
-FISHalyseR#source#propagate: NO, package depends on 'EBImage' which is not available
-fishash#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-fishpond#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+FISHalyseR#source#propagate: UNNEEDED, same version is already published
+fishash#source#propagate: UNNEEDED, same version is already published
+fishpond#source#propagate: UNNEEDED, same version is already published
 FitHiC#source#propagate: UNNEEDED, same version is already published
 flagme#source#propagate: NO, package depends on 'xcms' which is not available
 FLAMES#source#propagate: NO, package depends on 'bambu' which is not available
 flowAI#source#propagate: NO, package depends on 'flowCore' which is not available
 flowBeads#source#propagate: NO, package depends on 'flowCore' which is not available
-flowcatchR#source#propagate: NO, package depends on 'EBImage' which is not available
+flowcatchR#source#propagate: UNNEEDED, same version is already published
 flowCHIC#source#propagate: NO, package depends on 'flowCore' which is not available
 flowClean#source#propagate: NO, package depends on 'flowCore' which is not available
 flowCut#source#propagate: NO, package depends on 'flowCore' which is not available
@@ -723,7 +713,7 @@ flowTime#source#propagate: NO, package depends on 'flowCore' which is not availa
 flowTrans#source#propagate: NO, package depends on 'flowCore' which is not available
 flowViz#source#propagate: NO, package depends on 'flowCore' which is not available
 flowVS#source#propagate: NO, package depends on 'flowCore' which is not available
-fmcsR#source#propagate: NO, package depends on 'ChemmineR' which is not available
+fmcsR#source#propagate: UNNEEDED, same version is already published
 fmrs#source#propagate: UNNEEDED, same version is already published
 fourSynergy#source#propagate: NO, package depends on 'karyoploteR' which is not available
 fRagmentomics#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
@@ -749,26 +739,27 @@ GBScleanR#source#propagate: UNNEEDED, same version is already published
 gcapc#source#propagate: NO, package depends on 'BSgenome' which is not available
 gcatest#source#propagate: UNNEEDED, same version is already published
 GCPtools#source#propagate: UNNEEDED, same version is already published
+gCrisprTools#source#propagate: UNNEEDED, same version is already published
 gcrma#source#propagate: UNNEEDED, same version is already published
 GDCRNATools#source#propagate: UNNEEDED, same version is already published
 gDNAx#source#propagate: NO, package depends on 'GenomicFiles' which is not available
 gDR#source#propagate: UNNEEDED, same version is already published
 gDRcore#source#propagate: UNNEEDED, same version is already published
-gDRimport#source#propagate: YES
-gDRplots#source#propagate: YES
+gDRimport#source#propagate: UNNEEDED, same version is already published
+gDRplots#source#propagate: UNNEEDED, same version is already published
 gDRstyle#source#propagate: UNNEEDED, same version is already published
 gDRutils#source#propagate: UNNEEDED, same version is already published
 GDSAnnotator#source#propagate: UNNEEDED, same version is already published
 GDSArray#source#propagate: UNNEEDED, same version is already published
 gdscloud#source#propagate: UNNEEDED, same version is already published
 gdsfmt#source#propagate: UNNEEDED, same version is already published
-GeDi#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+GeDi#source#propagate: UNNEEDED, same version is already published
 GEM#source#propagate: UNNEEDED, same version is already published
 gemini#source#propagate: UNNEEDED, same version is already published
 gemma.R#source#propagate: UNNEEDED, same version is already published
 genArise#source#propagate: UNNEEDED, same version is already published
 geneAttribution#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-GeneBreak#source#propagate: YES
+GeneBreak#source#propagate: UNNEEDED, same version is already published
 geneClassifiers#source#propagate: UNNEEDED, same version is already published
 geneClusterPattern#source#propagate: NO, package depends on 'trackViewer' which is not available
 GeneExpressionSignature#source#propagate: UNNEEDED, same version is already published
@@ -788,13 +779,13 @@ GENESIS#source#propagate: UNNEEDED, same version is already published
 GeneStructureTools#source#propagate: NO, package depends on 'Gviz' which is not available
 geNetClassifier#source#propagate: UNNEEDED, same version is already published
 GeneticsPed#source#propagate: UNNEEDED, same version is already published
-GeneTonic#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+GeneTonic#source#propagate: NO, package depends on 'mosdef' which is not available
 GENIE3#source#propagate: UNNEEDED, same version is already published
 genomation#source#propagate: NO, package depends on 'BSgenome' which is not available
 GenomAutomorphism#source#propagate: UNNEEDED, same version is already published
 GenomeInfoDb#source#propagate: UNNEEDED, same version is already published
 genomes#source#propagate: UNNEEDED, same version is already published
-GenomicAlignments#source#propagate: YES
+GenomicAlignments#source#propagate: UNNEEDED, same version is already published
 GenomicCoordinates#source#propagate: NO, package depends on 'InteractionSet' which is not available
 GenomicDataCommons#source#propagate: UNNEEDED, same version is already published
 GenomicDistributions#source#propagate: UNNEEDED, same version is already published
@@ -806,7 +797,7 @@ GenomicOZone#source#propagate: NO, package depends on 'ggbio' which is not avail
 GenomicPlot#source#propagate: NO, package depends on 'rtracklayer' which is not available
 GenomicRanges#source#propagate: UNNEEDED, same version is already published
 GenomicScores#source#propagate: UNNEEDED, same version is already published
-GenomicSuperSignature#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+GenomicSuperSignature#source#propagate: UNNEEDED, same version is already published
 GenomicTuples#source#propagate: UNNEEDED, same version is already published
 GenProSeq#source#propagate: UNNEEDED, same version is already published
 GeoDiff#source#propagate: UNNEEDED, same version is already published
@@ -816,45 +807,43 @@ geomeTriD#source#propagate: NO, package depends on 'InteractionSet' which is not
 GeomxTools#source#propagate: UNNEEDED, same version is already published
 GEOquery#source#propagate: UNNEEDED, same version is already published
 GEOsubmission#source#propagate: UNNEEDED, same version is already published
-GeoTcgaData#source#propagate: UNNEEDED, same version is already published
-gep2pep#source#propagate: YES
+gep2pep#source#propagate: UNNEEDED, same version is already published
 gesel#source#propagate: UNNEEDED, same version is already published
 getDEE2#source#propagate: UNNEEDED, same version is already published
 geva#source#propagate: UNNEEDED, same version is already published
 GEWIST#source#propagate: UNNEEDED, same version is already published
-GExPipe#source#propagate: NO, package depends on 'sva' which is not available
-geyser#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+GExPipe#source#propagate: UNNEEDED, same version is already published
+geyser#source#propagate: UNNEEDED, same version is already published
 gg4way#source#propagate: UNNEEDED, same version is already published
 ggkegg#source#propagate: UNNEEDED, same version is already published
 ggmanh#source#propagate: UNNEEDED, same version is already published
 ggmsa#source#propagate: UNNEEDED, same version is already published
 GGPA#source#propagate: UNNEEDED, same version is already published
-ggsc#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ggsc#source#propagate: UNNEEDED, same version is already published
 ggseqalign#source#propagate: UNNEEDED, same version is already published
-ggspavis#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+ggspavis#source#propagate: UNNEEDED, same version is already published
 ggtree#source#propagate: UNNEEDED, same version is already published
 ggtreeDendro#source#propagate: UNNEEDED, same version is already published
 ggtreeExtra#source#propagate: UNNEEDED, same version is already published
 ggtreeSpace#source#propagate: UNNEEDED, same version is already published
 GIGSEA#source#propagate: UNNEEDED, same version is already published
 ginmappeR#source#propagate: UNNEEDED, same version is already published
-gINTomics#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 GLAD#source#propagate: UNNEEDED, same version is already published
 GladiaTOX#source#propagate: UNNEEDED, same version is already published
-Glimma#source#propagate: UNNEEDED, same version is already published
-glmGamPoi#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+glmGamPoi#source#propagate: UNNEEDED, same version is already published
 glmSparseNet#source#propagate: NO, package depends on 'TCGAutils' which is not available
-GlobalAncova#source#propagate: YES
+GlobalAncova#source#propagate: UNNEEDED, same version is already published
 globalSeq#source#propagate: UNNEEDED, same version is already published
 globaltest#source#propagate: UNNEEDED, same version is already published
-GloScope#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+GloScope#source#propagate: UNNEEDED, same version is already published
 glycoTraitR#source#propagate: UNNEEDED, same version is already published
 gmapR#source#propagate: NO, package depends on 'rtracklayer' which is not available
-GmicR#source#propagate: YES
+GmicR#source#propagate: UNNEEDED, same version is already published
+gmoviz#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 GMRP#source#propagate: UNNEEDED, same version is already published
 GNOSIS#source#propagate: NO, package depends on 'cBioPortalData' which is not available
 GOaGO#source#propagate: UNNEEDED, same version is already published
-goatea#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+goatea#source#propagate: UNNEEDED, same version is already published
 GOexpress#source#propagate: UNNEEDED, same version is already published
 GOfan#source#propagate: UNNEEDED, same version is already published
 GOfuncR#source#propagate: UNNEEDED, same version is already published
@@ -863,7 +852,7 @@ goProfiles#source#propagate: UNNEEDED, same version is already published
 GOSemSim#source#propagate: UNNEEDED, same version is already published
 goseq#source#propagate: NO, package depends on 'rtracklayer' which is not available
 goSorensen#source#propagate: UNNEEDED, same version is already published
-GOstats#source#propagate: YES
+GOstats#source#propagate: UNNEEDED, same version is already published
 GOTHiC#source#propagate: NO, package depends on 'BSgenome' which is not available
 goTools#source#propagate: UNNEEDED, same version is already published
 GPA#source#propagate: UNNEEDED, same version is already published
@@ -874,27 +863,26 @@ graper#source#propagate: UNNEEDED, same version is already published
 graph#source#propagate: UNNEEDED, same version is already published
 GraphAlignment#source#propagate: UNNEEDED, same version is already published
 GraphAT#source#propagate: UNNEEDED, same version is already published
-GraphExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+GraphExperiment#source#propagate: UNNEEDED, same version is already published
 graphite#source#propagate: UNNEEDED, same version is already published
-grayleafspotr#source#propagate: NO, package depends on 'EBImage' which is not available
+grayleafspotr#source#propagate: UNNEEDED, same version is already published
 GRENITS#source#propagate: UNNEEDED, same version is already published
 GreyListChIP#source#propagate: NO, package depends on 'BSgenome' which is not available
 GRmetrics#source#propagate: UNNEEDED, same version is already published
 groHMM#source#propagate: NO, package depends on 'rtracklayer' which is not available
 growkar#source#propagate: UNNEEDED, same version is already published
-GSABenchmark#source#propagate: NO, package depends on 'decoupleR' which is not available
 GSALightning#source#propagate: UNNEEDED, same version is already published
 GSAR#source#propagate: UNNEEDED, same version is already published
 gscreend#source#propagate: UNNEEDED, same version is already published
-GSEABase#source#propagate: YES
+GSEABase#source#propagate: UNNEEDED, same version is already published
 GSEABenchmarkeR#source#propagate: NO, package depends on 'EnrichmentBrowser' which is not available
-GSEAlens#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+GSEAlens#source#propagate: UNNEEDED, same version is already published
 GSEAlm#source#propagate: UNNEEDED, same version is already published
 GSEAmining#source#propagate: UNNEEDED, same version is already published
 gsean#source#propagate: UNNEEDED, same version is already published
 GSgalgoR#source#propagate: UNNEEDED, same version is already published
 GSReg#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-GSRI#source#propagate: YES
+GSRI#source#propagate: UNNEEDED, same version is already published
 gtrellis#source#propagate: UNNEEDED, same version is already published
 GUIDEseq#source#propagate: NO, package depends on 'CRISPRseek' which is not available
 Guitar#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
@@ -905,11 +893,10 @@ gwasurvivr#source#propagate: NO, package depends on 'VariantAnnotation' which is
 GWENA#source#propagate: UNNEEDED, same version is already published
 gypsum#source#propagate: UNNEEDED, same version is already published
 h5mread#source#propagate: UNNEEDED, same version is already published
-h5vc#source#propagate: YES
-hammers#source#propagate: NO, package depends on 'scLang' which is not available
+h5vc#source#propagate: UNNEEDED, same version is already published
 hapFabia#source#propagate: UNNEEDED, same version is already published
 Harman#source#propagate: UNNEEDED, same version is already published
-HarmonizR#source#propagate: NO, package depends on 'sva' which is not available
+HarmonizR#source#propagate: UNNEEDED, same version is already published
 HDF5Array#source#propagate: UNNEEDED, same version is already published
 HDTD#source#propagate: UNNEEDED, same version is already published
 hdxmsqc#source#propagate: NO, package depends on 'QFeatures' which is not available
@@ -934,34 +921,32 @@ hierGWAS#source#propagate: UNNEEDED, same version is already published
 hierinf#source#propagate: UNNEEDED, same version is already published
 HilbertCurve#source#propagate: UNNEEDED, same version is already published
 HilbertVis#source#propagate: UNNEEDED, same version is already published
-HiLDA#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 hipathia#source#propagate: UNNEEDED, same version is already published
-HIPPO#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+HIPPO#source#propagate: UNNEEDED, same version is already published
 HIREewas#source#propagate: UNNEEDED, same version is already published
 HiSpaR#source#propagate: NO, package depends on 'HiCExperiment' which is not available
 HistoImagePlot#source#propagate: NO, package depends on 'imageFeatureTCGA' which is not available
 HiTC#source#propagate: NO, package depends on 'rtracklayer' which is not available
 HMMcopy#source#propagate: UNNEEDED, same version is already published
-HoloFoodR#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
-hoodscanR#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+HoloFoodR#source#propagate: UNNEEDED, same version is already published
+hoodscanR#source#propagate: UNNEEDED, same version is already published
 hopach#source#propagate: UNNEEDED, same version is already published
 HPAanalyze#source#propagate: UNNEEDED, same version is already published
 hpar#source#propagate: UNNEEDED, same version is already published
 HPiP#source#propagate: UNNEEDED, same version is already published
-HTAN#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 HTqPCR#source#propagate: UNNEEDED, same version is already published
 HTSFilter#source#propagate: UNNEEDED, same version is already published
 HuBMAPR#source#propagate: UNNEEDED, same version is already published
 HubPub#source#propagate: UNNEEDED, same version is already published
 hummingbird#source#propagate: UNNEEDED, same version is already published
 HVP#source#propagate: UNNEEDED, same version is already published
-HybridExpress#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+HybridExpress#source#propagate: UNNEEDED, same version is already published
 HybridMTest#source#propagate: UNNEEDED, same version is already published
 hyperdraw#source#propagate: UNNEEDED, same version is already published
 hypergraph#source#propagate: UNNEEDED, same version is already published
 iASeq#source#propagate: UNNEEDED, same version is already published
 iasva#source#propagate: UNNEEDED, same version is already published
-Ibex#source#propagate: NO, package depends on 'immApex' which is not available
+Ibex#source#propagate: UNNEEDED, same version is already published
 ibh#source#propagate: UNNEEDED, same version is already published
 iBMQ#source#propagate: UNNEEDED, same version is already published
 iCARE#source#propagate: UNNEEDED, same version is already published
@@ -970,31 +955,30 @@ icetea#source#propagate: NO, package depends on 'GenomicFeatures' which is not a
 iCheck#source#propagate: NO, package depends on 'lumi' which is not available
 iChip#source#propagate: UNNEEDED, same version is already published
 iClusterPlus#source#propagate: UNNEEDED, same version is already published
-iCNV#source#propagate: YES
+iCNV#source#propagate: UNNEEDED, same version is already published
 iCOBRA#source#propagate: UNNEEDED, same version is already published
 iconic#source#propagate: UNNEEDED, same version is already published
 ideal#source#propagate: NO, package depends on 'mosdef' which is not available
 IdeoViz#source#propagate: NO, package depends on 'rtracklayer' which is not available
 idiogram#source#propagate: UNNEEDED, same version is already published
-idpr#source#propagate: UNNEEDED, same version is already published
 idr2d#source#propagate: UNNEEDED, same version is already published
 IFAA#source#propagate: UNNEEDED, same version is already published
 igblastr#source#propagate: UNNEEDED, same version is already published
 iGC#source#propagate: UNNEEDED, same version is already published
 IgGeneUsage#source#propagate: UNNEEDED, same version is already published
-igvR#source#propagate: NO, package depends on 'rtracklayer' which is not available
+igvR#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 igvShiny#source#propagate: UNNEEDED, same version is already published
 IHW#source#propagate: UNNEEDED, same version is already published
 illuminaio#source#propagate: UNNEEDED, same version is already published
-ILoReg#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-imageFeatureTCGA#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+ILoReg#source#propagate: UNNEEDED, same version is already published
+imageFeatureTCGA#source#propagate: NO, package depends on 'TCGAutils' which is not available
 imageTCGA#source#propagate: UNNEEDED, same version is already published
-imageTCGAutils#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-imcRtools#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+imageTCGAutils#source#propagate: UNNEEDED, same version is already published
+imcRtools#source#propagate: NO, package depends on 'cytomapper' which is not available
 IMMAN#source#propagate: UNNEEDED, same version is already published
-immApex#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-immGLIPH#source#propagate: NO, package depends on 'immApex' which is not available
-immLynx#source#propagate: NO, package depends on 'immApex' which is not available
+immApex#source#propagate: UNNEEDED, same version is already published
+immGLIPH#source#propagate: UNNEEDED, same version is already published
+immLynx#source#propagate: UNNEEDED, same version is already published
 immReferent#source#propagate: UNNEEDED, same version is already published
 immunoClust#source#propagate: NO, package depends on 'flowCore' which is not available
 immunogenViewer#source#propagate: UNNEEDED, same version is already published
@@ -1002,7 +986,6 @@ IMPCdata#source#propagate: UNNEEDED, same version is already published
 impute#source#propagate: UNNEEDED, same version is already published
 INDEED#source#propagate: UNNEEDED, same version is already published
 iNETgrate#source#propagate: NO, package depends on 'minfi' which is not available
-infercnv#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 inferRecom#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 infinityFlow#source#propagate: NO, package depends on 'flowCore' which is not available
 Informeasure#source#propagate: UNNEEDED, same version is already published
@@ -1014,36 +997,29 @@ InTAD#source#propagate: NO, package depends on 'rtracklayer' which is not availa
 intansv#source#propagate: NO, package depends on 'ggbio' which is not available
 IntegratedLearner#source#propagate: UNNEEDED, same version is already published
 interacCircos#source#propagate: UNNEEDED, same version is already published
-InteractiveComplexHeatmap#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+InteractiveComplexHeatmap#source#propagate: UNNEEDED, same version is already published
 IntEREst#source#propagate: NO, package depends on 'GenomicFiles' which is not available
 IntramiRExploreR#source#propagate: UNNEEDED, same version is already published
 IntrinsicScan#source#propagate: UNNEEDED, same version is already published
 iPath#source#propagate: UNNEEDED, same version is already published
 ipdDb#source#propagate: UNNEEDED, same version is already published
-IPO#source#propagate: NO, package depends on 'xcms' which is not available
 IRanges#source#propagate: UNNEEDED, same version is already published
 ISAnalytics#source#propagate: UNNEEDED, same version is already published
 iscream#source#propagate: UNNEEDED, same version is already published
-iSEE#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 iSEEde#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEfier#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEhex#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEhub#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-iSEEid#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEindex#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+iSEEhub#source#propagate: NO, package depends on 'iSEE' which is not available
 iSEEpathways#source#propagate: NO, package depends on 'iSEE' which is not available
 iSEEtree#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEu#source#propagate: NO, package depends on 'iSEE' which is not available
 iSeq#source#propagate: UNNEEDED, same version is already published
 ISLET#source#propagate: UNNEEDED, same version is already published
-islify#source#propagate: NO, package depends on 'RBioFormats' which is not available
+islify#source#propagate: UNNEEDED, same version is already published
 isobar#source#propagate: UNNEEDED, same version is already published
 IsoBayes#source#propagate: UNNEEDED, same version is already published
 IsoCorrectoR#source#propagate: UNNEEDED, same version is already published
 IsoCorrectoRGUI#source#propagate: UNNEEDED, same version is already published
-IsoformSwitchAnalyzeR#source#propagate: NO, package depends on 'DEXSeq' which is not available
+IsoformSwitchAnalyzeR#source#propagate: NO, package depends on 'BSgenome' which is not available
 ISoLDE#source#propagate: UNNEEDED, same version is already published
-isomiRs#source#propagate: NO, package depends on 'DEGreport' which is not available
+isomiRs#source#propagate: UNNEEDED, same version is already published
 IsoNetAnalyzeR#source#propagate: NO, package depends on 'ensembldb' which is not available
 ITALICS#source#propagate: UNNEEDED, same version is already published
 iterativeBMA#source#propagate: UNNEEDED, same version is already published
@@ -1051,9 +1027,9 @@ iterativeBMAsurv#source#propagate: UNNEEDED, same version is already published
 IVAS#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 ivygapSE#source#propagate: UNNEEDED, same version is already published
 IWTomics#source#propagate: UNNEEDED, same version is already published
-jazzPanda#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+jazzPanda#source#propagate: UNNEEDED, same version is already published
 jvecfor#source#propagate: UNNEEDED, same version is already published
-karioCaS#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
+karioCaS#source#propagate: UNNEEDED, same version is already published
 karyoploteR#source#propagate: NO, package depends on 'regioneR' which is not available
 katdetectr#source#propagate: NO, package depends on 'BSgenome' which is not available
 KBoost#source#propagate: UNNEEDED, same version is already published
@@ -1067,6 +1043,7 @@ KEGGREST#source#propagate: UNNEEDED, same version is already published
 KinSwingR#source#propagate: UNNEEDED, same version is already published
 kissDE#source#propagate: NO, package depends on 'DSS' which is not available
 kmcut#source#propagate: UNNEEDED, same version is already published
+knowYourCG#source#propagate: UNNEEDED, same version is already published
 koinar#source#propagate: UNNEEDED, same version is already published
 LACE#source#propagate: UNNEEDED, same version is already published
 LACHESIS#source#propagate: UNNEEDED, same version is already published
@@ -1076,13 +1053,13 @@ ldblock#source#propagate: UNNEEDED, same version is already published
 LEA#source#propagate: UNNEEDED, same version is already published
 leapR#source#propagate: UNNEEDED, same version is already published
 LedPred#source#propagate: UNNEEDED, same version is already published
-lefser#source#propagate: NO, package depends on 'mia' which is not available
-lemur#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+lefser#source#propagate: UNNEEDED, same version is already published
+lemur#source#propagate: UNNEEDED, same version is already published
 les#source#propagate: UNNEEDED, same version is already published
 levi#source#propagate: UNNEEDED, same version is already published
 lfa#source#propagate: UNNEEDED, same version is already published
 Lheuristic#source#propagate: UNNEEDED, same version is already published
-limma#source#propagate: YES
+limma#source#propagate: UNNEEDED, same version is already published
 limmaGUI#source#propagate: UNNEEDED, same version is already published
 limpa#source#propagate: UNNEEDED, same version is already published
 limpca#source#propagate: UNNEEDED, same version is already published
@@ -1095,15 +1072,14 @@ LIPIDIFy#source#propagate: UNNEEDED, same version is already published
 lipidr#source#propagate: UNNEEDED, same version is already published
 LipidTrend#source#propagate: UNNEEDED, same version is already published
 LiquidAssociation#source#propagate: UNNEEDED, same version is already published
-lisaClust#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+lisaClust#source#propagate: UNNEEDED, same version is already published
 lmdme#source#propagate: UNNEEDED, same version is already published
 lncRna#source#propagate: UNNEEDED, same version is already published
 LOBSTAHS#source#propagate: NO, package depends on 'xcms' which is not available
 loci2path#source#propagate: UNNEEDED, same version is already published
 logicFS#source#propagate: UNNEEDED, same version is already published
 LOLA#source#propagate: UNNEEDED, same version is already published
-looking4clusters#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-LoomExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+LoomExperiment#source#propagate: UNNEEDED, same version is already published
 loopQTL#source#propagate: NO, package depends on 'InteractionSet' which is not available
 LPE#source#propagate: UNNEEDED, same version is already published
 lpNet#source#propagate: UNNEEDED, same version is already published
@@ -1113,7 +1089,7 @@ LRcell#source#propagate: UNNEEDED, same version is already published
 LRDE#source#propagate: UNNEEDED, same version is already published
 lumi#source#propagate: NO, package depends on 'methylumi' which is not available
 M3C#source#propagate: UNNEEDED, same version is already published
-M3Drop#source#propagate: NO, package depends on 'scater' which is not available
+M3Drop#source#propagate: UNNEEDED, same version is already published
 m6Aboost#source#propagate: NO, package depends on 'rtracklayer' which is not available
 Maaslin2#source#propagate: UNNEEDED, same version is already published
 maaslin3#source#propagate: UNNEEDED, same version is already published
@@ -1135,39 +1111,39 @@ MantelCorr#source#propagate: UNNEEDED, same version is already published
 MAPFX#source#propagate: NO, package depends on 'flowCore' which is not available
 maPredictDSC#source#propagate: UNNEEDED, same version is already published
 mapscape#source#propagate: UNNEEDED, same version is already published
-markeR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+markeR#source#propagate: UNNEEDED, same version is already published
 marr#source#propagate: UNNEEDED, same version is already published
 marray#source#propagate: UNNEEDED, same version is already published
-martini#source#propagate: UNNEEDED, same version is already published
 maser#source#propagate: NO, package depends on 'rtracklayer' which is not available
 maSigPro#source#propagate: UNNEEDED, same version is already published
 maskBAD#source#propagate: UNNEEDED, same version is already published
 MassArray#source#propagate: UNNEEDED, same version is already published
 massiR#source#propagate: UNNEEDED, same version is already published
 MassSpecWavelet#source#propagate: UNNEEDED, same version is already published
-MAST#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-mastR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+MAST#source#propagate: UNNEEDED, same version is already published
+mastR#source#propagate: UNNEEDED, same version is already published
 matchBox#source#propagate: UNNEEDED, same version is already published
 MatrixGenerics#source#propagate: UNNEEDED, same version is already published
+MatrixQCvis#source#propagate: UNNEEDED, same version is already published
 MatrixRider#source#propagate: NO, package depends on 'TFBSTools' which is not available
 matter#source#propagate: UNNEEDED, same version is already published
 MBAmethyl#source#propagate: UNNEEDED, same version is already published
 MBASED#source#propagate: UNNEEDED, same version is already published
 MBCB#source#propagate: UNNEEDED, same version is already published
 MBECS#source#propagate: NO, package depends on 'phyloseq' which is not available
-mbkmeans#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+mbkmeans#source#propagate: UNNEEDED, same version is already published
 mBPCR#source#propagate: UNNEEDED, same version is already published
 MBQN#source#propagate: UNNEEDED, same version is already published
 mbQTL#source#propagate: UNNEEDED, same version is already published
 MBttest#source#propagate: UNNEEDED, same version is already published
 MCbiclust#source#propagate: UNNEEDED, same version is already published
+mCSEA#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 mdp#source#propagate: UNNEEDED, same version is already published
 mdqc#source#propagate: UNNEEDED, same version is already published
 MDSvis#source#propagate: NO, package depends on 'CytoMDS' which is not available
-MDTS#source#propagate: YES
+MDTS#source#propagate: UNNEEDED, same version is already published
 MeasurementError.cor#source#propagate: UNNEEDED, same version is already published
-MEAT#source#propagate: NO, package depends on 'RPMM' which is not available
-MEB#source#propagate: NO, package depends on 'scater' which is not available
+MEB#source#propagate: UNNEEDED, same version is already published
 MEDIPS#source#propagate: NO, package depends on 'BSgenome' which is not available
 MEDME#source#propagate: UNNEEDED, same version is already published
 MEIGOR#source#propagate: UNNEEDED, same version is already published
@@ -1177,18 +1153,18 @@ Mergeomics#source#propagate: UNNEEDED, same version is already published
 mesa#source#propagate: NO, package depends on 'qsea' which is not available
 MeSHDbi#source#propagate: UNNEEDED, same version is already published
 meshes#source#propagate: UNNEEDED, same version is already published
-meshr#source#propagate: YES
-MesKit#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+meshr#source#propagate: UNNEEDED, same version is already published
+MesKit#source#propagate: UNNEEDED, same version is already published
 messina#source#propagate: UNNEEDED, same version is already published
 metabCombiner#source#propagate: UNNEEDED, same version is already published
-metabinR#source#propagate: YES
+metabinR#source#propagate: UNNEEDED, same version is already published
 MetaboAnnotation#source#propagate: NO, package depends on 'QFeatures' which is not available
 MetaboCoreUtils#source#propagate: UNNEEDED, same version is already published
 MetaboDynamics#source#propagate: UNNEEDED, same version is already published
 metabolomicsWorkbenchR#source#propagate: UNNEEDED, same version is already published
 metabom8#source#propagate: UNNEEDED, same version is already published
 metabomxtr#source#propagate: UNNEEDED, same version is already published
-MetaboSignal#source#propagate: NO, package depends on 'MWASTools' which is not available
+MetaboSignal#source#propagate: NO, package depends on 'mygene' which is not available
 metaCCA#source#propagate: UNNEEDED, same version is already published
 MetaCyto#source#propagate: NO, package depends on 'flowCore' which is not available
 MetaDICT#source#propagate: UNNEEDED, same version is already published
@@ -1216,7 +1192,6 @@ methylGSA#source#propagate: NO, package depends on 'missMethyl' which is not ava
 methyLImp2#source#propagate: UNNEEDED, same version is already published
 methylInheritance#source#propagate: NO, package depends on 'methylKit' which is not available
 methylKit#source#propagate: NO, package depends on 'rtracklayer' which is not available
-MethylMix#source#propagate: UNNEEDED, same version is already published
 methylMnM#source#propagate: UNNEEDED, same version is already published
 methylPipe#source#propagate: NO, package depends on 'Gviz' which is not available
 methylscaper#source#propagate: UNNEEDED, same version is already published
@@ -1224,56 +1199,56 @@ MethylSeekR#source#propagate: NO, package depends on 'rtracklayer' which is not 
 methylSig#source#propagate: NO, package depends on 'bsseq' which is not available
 methylTFR#source#propagate: UNNEEDED, same version is already published
 methylumi#source#propagate: NO, package depends on 'minfi' which is not available
-MetID#source#propagate: NO, package depends on 'ChemmineR' which is not available
-MetMashR#source#propagate: UNNEEDED, same version is already published
+MetID#source#propagate: UNNEEDED, same version is already published
 MetNet#source#propagate: UNNEEDED, same version is already published
 Mfuzz#source#propagate: UNNEEDED, same version is already published
 MGFM#source#propagate: UNNEEDED, same version is already published
-MGnifyR#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
-mia#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+MGnifyR#source#propagate: UNNEEDED, same version is already published
+mia#source#propagate: UNNEEDED, same version is already published
 miaDash#source#propagate: NO, package depends on 'iSEE' which is not available
-miaSim#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
-miaTime#source#propagate: NO, package depends on 'mia' which is not available
-miaViz#source#propagate: NO, package depends on 'mia' which is not available
+miaSim#source#propagate: UNNEEDED, same version is already published
+miaTime#source#propagate: UNNEEDED, same version is already published
+miaViz#source#propagate: UNNEEDED, same version is already published
 MiCARA#source#propagate: UNNEEDED, same version is already published
 MiChip#source#propagate: UNNEEDED, same version is already published
 microbiome#source#propagate: NO, package depends on 'phyloseq' which is not available
 microbiomeDASim#source#propagate: NO, package depends on 'phyloseq' which is not available
 microbiomeExplorer#source#propagate: UNNEEDED, same version is already published
 MicrobiomeProfiler#source#propagate: UNNEEDED, same version is already published
+MicroBioMeta#source#propagate: UNNEEDED, same version is already published
 MicrobiotaProcess#source#propagate: UNNEEDED, same version is already published
 microRNA#source#propagate: UNNEEDED, same version is already published
 MICSQTL#source#propagate: UNNEEDED, same version is already published
 midasHLA#source#propagate: UNNEEDED, same version is already published
-miloR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 mimager#source#propagate: UNNEEDED, same version is already published
 mina#source#propagate: UNNEEDED, same version is already published
 minet#source#propagate: UNNEEDED, same version is already published
 minfi#source#propagate: NO, package depends on 'bumphunter' which is not available
 MinimumDistance#source#propagate: NO, package depends on 'VanillaICE' which is not available
 MiPP#source#propagate: UNNEEDED, same version is already published
-miQC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 MIRA#source#propagate: NO, package depends on 'bsseq' which is not available
 MiRaGE#source#propagate: UNNEEDED, same version is already published
 miRBaseConverter#source#propagate: UNNEEDED, same version is already published
 miRcomp#source#propagate: UNNEEDED, same version is already published
 mirIntegrator#source#propagate: UNNEEDED, same version is already published
-miRLAB#source#propagate: YES
+miRLAB#source#propagate: UNNEEDED, same version is already published
 miRNAmeConverter#source#propagate: UNNEEDED, same version is already published
 miRNApath#source#propagate: UNNEEDED, same version is already published
 miRNAtap#source#propagate: UNNEEDED, same version is already published
-miRSM#source#propagate: YES
-miRspongeR#source#propagate: NO, package depends on 'SPONGE' which is not available
+miRSM#source#propagate: UNNEEDED, same version is already published
+miRspongeR#source#propagate: UNNEEDED, same version is already published
 mirTarRnaSeq#source#propagate: UNNEEDED, same version is already published
+missMethyl#source#propagate: NO, package depends on 'methylumi' which is not available
 missRows#source#propagate: UNNEEDED, same version is already published
 mist#source#propagate: NO, package depends on 'rtracklayer' which is not available
 mistyR#source#propagate: UNNEEDED, same version is already published
 mitch#source#propagate: UNNEEDED, same version is already published
 mitoClone2#source#propagate: NO, package depends on 'deepSNV' which is not available
-mitology#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+mitology#source#propagate: UNNEEDED, same version is already published
 mixOmics#source#propagate: UNNEEDED, same version is already published
 MLInterfaces#source#propagate: UNNEEDED, same version is already published
 MLP#source#propagate: UNNEEDED, same version is already published
+MLSeq#source#propagate: UNNEEDED, same version is already published
 MMUPHin#source#propagate: UNNEEDED, same version is already published
 mnem#source#propagate: UNNEEDED, same version is already published
 mobileRNA#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -1281,14 +1256,14 @@ MODA#source#propagate: UNNEEDED, same version is already published
 ModCon#source#propagate: UNNEEDED, same version is already published
 Modstrings#source#propagate: UNNEEDED, same version is already published
 MOFA2#source#propagate: UNNEEDED, same version is already published
-mogsa#source#propagate: YES
-MoleculeExperiment#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-MOMA#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+MOGAMUN#source#propagate: UNNEEDED, same version is already published
+mogsa#source#propagate: UNNEEDED, same version is already published
+MoleculeExperiment#source#propagate: UNNEEDED, same version is already published
+MOMA#source#propagate: UNNEEDED, same version is already published
 monaLisa#source#propagate: NO, package depends on 'BSgenome' which is not available
 monocle#source#propagate: UNNEEDED, same version is already published
-Moonlight2R#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-mosaics#source#propagate: YES
-MOSClip#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+mosaics#source#propagate: UNNEEDED, same version is already published
+MOSClip#source#propagate: NO, package depends on 'qpgraph' which is not available
 mosdef#source#propagate: NO, package depends on 'goseq' which is not available
 MOSim#source#propagate: NO, package depends on 'scran' which is not available
 Motif2Site#source#propagate: NO, package depends on 'BSgenome' which is not available
@@ -1298,8 +1273,7 @@ motifmatchr#source#propagate: NO, package depends on 'TFBSTools' which is not av
 MotifPeeker#source#propagate: NO, package depends on 'rtracklayer' which is not available
 motifStack#source#propagate: NO, package depends on 'TFBSTools' which is not available
 motifTestR#source#propagate: UNNEEDED, same version is already published
-MouseFM#source#propagate: UNNEEDED, same version is already published
-MPAC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+MPAC#source#propagate: NO, package depends on 'scran' which is not available
 MPFE#source#propagate: UNNEEDED, same version is already published
 mpra#source#propagate: UNNEEDED, same version is already published
 MPRAnalyze#source#propagate: UNNEEDED, same version is already published
@@ -1311,11 +1285,11 @@ MsBackendMassbank#source#propagate: UNNEEDED, same version is already published
 MsBackendMetabolomicsWorkbench#source#propagate: UNNEEDED, same version is already published
 MsBackendMgf#source#propagate: UNNEEDED, same version is already published
 MsBackendMsp#source#propagate: UNNEEDED, same version is already published
-MsBackendParquet#source#propagate: UNNEEDED, same version is already published
 MsBackendRawFileReader#source#propagate: UNNEEDED, same version is already published
 MsBackendSql#source#propagate: UNNEEDED, same version is already published
 MsCoreUtils#source#propagate: UNNEEDED, same version is already published
 MsDataHub#source#propagate: UNNEEDED, same version is already published
+MsExperiment#source#propagate: NO, package depends on 'QFeatures' which is not available
 MsFeatures#source#propagate: UNNEEDED, same version is already published
 msImpute#source#propagate: NO, package depends on 'scran' which is not available
 mslp#source#propagate: UNNEEDED, same version is already published
@@ -1338,7 +1312,7 @@ MSstatsResponse#source#propagate: UNNEEDED, same version is already published
 MSstatsShiny#source#propagate: UNNEEDED, same version is already published
 MSstatsTMT#source#propagate: UNNEEDED, same version is already published
 MSTree#source#propagate: UNNEEDED, same version is already published
-MuData#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+MuData#source#propagate: UNNEEDED, same version is already published
 Mulcom#source#propagate: UNNEEDED, same version is already published
 MultiAssayExperiment#source#propagate: UNNEEDED, same version is already published
 MultiBaC#source#propagate: UNNEEDED, same version is already published
@@ -1351,24 +1325,25 @@ multiMiR#source#propagate: UNNEEDED, same version is already published
 MultimodalExperiment#source#propagate: UNNEEDED, same version is already published
 MultiOmicsBridge#source#propagate: UNNEEDED, same version is already published
 MultipleAlignment#source#propagate: UNNEEDED, same version is already published
-multipletR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-multipointR#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-MultiRNAflow#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+multipletR#source#propagate: UNNEEDED, same version is already published
+multipointR#source#propagate: UNNEEDED, same version is already published
+MultiRNAflow#source#propagate: UNNEEDED, same version is already published
 multiscan#source#propagate: UNNEEDED, same version is already published
+multistateQTL#source#propagate: UNNEEDED, same version is already published
 multiWGCNA#source#propagate: UNNEEDED, same version is already published
 multtest#source#propagate: UNNEEDED, same version is already published
-mumosa#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 MungeSumstats#source#propagate: NO, package depends on 'BSgenome' which is not available
 musicatk#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
-mutscan#source#propagate: YES
+mutscan#source#propagate: UNNEEDED, same version is already published
 MutSeqR#source#propagate: NO, package depends on 'BSgenome' which is not available
 MVCClass#source#propagate: UNNEEDED, same version is already published
-MWASTools#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+MWASTools#source#propagate: UNNEEDED, same version is already published
 mygene#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 myvariant#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 mzID#source#propagate: UNNEEDED, same version is already published
 mzR#source#propagate: UNNEEDED, same version is already published
 NADfinder#source#propagate: NO, package depends on 'rtracklayer' which is not available
+NADIA#source#propagate: UNNEEDED, same version is already published
 NanoMethViz#source#propagate: NO, package depends on 'bsseq' which is not available
 NanoStringDiff#source#propagate: UNNEEDED, same version is already published
 NanoStringNCTools#source#propagate: UNNEEDED, same version is already published
@@ -1379,19 +1354,18 @@ ncGTW#source#propagate: NO, package depends on 'xcms' which is not available
 NCIgraph#source#propagate: UNNEEDED, same version is already published
 ncRNAtools#source#propagate: UNNEEDED, same version is already published
 ndexr#source#propagate: UNNEEDED, same version is already published
-Nebulosa#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+Nebulosa#source#propagate: UNNEEDED, same version is already published
 nempi#source#propagate: UNNEEDED, same version is already published
-NetActivity#source#propagate: UNNEEDED, same version is already published
 netboost#source#propagate: UNNEEDED, same version is already published
 nethet#source#propagate: UNNEEDED, same version is already published
 NetPathMiner#source#propagate: UNNEEDED, same version is already published
 netresponse#source#propagate: UNNEEDED, same version is already published
 NetSAM#source#propagate: UNNEEDED, same version is already published
-NewWave#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+NewWave#source#propagate: UNNEEDED, same version is already published
 ngsReports#source#propagate: UNNEEDED, same version is already published
-nipalsMCIA#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+nipalsMCIA#source#propagate: UNNEEDED, same version is already published
 nnNorm#source#propagate: UNNEEDED, same version is already published
-nnSVG#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+nnSVG#source#propagate: UNNEEDED, same version is already published
 NOISeq#source#propagate: UNNEEDED, same version is already published
 nondetects#source#propagate: UNNEEDED, same version is already published
 NoRCE#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -1402,11 +1376,12 @@ normr#source#propagate: NO, package depends on 'rtracklayer' which is not availa
 normScore#source#propagate: UNNEEDED, same version is already published
 notame#source#propagate: UNNEEDED, same version is already published
 notameStats#source#propagate: UNNEEDED, same version is already published
+notameViz#source#propagate: UNNEEDED, same version is already published
 NPARC#source#propagate: UNNEEDED, same version is already published
-npGSEA#source#propagate: YES
+npGSEA#source#propagate: UNNEEDED, same version is already published
 NTW#source#propagate: UNNEEDED, same version is already published
 nucleoSim#source#propagate: UNNEEDED, same version is already published
-nucleR#source#propagate: YES
+nucleR#source#propagate: UNNEEDED, same version is already published
 nuCpos#source#propagate: UNNEEDED, same version is already published
 nullranges#source#propagate: NO, package depends on 'InteractionSet' which is not available
 NuPoP#source#propagate: UNNEEDED, same version is already published
@@ -1425,13 +1400,13 @@ OmaDB#source#propagate: UNNEEDED, same version is already published
 omicade4#source#propagate: UNNEEDED, same version is already published
 OmicCircos#source#propagate: UNNEEDED, same version is already published
 omicplotR#source#propagate: UNNEEDED, same version is already published
-omicRexposome#source#propagate: NO, package depends on 'sva' which is not available
-omicsGMF#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+omicRexposome#source#propagate: UNNEEDED, same version is already published
+omicsGMF#source#propagate: NO, package depends on 'QFeatures' which is not available
 OmicsMLRepoR#source#propagate: UNNEEDED, same version is already published
-omicsPrint#source#propagate: NO, package depends on 'RaggedExperiment' which is not available
+omicsPrint#source#propagate: UNNEEDED, same version is already published
 omicsViewer#source#propagate: UNNEEDED, same version is already published
 Omixer#source#propagate: UNNEEDED, same version is already published
-OmniCorr#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+OmniCorr#source#propagate: UNNEEDED, same version is already published
 OmnipathR#source#propagate: UNNEEDED, same version is already published
 ompBAM#source#propagate: UNNEEDED, same version is already published
 omXplore#source#propagate: NO, package depends on 'MSnbase' which is not available
@@ -1440,10 +1415,12 @@ oncoscanR#source#propagate: UNNEEDED, same version is already published
 OncoScore#source#propagate: UNNEEDED, same version is already published
 OncoSimulR#source#propagate: UNNEEDED, same version is already published
 onlineFDR#source#propagate: UNNEEDED, same version is already published
+ontoProc#source#propagate: UNNEEDED, same version is already published
 ontoProc2#source#propagate: UNNEEDED, same version is already published
+openPrimeR#source#propagate: UNNEEDED, same version is already published
 OpenStats#source#propagate: UNNEEDED, same version is already published
 oposSOM#source#propagate: UNNEEDED, same version is already published
-oppar#source#propagate: NO, package depends on 'GSVA' which is not available
+oppar#source#propagate: UNNEEDED, same version is already published
 optimalFlow#source#propagate: NO, package depends on 'flowMeans' which is not available
 OPWeight#source#propagate: UNNEEDED, same version is already published
 OrderedList#source#propagate: UNNEEDED, same version is already published
@@ -1453,23 +1430,24 @@ orthoRibbon#source#propagate: NO, package depends on 'geneClusterPattern' which 
 orthos#source#propagate: UNNEEDED, same version is already published
 OSAT#source#propagate: UNNEEDED, same version is already published
 Oscope#source#propagate: UNNEEDED, same version is already published
-OTUbase#source#propagate: YES
+OSTA.data#source#propagate: UNNEEDED, same version is already published
+OTUbase#source#propagate: UNNEEDED, same version is already published
 OUTRIDER#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 OutSplice#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 OVESEG#source#propagate: UNNEEDED, same version is already published
-PAA#source#propagate: NO, package depends on 'sva' which is not available
-PACE#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+PAA#source#propagate: UNNEEDED, same version is already published
+PACE#source#propagate: UNNEEDED, same version is already published
 packFinder#source#propagate: UNNEEDED, same version is already published
 padma#source#propagate: UNNEEDED, same version is already published
 PADOG#source#propagate: UNNEEDED, same version is already published
 pageRank#source#propagate: NO, package depends on 'motifmatchr' which is not available
 PAIRADISE#source#propagate: UNNEEDED, same version is already published
 paircompviz#source#propagate: UNNEEDED, same version is already published
-pairedGSEA#source#propagate: NO, package depends on 'DEXSeq' which is not available
+pairedGSEA#source#propagate: UNNEEDED, same version is already published
 pandaR#source#propagate: UNNEEDED, same version is already published
-panelcn.mops#source#propagate: YES
-PanomiR#source#propagate: YES
-panoramic#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+panelcn.mops#source#propagate: UNNEEDED, same version is already published
+PanomiR#source#propagate: UNNEEDED, same version is already published
+panoramic#source#propagate: UNNEEDED, same version is already published
 panp#source#propagate: UNNEEDED, same version is already published
 panpathAudit#source#propagate: UNNEEDED, same version is already published
 PANR#source#propagate: UNNEEDED, same version is already published
@@ -1480,7 +1458,7 @@ PAST#source#propagate: NO, package depends on 'rtracklayer' which is not availab
 path2path#source#propagate: UNNEEDED, same version is already published
 Path2PPI#source#propagate: UNNEEDED, same version is already published
 pathifier#source#propagate: UNNEEDED, same version is already published
-pathlinkR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+pathlinkR#source#propagate: UNNEEDED, same version is already published
 pathMED#source#propagate: NO, package depends on 'decoupleR' which is not available
 PathNet#source#propagate: UNNEEDED, same version is already published
 PathoStat#source#propagate: NO, package depends on 'phyloseq' which is not available
@@ -1492,9 +1470,9 @@ PCAN#source#propagate: UNNEEDED, same version is already published
 PCAtools#source#propagate: UNNEEDED, same version is already published
 PDATK#source#propagate: NO, package depends on 'CoreGx' which is not available
 pdInfoBuilder#source#propagate: UNNEEDED, same version is already published
-PeacoQC#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+PeacoQC#source#propagate: NO, package depends on 'flowCore' which is not available
 PECA#source#propagate: UNNEEDED, same version is already published
-peco#source#propagate: NO, package depends on 'scater' which is not available
+peco#source#propagate: UNNEEDED, same version is already published
 Pedixplorer#source#propagate: UNNEEDED, same version is already published
 pengls#source#propagate: UNNEEDED, same version is already published
 PepSetTest#source#propagate: UNNEEDED, same version is already published
@@ -1505,12 +1483,13 @@ periodicDNA#source#propagate: NO, package depends on 'BSgenome' which is not ava
 pfamAnalyzeR#source#propagate: UNNEEDED, same version is already published
 pgca#source#propagate: UNNEEDED, same version is already published
 pgen2gds#source#propagate: UNNEEDED, same version is already published
+phantasus#source#propagate: UNNEEDED, same version is already published
 phantasusLite#source#propagate: UNNEEDED, same version is already published
 PharmacoGx#source#propagate: NO, package depends on 'CoreGx' which is not available
 PhenoGeneRanker#source#propagate: UNNEEDED, same version is already published
 phenomis#source#propagate: UNNEEDED, same version is already published
 phenopath#source#propagate: UNNEEDED, same version is already published
-phenoTest#source#propagate: YES
+phenoTest#source#propagate: UNNEEDED, same version is already published
 philr#source#propagate: UNNEEDED, same version is already published
 PhIPData#source#propagate: UNNEEDED, same version is already published
 phosphonormalizer#source#propagate: UNNEEDED, same version is already published
@@ -1518,14 +1497,14 @@ PhosR#source#propagate: UNNEEDED, same version is already published
 phylobar#source#propagate: UNNEEDED, same version is already published
 PhyloProfile#source#propagate: UNNEEDED, same version is already published
 piano#source#propagate: UNNEEDED, same version is already published
-PICB#source#propagate: YES
+PICB#source#propagate: UNNEEDED, same version is already published
 pickgene#source#propagate: UNNEEDED, same version is already published
 PinPath#source#propagate: UNNEEDED, same version is already published
-pipeComp#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+pipeComp#source#propagate: NO, package depends on 'scran' which is not available
 pipeFrame#source#propagate: NO, package depends on 'BSgenome' which is not available
 Pirat#source#propagate: UNNEEDED, same version is already published
 PIUMA#source#propagate: UNNEEDED, same version is already published
-plaid#source#propagate: NO, package depends on 'GSVA' which is not available
+plaid#source#propagate: UNNEEDED, same version is already published
 planet#source#propagate: UNNEEDED, same version is already published
 planttfhunter#source#propagate: UNNEEDED, same version is already published
 plasmut#source#propagate: UNNEEDED, same version is already published
@@ -1543,16 +1522,15 @@ PMScanR#source#propagate: NO, package depends on 'rtracklayer' which is not avai
 PoDCall#source#propagate: UNNEEDED, same version is already published
 podkat#source#propagate: NO, package depends on 'BSgenome' which is not available
 poem#source#propagate: UNNEEDED, same version is already published
-pogos#source#propagate: NO, package depends on 'ontoProc' which is not available
+pogos#source#propagate: UNNEEDED, same version is already published
 PolySTest#source#propagate: UNNEEDED, same version is already published
 Polytect#source#propagate: UNNEEDED, same version is already published
-POMA#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-posDemux#source#propagate: YES
+POMA#source#propagate: UNNEEDED, same version is already published
+posDemux#source#propagate: UNNEEDED, same version is already published
 PostChicago#source#propagate: NO, package depends on 'rtracklayer' which is not available
-postNet#source#propagate: YES
+postNet#source#propagate: UNNEEDED, same version is already published
 powerTCR#source#propagate: UNNEEDED, same version is already published
-POWSC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-ppcseq#source#propagate: UNNEEDED, same version is already published
+POWSC#source#propagate: UNNEEDED, same version is already published
 pqsfinder#source#propagate: UNNEEDED, same version is already published
 pram#source#propagate: NO, package depends on 'rtracklayer' which is not available
 prebs#source#propagate: NO, package depends on 'RPA' which is not available
@@ -1569,14 +1547,14 @@ procoil#source#propagate: UNNEEDED, same version is already published
 proDA#source#propagate: UNNEEDED, same version is already published
 profileplyr#source#propagate: NO, package depends on 'ChIPseeker' which is not available
 progeny#source#propagate: NO, package depends on 'decoupleR' which is not available
-projectR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+projectR#source#propagate: UNNEEDED, same version is already published
 prolfqua#source#propagate: UNNEEDED, same version is already published
 pRoloc#source#propagate: NO, package depends on 'MSnbase' which is not available
 pRolocGUI#source#propagate: NO, package depends on 'pRoloc' which is not available
-PROMISE#source#propagate: YES
-PRONE#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+PROMISE#source#propagate: UNNEEDED, same version is already published
+PRONE#source#propagate: NO, package depends on 'MSnbase' which is not available
 PROPER#source#propagate: UNNEEDED, same version is already published
-PROPS#source#propagate: NO, package depends on 'sva' which is not available
+PROPS#source#propagate: UNNEEDED, same version is already published
 Prostar#source#propagate: NO, package depends on 'DAPAR' which is not available
 ProteinBatcher#source#propagate: UNNEEDED, same version is already published
 proteinProfiles#source#propagate: UNNEEDED, same version is already published
@@ -1598,7 +1576,7 @@ Pviz#source#propagate: NO, package depends on 'Gviz' which is not available
 pwalign#source#propagate: UNNEEDED, same version is already published
 PWMEnrich#source#propagate: UNNEEDED, same version is already published
 qcmetrics#source#propagate: UNNEEDED, same version is already published
-QDNAseq#source#propagate: YES
+QDNAseq#source#propagate: UNNEEDED, same version is already published
 QFeaturesGUI#source#propagate: NO, package depends on 'QFeatures' which is not available
 qmtools#source#propagate: UNNEEDED, same version is already published
 qpcrNorm#source#propagate: UNNEEDED, same version is already published
@@ -1606,12 +1584,13 @@ qpgraph#source#propagate: NO, package depends on 'GenomicFeatures' which is not 
 qPLEXanalyzer#source#propagate: NO, package depends on 'MSnbase' which is not available
 QRscore#source#propagate: UNNEEDED, same version is already published
 qsea#source#propagate: NO, package depends on 'rtracklayer' which is not available
-qsmooth#source#propagate: NO, package depends on 'sva' which is not available
+qsmooth#source#propagate: UNNEEDED, same version is already published
 QSutils#source#propagate: UNNEEDED, same version is already published
-qsvaR#source#propagate: NO, package depends on 'sva' which is not available
+qsvaR#source#propagate: UNNEEDED, same version is already published
 QTLExperiment#source#propagate: UNNEEDED, same version is already published
+Qtlizer#source#propagate: UNNEEDED, same version is already published
 quantiseqr#source#propagate: UNNEEDED, same version is already published
-quantMSImageR#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+quantMSImageR#source#propagate: UNNEEDED, same version is already published
 quantro#source#propagate: NO, package depends on 'minfi' which is not available
 quantsmooth#source#propagate: UNNEEDED, same version is already published
 QuasR#source#propagate: NO, package depends on 'BSgenome' which is not available
@@ -1626,6 +1605,7 @@ R453Plus1Toolbox#source#propagate: NO, package depends on 'VariantAnnotation' wh
 R4RNA#source#propagate: UNNEEDED, same version is already published
 RadioGx#source#propagate: NO, package depends on 'CoreGx' which is not available
 raer#source#propagate: NO, package depends on 'BSgenome' which is not available
+RaggedExperiment#source#propagate: UNNEEDED, same version is already published
 RAIDS#source#propagate: NO, package depends on 'ensembldb' which is not available
 rain#source#propagate: UNNEEDED, same version is already published
 RAMEN#source#propagate: UNNEEDED, same version is already published
@@ -1638,15 +1618,15 @@ RareVariantVis#source#propagate: NO, package depends on 'VariantAnnotation' whic
 Rarr#source#propagate: UNNEEDED, same version is already published
 rawDiag#source#propagate: UNNEEDED, same version is already published
 RbcBook1#source#propagate: UNNEEDED, same version is already published
-Rbec#source#propagate: YES
+Rbec#source#propagate: UNNEEDED, same version is already published
 RBedMethyl#source#propagate: NO, package depends on 'bsseq' which is not available
 RBGL#source#propagate: UNNEEDED, same version is already published
-RBioFormats#source#propagate: NO, package depends on 'EBImage' which is not available
+RBioFormats#source#propagate: UNNEEDED, same version is already published
 rBiopaxParser#source#propagate: UNNEEDED, same version is already published
 rBLAST#source#propagate: UNNEEDED, same version is already published
 RBM#source#propagate: UNNEEDED, same version is already published
 Rbowtie#source#propagate: UNNEEDED, same version is already published
-Rbowtie2#source#propagate: YES
+Rbowtie2#source#propagate: UNNEEDED, same version is already published
 RBPEqBind#source#propagate: NO, package depends on 'rtracklayer' which is not available
 RBPSpecificity#source#propagate: NO, package depends on 'BSgenome' which is not available
 rbsurv#source#propagate: UNNEEDED, same version is already published
@@ -1655,11 +1635,9 @@ RCAS#source#propagate: NO, package depends on 'BSgenome' which is not available
 RCASPAR#source#propagate: UNNEEDED, same version is already published
 rcellminer#source#propagate: UNNEEDED, same version is already published
 rCGH#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-RcisTarget#source#propagate: YES
 RCM#source#propagate: NO, package depends on 'phyloseq' which is not available
-Rcollectl#source#propagate: UNNEEDED, same version is already published
 Rcpi#source#propagate: UNNEEDED, same version is already published
-RCSL#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+RCSL#source#propagate: UNNEEDED, same version is already published
 Rcwl#source#propagate: UNNEEDED, same version is already published
 RcwlPipelines#source#propagate: UNNEEDED, same version is already published
 RCX#source#propagate: UNNEEDED, same version is already published
@@ -1670,33 +1648,33 @@ RDRToolbox#source#propagate: UNNEEDED, same version is already published
 ReactomePA#source#propagate: UNNEEDED, same version is already published
 ReadqPCR#source#propagate: UNNEEDED, same version is already published
 REBET#source#propagate: UNNEEDED, same version is already published
-rebook#source#propagate: UNNEEDED, same version is already published
 reconsi#source#propagate: NO, package depends on 'phyloseq' which is not available
 recount#source#propagate: NO, package depends on 'derfinder' which is not available
 recountmethylation#source#propagate: NO, package depends on 'minfi' which is not available
-recoup#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+recoup#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 RedeR#source#propagate: UNNEEDED, same version is already published
 RedisParam#source#propagate: UNNEEDED, same version is already published
 REDseq#source#propagate: NO, package depends on 'BSgenome' which is not available
 Rega#source#propagate: UNNEEDED, same version is already published
-RegEnrich#source#propagate: NO, package depends on 'BiocSet' which is not available
+RegEnrich#source#propagate: UNNEEDED, same version is already published
 regionalpcs#source#propagate: UNNEEDED, same version is already published
-RegionalST#source#propagate: NO, package depends on 'scater' which is not available
+RegionalST#source#propagate: NO, package depends on 'BayesSpace' which is not available
 regioneR#source#propagate: NO, package depends on 'BSgenome' which is not available
 regioneReloaded#source#propagate: NO, package depends on 'regioneR' which is not available
-reglScatterplotR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+reglScatterplotR#source#propagate: UNNEEDED, same version is already published
 regsplice#source#propagate: UNNEEDED, same version is already published
 regutools#source#propagate: NO, package depends on 'Gviz' which is not available
 REMP#source#propagate: NO, package depends on 'minfi' which is not available
-RepViz#source#propagate: YES
+ReportingTools#source#propagate: NO, package depends on 'ggbio' which is not available
+RepViz#source#propagate: UNNEEDED, same version is already published
 ResidualMatrix#source#propagate: UNNEEDED, same version is already published
 RESOLVE#source#propagate: NO, package depends on 'BSgenome' which is not available
 retrofit#source#propagate: UNNEEDED, same version is already published
 ReUseData#source#propagate: UNNEEDED, same version is already published
 rexposome#source#propagate: UNNEEDED, same version is already published
 Rfastp#source#propagate: UNNEEDED, same version is already published
-RFLOMICS#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-rfPred#source#propagate: YES
+RFLOMICS#source#propagate: UNNEEDED, same version is already published
+rfPred#source#propagate: UNNEEDED, same version is already published
 rGenomeTracks#source#propagate: UNNEEDED, same version is already published
 rgoslin#source#propagate: UNNEEDED, same version is already published
 RGraph2js#source#propagate: UNNEEDED, same version is already published
@@ -1713,7 +1691,7 @@ Rhtslib#source#propagate: UNNEEDED, same version is already published
 RhyME#source#propagate: UNNEEDED, same version is already published
 RiboDiPA#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 ribor#source#propagate: UNNEEDED, same version is already published
-riboSeqR#source#propagate: YES
+riboSeqR#source#propagate: UNNEEDED, same version is already published
 ribosomeProfilingQC#source#propagate: NO, package depends on 'BSgenome' which is not available
 rifiComparative#source#propagate: NO, package depends on 'rtracklayer' which is not available
 Rigraphlib#source#propagate: UNNEEDED, same version is already published
@@ -1725,9 +1703,9 @@ RJMCMCNucleosomes#source#propagate: NO, package depends on 'consensusSeekeR' whi
 RLassoCox#source#propagate: UNNEEDED, same version is already published
 RLMM#source#propagate: UNNEEDED, same version is already published
 Rmagpie#source#propagate: UNNEEDED, same version is already published
+rmelting#source#propagate: UNNEEDED, same version is already published
 Rmmquant#source#propagate: UNNEEDED, same version is already published
 rmspc#source#propagate: NO, package depends on 'rtracklayer' which is not available
-RmzTabM#source#propagate: UNNEEDED, same version is already published
 RNAAgeCalc#source#propagate: NO, package depends on 'recount' which is not available
 RNAdecay#source#propagate: UNNEEDED, same version is already published
 rnaEditr#source#propagate: NO, package depends on 'bumphunter' which is not available
@@ -1741,8 +1719,7 @@ rnaseqcomp#source#propagate: UNNEEDED, same version is already published
 RNAseqCovarImpute#source#propagate: UNNEEDED, same version is already published
 RNASeqPower#source#propagate: UNNEEDED, same version is already published
 RnaSeqSampleSize#source#propagate: NO, package depends on 'recount' which is not available
-RNAshapeQC#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-RnBeads#source#propagate: NO, package depends on 'methylumi' which is not available
+RNAshapeQC#source#propagate: UNNEEDED, same version is already published
 roar#source#propagate: NO, package depends on 'rtracklayer' which is not available
 roastgsa#source#propagate: UNNEEDED, same version is already published
 ROC#source#propagate: UNNEEDED, same version is already published
@@ -1754,23 +1731,24 @@ ropls#source#propagate: UNNEEDED, same version is already published
 ROSeq#source#propagate: UNNEEDED, same version is already published
 ROTS#source#propagate: UNNEEDED, same version is already published
 RPA#source#propagate: NO, package depends on 'phyloseq' which is not available
-RPBC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+RPBC#source#propagate: UNNEEDED, same version is already published
 rprimer#source#propagate: UNNEEDED, same version is already published
 RProtoBufLib#source#propagate: UNNEEDED, same version is already published
+rpx#source#propagate: UNNEEDED, same version is already published
 Rqc#source#propagate: NO, package depends on 'biovizBase' which is not available
 rqt#source#propagate: UNNEEDED, same version is already published
 RRHO#source#propagate: UNNEEDED, same version is already published
 rrvgo#source#propagate: UNNEEDED, same version is already published
-Rsamtools#source#propagate: YES
+Rsamtools#source#propagate: UNNEEDED, same version is already published
 rsbml#source#propagate: UNNEEDED, same version is already published
 rScudo#source#propagate: UNNEEDED, same version is already published
 rsemmed#source#propagate: UNNEEDED, same version is already published
 RSeqAn#source#propagate: UNNEEDED, same version is already published
 Rsubread#source#propagate: UNNEEDED, same version is already published
-RSVSim#source#propagate: YES
+RSVSim#source#propagate: UNNEEDED, same version is already published
 rSWeeP#source#propagate: UNNEEDED, same version is already published
 RTCA#source#propagate: UNNEEDED, same version is already published
-RTCGAToolbox#source#propagate: NO, package depends on 'RaggedExperiment' which is not available
+RTCGAToolbox#source#propagate: NO, package depends on 'TCGAutils' which is not available
 RTN#source#propagate: UNNEEDED, same version is already published
 RTNduals#source#propagate: UNNEEDED, same version is already published
 RTNsurvival#source#propagate: UNNEEDED, same version is already published
@@ -1778,7 +1756,7 @@ RTopper#source#propagate: UNNEEDED, same version is already published
 Rtpca#source#propagate: UNNEEDED, same version is already published
 rTRM#source#propagate: UNNEEDED, same version is already published
 rTRMui#source#propagate: NO, package depends on 'MotifDb' which is not available
-RUCova#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+RUCova#source#propagate: UNNEEDED, same version is already published
 RUVcorr#source#propagate: UNNEEDED, same version is already published
 RUVnormalize#source#propagate: UNNEEDED, same version is already published
 RUVSeq#source#propagate: NO, package depends on 'EDASeq' which is not available
@@ -1795,100 +1773,89 @@ sampleClassifier#source#propagate: UNNEEDED, same version is already published
 SamSPECTRAL#source#propagate: UNNEEDED, same version is already published
 sangeranalyseR#source#propagate: UNNEEDED, same version is already published
 sangerseqR#source#propagate: UNNEEDED, same version is already published
-SanityR#source#propagate: NO, package depends on 'scuttle' which is not available
+SanityR#source#propagate: UNNEEDED, same version is already published
 SANTA#source#propagate: UNNEEDED, same version is already published
 sarks#source#propagate: UNNEEDED, same version is already published
 satuRn#source#propagate: UNNEEDED, same version is already published
 SBGNview#source#propagate: UNNEEDED, same version is already published
-sbivar#source#propagate: NO, package depends on 'smoppix' which is not available
+sbivar#source#propagate: UNNEEDED, same version is already published
 SBMLR#source#propagate: UNNEEDED, same version is already published
-SC3#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+SC3#source#propagate: UNNEEDED, same version is already published
+scafari#source#propagate: NO, package depends on 'ggbio' which is not available
 Scale4C#source#propagate: UNNEEDED, same version is already published
 ScaledMatrix#source#propagate: UNNEEDED, same version is already published
-SCAN.UPC#source#propagate: NO, package depends on 'sva' which is not available
+SCAN.UPC#source#propagate: UNNEEDED, same version is already published
 scanMiR#source#propagate: UNNEEDED, same version is already published
 scanMiRApp#source#propagate: NO, package depends on 'ensembldb' which is not available
 SCANVIS#source#propagate: NO, package depends on 'rtracklayer' which is not available
-SCArray#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SCArray.sat#source#propagate: NO, package depends on 'SCArray' which is not available
-scater#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+SCArray#source#propagate: UNNEEDED, same version is already published
+SCArray.sat#source#propagate: UNNEEDED, same version is already published
 scatterHatch#source#propagate: UNNEEDED, same version is already published
-scBatchQC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scBFA#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scBatchQC#source#propagate: UNNEEDED, same version is already published
+scBFA#source#propagate: UNNEEDED, same version is already published
 SCBN#source#propagate: UNNEEDED, same version is already published
 scBubbletree#source#propagate: UNNEEDED, same version is already published
-scCB2#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scCertify#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-sccomp#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scCompoundDE#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scCB2#source#propagate: NO, package depends on 'DropletUtils' which is not available
+scCertify#source#propagate: UNNEEDED, same version is already published
+sccomp#source#propagate: UNNEEDED, same version is already published
+scCompoundDE#source#propagate: UNNEEDED, same version is already published
 scConform#source#propagate: UNNEEDED, same version is already published
-scDataviz#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scDblFinder#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scDD#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scDDboost#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scDataviz#source#propagate: NO, package depends on 'flowCore' which is not available
+scDD#source#propagate: NO, package depends on 'scran' which is not available
+scDDboost#source#propagate: UNNEEDED, same version is already published
 scde#source#propagate: UNNEEDED, same version is already published
-scDesign3#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scDiagnostics#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scDotPlot#source#propagate: NO, package depends on 'scater' which is not available
-scds#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scECODA#source#propagate: UNNEEDED, same version is already published
+scDesign3#source#propagate: UNNEEDED, same version is already published
+scds#source#propagate: UNNEEDED, same version is already published
 SCFA#source#propagate: UNNEEDED, same version is already published
-scFastDE#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scFeatureFilter#source#propagate: UNNEEDED, same version is already published
-scFeatures#source#propagate: NO, package depends on 'GSVA' which is not available
-scGPS#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scGraphVerse#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-schex#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scFastDE#source#propagate: UNNEEDED, same version is already published
+scFeatures#source#propagate: NO, package depends on 'ensembldb' which is not available
+scGPS#source#propagate: UNNEEDED, same version is already published
+scGraphVerse#source#propagate: UNNEEDED, same version is already published
+schex#source#propagate: UNNEEDED, same version is already published
 scHiCcompare#source#propagate: NO, package depends on 'HiCcompare' which is not available
-scHOT#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scider#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+scHOT#source#propagate: UNNEEDED, same version is already published
+scider#source#propagate: NO, package depends on 'DropletUtils' which is not available
 scifer#source#propagate: NO, package depends on 'flowCore' which is not available
-scLang#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scmap#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scMerge#source#propagate: NO, package depends on 'M3Drop' which is not available
+scmap#source#propagate: UNNEEDED, same version is already published
+scMerge#source#propagate: NO, package depends on 'scran' which is not available
 scmeth#source#propagate: NO, package depends on 'bsseq' which is not available
 scMitoMut#source#propagate: UNNEEDED, same version is already published
 scMultiSim#source#propagate: UNNEEDED, same version is already published
-SCnorm#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scone#source#propagate: NO, package depends on 'RUVSeq' which is not available
+SCnorm#source#propagate: UNNEEDED, same version is already published
 Sconify#source#propagate: NO, package depends on 'flowCore' which is not available
 SCOPE#source#propagate: NO, package depends on 'BSgenome' which is not available
 scoreInvHap#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 scoup#source#propagate: UNNEEDED, same version is already published
-scOverlay#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scOverlay#source#propagate: UNNEEDED, same version is already published
 scp#source#propagate: NO, package depends on 'QFeatures' which is not available
 scPassport#source#propagate: UNNEEDED, same version is already published
 scPCA#source#propagate: UNNEEDED, same version is already published
-scPipe#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scQTLtools#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scReClassify#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scPipe#source#propagate: NO, package depends on 'DropletUtils' which is not available
+scQTLtools#source#propagate: UNNEEDED, same version is already published
+scReClassify#source#propagate: UNNEEDED, same version is already published
 screenCounter#source#propagate: UNNEEDED, same version is already published
 ScreenR#source#propagate: UNNEEDED, same version is already published
-scRepertoire#source#propagate: NO, package depends on 'immApex' which is not available
-scRNAseqApp#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+scRNAseqApp#source#propagate: NO, package depends on 'rtracklayer' which is not available
 scruff#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-scry#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scry#source#propagate: UNNEEDED, same version is already published
 scShapes#source#propagate: UNNEEDED, same version is already published
-scSimEval#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scTensor#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-scTGIF#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+scSimEval#source#propagate: UNNEEDED, same version is already published
+scTensor#source#propagate: UNNEEDED, same version is already published
+scTGIF#source#propagate: UNNEEDED, same version is already published
 scTHI#source#propagate: UNNEEDED, same version is already published
 scToppR#source#propagate: UNNEEDED, same version is already published
-scTreeViz#source#propagate: NO, package depends on 'epivizr' which is not available
 scTypeEval#source#propagate: NO, package depends on 'scran' which is not available
-scuttle#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 SDAMS#source#propagate: UNNEEDED, same version is already published
 seahtrue#source#propagate: UNNEEDED, same version is already published
-sechm#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+sechm#source#propagate: UNNEEDED, same version is already published
 segmenter#source#propagate: NO, package depends on 'ChIPseeker' which is not available
-segmentSeq#source#propagate: YES
-selectKSigs#source#propagate: NO, package depends on 'HiLDA' which is not available
+segmentSeq#source#propagate: UNNEEDED, same version is already published
 SELEX#source#propagate: UNNEEDED, same version is already published
 selexprepR#source#propagate: UNNEEDED, same version is already published
 SemDist#source#propagate: UNNEEDED, same version is already published
 semisup#source#propagate: UNNEEDED, same version is already published
 seq.hotSPOT#source#propagate: UNNEEDED, same version is already published
-seq2pathway#source#propagate: YES
+seq2pathway#source#propagate: UNNEEDED, same version is already published
 SeqArray#source#propagate: UNNEEDED, same version is already published
 seqCAT#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 seqcombo#source#propagate: UNNEEDED, same version is already published
@@ -1902,29 +1869,28 @@ seqsetvis#source#propagate: NO, package depends on 'rtracklayer' which is not av
 SeqSQC#source#propagate: UNNEEDED, same version is already published
 Seqtometry#source#propagate: UNNEEDED, same version is already published
 SeqVarTools#source#propagate: UNNEEDED, same version is already published
-SEraster#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-sesame#source#propagate: UNNEEDED, same version is already published
-SETA#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SEtools#source#propagate: NO, package depends on 'sechm' which is not available
+SEraster#source#propagate: UNNEEDED, same version is already published
+SETA#source#propagate: UNNEEDED, same version is already published
+SEtools#source#propagate: UNNEEDED, same version is already published
 sevenC#source#propagate: NO, package depends on 'InteractionSet' which is not available
 sfi#source#propagate: UNNEEDED, same version is already published
 SGSeq#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 SharedObject#source#propagate: UNNEEDED, same version is already published
 shiny.gosling#source#propagate: UNNEEDED, same version is already published
 shinybiocloader#source#propagate: UNNEEDED, same version is already published
-shinyDSP#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+shinyDSP#source#propagate: NO, package depends on 'standR' which is not available
 shinyepico#source#propagate: NO, package depends on 'minfi' which is not available
 shinyMethyl#source#propagate: NO, package depends on 'minfi' which is not available
-ShortRead#source#propagate: YES
+ShortRead#source#propagate: UNNEEDED, same version is already published
 SIAMCAT#source#propagate: NO, package depends on 'phyloseq' which is not available
-SICtools#source#propagate: YES
+SICtools#source#propagate: UNNEEDED, same version is already published
 SigCheck#source#propagate: UNNEEDED, same version is already published
 sigFeature#source#propagate: UNNEEDED, same version is already published
 siggenes#source#propagate: UNNEEDED, same version is already published
 sights#source#propagate: UNNEEDED, same version is already published
-signatureSearch#source#propagate: YES
+signatureSearch#source#propagate: UNNEEDED, same version is already published
 signeR#source#propagate: NO, package depends on 'rtracklayer' which is not available
-signifinder#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+signifinder#source#propagate: NO, package depends on 'ensembldb' which is not available
 SigsPack#source#propagate: NO, package depends on 'BSgenome' which is not available
 sigsquared#source#propagate: UNNEEDED, same version is already published
 sigvar#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
@@ -1932,72 +1898,68 @@ SIM#source#propagate: UNNEEDED, same version is already published
 SIMAT#source#propagate: UNNEEDED, same version is already published
 SimBu#source#propagate: NO, package depends on 'phyloseq' which is not available
 SIMD#source#propagate: UNNEEDED, same version is already published
-SimFFPE#source#propagate: YES
+SimFFPE#source#propagate: UNNEEDED, same version is already published
 SimiCviz#source#propagate: UNNEEDED, same version is already published
 similaRpeak#source#propagate: UNNEEDED, same version is already published
 SIMLR#source#propagate: UNNEEDED, same version is already published
-simona#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-simPIC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-simpleSeg#source#propagate: NO, package depends on 'EBImage' which is not available
-simplifyEnrichment#source#propagate: NO, package depends on 'simona' which is not available
+simona#source#propagate: UNNEEDED, same version is already published
+simPIC#source#propagate: UNNEEDED, same version is already published
+simpleSeg#source#propagate: NO, package depends on 'cytomapper' which is not available
+simplifyEnrichment#source#propagate: UNNEEDED, same version is already published
 sincell#source#propagate: UNNEEDED, same version is already published
-singIST#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SingleCellAlleleExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SingleCellSignalR#source#propagate: NO, package depends on 'BulkSignalR' which is not available
-singleCellTK#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SingleR#source#propagate: UNNEEDED, same version is already published
-singscore#source#propagate: YES
-SiPSiC#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+singIST#source#propagate: NO, package depends on 'scran' which is not available
+SingleCellAlleleExperiment#source#propagate: UNNEEDED, same version is already published
+SingleCellSignalR#source#propagate: UNNEEDED, same version is already published
+singscore#source#propagate: UNNEEDED, same version is already published
+SiPSiC#source#propagate: UNNEEDED, same version is already published
 sitadela#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 Site2Target#source#propagate: UNNEEDED, same version is already published
 sitePath#source#propagate: UNNEEDED, same version is already published
 sizepower#source#propagate: UNNEEDED, same version is already published
 sketchR#source#propagate: UNNEEDED, same version is already published
 skewr#source#propagate: NO, package depends on 'methylumi' which is not available
-slalom#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-slingshot#source#propagate: NO, package depends on 'TrajectoryUtils' which is not available
+slalom#source#propagate: UNNEEDED, same version is already published
+slingshot#source#propagate: UNNEEDED, same version is already published
 SLqPCR#source#propagate: UNNEEDED, same version is already published
 SMAD#source#propagate: UNNEEDED, same version is already published
 smartid#source#propagate: UNNEEDED, same version is already published
 SmartPhos#source#propagate: NO, package depends on 'decoupleR' which is not available
 SMITE#source#propagate: NO, package depends on 'goseq' which is not available
-smoothclust#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-smoppix#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+smoothclust#source#propagate: UNNEEDED, same version is already published
+smoppix#source#propagate: UNNEEDED, same version is already published
 SMTrackR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 SNAGEE#source#propagate: UNNEEDED, same version is already published
-snapcount#source#propagate: UNNEEDED, same version is already published
 snifter#source#propagate: UNNEEDED, same version is already published
 snm#source#propagate: UNNEEDED, same version is already published
 SNPRelate#source#propagate: UNNEEDED, same version is already published
 snpStats#source#propagate: UNNEEDED, same version is already published
 SomaticSignatures#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 SOMNiBUS#source#propagate: NO, package depends on 'rtracklayer' which is not available
-sosta#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-SpaceMarkers#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-SpaceTrooper#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-spacexr#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-spammR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-Spaniel#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+sosta#source#propagate: UNNEEDED, same version is already published
+SpaceMarkers#source#propagate: UNNEEDED, same version is already published
+SpaceTrooper#source#propagate: NO, package depends on 'DropletUtils' which is not available
+spacexr#source#propagate: UNNEEDED, same version is already published
+spammR#source#propagate: UNNEEDED, same version is already published
+Spaniel#source#propagate: NO, package depends on 'scran' which is not available
 SpaNorm#source#propagate: NO, package depends on 'scran' which is not available
-spARI#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-sparrow#source#propagate: NO, package depends on 'BiocSet' which is not available
+spARI#source#propagate: UNNEEDED, same version is already published
+sparrow#source#propagate: UNNEEDED, same version is already published
 SparseArray#source#propagate: UNNEEDED, same version is already published
 sparseMatrixStats#source#propagate: UNNEEDED, same version is already published
 sparsenetgls#source#propagate: UNNEEDED, same version is already published
 SparseSignatures#source#propagate: NO, package depends on 'BSgenome' which is not available
-spaSim#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-SpatialArtifacts#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+spaSim#source#propagate: UNNEEDED, same version is already published
+SpatialArtifacts#source#propagate: UNNEEDED, same version is already published
 SpatialCPie#source#propagate: UNNEEDED, same version is already published
-SpatialData.plot#source#propagate: NO, package depends on 'spatialdataR' which is not available
-spatialDE#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+spatialDE#source#propagate: UNNEEDED, same version is already published
 SpatialDecon#source#propagate: UNNEEDED, same version is already published
-SpatialExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+SpatialExperiment#source#propagate: UNNEEDED, same version is already published
 SpatialExperimentIO#source#propagate: NO, package depends on 'DropletUtils' which is not available
-spatialFDA#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-spatialHeatmap#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-spatialLagGLM#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-spatialSimGP#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-speckle#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+spatialFDA#source#propagate: UNNEEDED, same version is already published
+spatialHeatmap#source#propagate: UNNEEDED, same version is already published
+spatialLagGLM#source#propagate: UNNEEDED, same version is already published
+spatialSimGP#source#propagate: UNNEEDED, same version is already published
+speckle#source#propagate: UNNEEDED, same version is already published
 specL#source#propagate: UNNEEDED, same version is already published
 SpeCond#source#propagate: UNNEEDED, same version is already published
 Spectra#source#propagate: UNNEEDED, same version is already published
@@ -2006,32 +1968,30 @@ SpectraQL#source#propagate: UNNEEDED, same version is already published
 SpectraStash#source#propagate: UNNEEDED, same version is already published
 SPEM#source#propagate: UNNEEDED, same version is already published
 SPIA#source#propagate: UNNEEDED, same version is already published
-SPIAT#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+SPIAT#source#propagate: UNNEEDED, same version is already published
 SPICEY#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-spicyR#source#propagate: YES
 SpiecEasi#source#propagate: NO, package depends on 'phyloseq' which is not available
 spikeLI#source#propagate: UNNEEDED, same version is already published
 spiky#source#propagate: NO, package depends on 'BSgenome' which is not available
 spillR#source#propagate: NO, package depends on 'CATALYST' which is not available
 spiSEE#source#propagate: NO, package depends on 'iSEE' which is not available
 spkTools#source#propagate: UNNEEDED, same version is already published
-splatter#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+splatter#source#propagate: UNNEEDED, same version is already published
 SpliceImpactR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 splicelogic#source#propagate: NO, package depends on 'plyranges' which is not available
 SpliceWiz#source#propagate: NO, package depends on 'BSgenome' which is not available
 SplicingFactory#source#propagate: UNNEEDED, same version is already published
 SplicingGraphs#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-SplineDV#source#propagate: NO, package depends on 'scuttle' which is not available
-splineTimeR#source#propagate: YES
+splineTimeR#source#propagate: UNNEEDED, same version is already published
 splots#source#propagate: UNNEEDED, same version is already published
-SpNeigh#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SPONGE#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
-spoon#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-SpotClean#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-SPOTlight#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SpotSweeper#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+SpNeigh#source#propagate: UNNEEDED, same version is already published
+SPONGE#source#propagate: UNNEEDED, same version is already published
+spoon#source#propagate: UNNEEDED, same version is already published
+SpotClean#source#propagate: UNNEEDED, same version is already published
+SPOTlight#source#propagate: UNNEEDED, same version is already published
+SpotSweeper#source#propagate: UNNEEDED, same version is already published
 spqn#source#propagate: UNNEEDED, same version is already published
-SPsimSeq#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+SPsimSeq#source#propagate: NO, package depends on 'phyloseq' which is not available
 sRACIPE#source#propagate: UNNEEDED, same version is already published
 SRAdb#source#propagate: UNNEEDED, same version is already published
 srnadiff#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -2039,20 +1999,18 @@ sscu#source#propagate: UNNEEDED, same version is already published
 sSeq#source#propagate: UNNEEDED, same version is already published
 ssize#source#propagate: UNNEEDED, same version is already published
 sSNAPPY#source#propagate: UNNEEDED, same version is already published
-ssPATHS#source#propagate: UNNEEDED, same version is already published
 ssrch#source#propagate: UNNEEDED, same version is already published
-ssviz#source#propagate: YES
+ssviz#source#propagate: UNNEEDED, same version is already published
 StabMap#source#propagate: UNNEEDED, same version is already published
 STADyUM#source#propagate: NO, package depends on 'rtracklayer' which is not available
-standR#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+standR#source#propagate: NO, package depends on 'RUVSeq' which is not available
 STATegRa#source#propagate: UNNEEDED, same version is already published
-StatescopeR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-Statial#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+Statial#source#propagate: UNNEEDED, same version is already published
 statTarget#source#propagate: UNNEEDED, same version is already published
 stepNorm#source#propagate: UNNEEDED, same version is already published
 stPipe#source#propagate: NO, package depends on 'DropletUtils' which is not available
 strainspy#source#propagate: UNNEEDED, same version is already published
-strandCheckR#source#propagate: YES
+strandCheckR#source#propagate: UNNEEDED, same version is already published
 STRINGdb#source#propagate: UNNEEDED, same version is already published
 STRprofilerR#source#propagate: UNNEEDED, same version is already published
 struct#source#propagate: UNNEEDED, same version is already published
@@ -2070,55 +2028,55 @@ SurfR#source#propagate: NO, package depends on 'SPsimSeq' which is not available
 survClust#source#propagate: UNNEEDED, same version is already published
 survcomp#source#propagate: UNNEEDED, same version is already published
 survtype#source#propagate: UNNEEDED, same version is already published
+sva#source#propagate: UNNEEDED, same version is already published
 svaNUMT#source#propagate: NO, package depends on 'rtracklayer' which is not available
 svaRetro#source#propagate: NO, package depends on 'rtracklayer' which is not available
-SVP#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-SwarnSeq#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+SVP#source#propagate: UNNEEDED, same version is already published
+SwarnSeq#source#propagate: UNNEEDED, same version is already published
 switchBox#source#propagate: UNNEEDED, same version is already published
-switchde#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-synapsis#source#propagate: NO, package depends on 'EBImage' which is not available
+switchde#source#propagate: UNNEEDED, same version is already published
+synapsis#source#propagate: UNNEEDED, same version is already published
 synlet#source#propagate: UNNEEDED, same version is already published
 SynMut#source#propagate: UNNEEDED, same version is already published
 syntenet#source#propagate: UNNEEDED, same version is already published
-systemPipeR#source#propagate: YES
+systemPipeR#source#propagate: UNNEEDED, same version is already published
 systemPipeShiny#source#propagate: UNNEEDED, same version is already published
 tadar#source#propagate: NO, package depends on 'Gviz' which is not available
 TADCompare#source#propagate: NO, package depends on 'HiCcompare' which is not available
 tanggle#source#propagate: UNNEEDED, same version is already published
 TAPseq#source#propagate: NO, package depends on 'BSgenome' which is not available
 target#source#propagate: UNNEEDED, same version is already published
-TargetDecoy#source#propagate: UNNEEDED, same version is already published
 TargetScore#source#propagate: UNNEEDED, same version is already published
 TargetSearch#source#propagate: UNNEEDED, same version is already published
 TaxSEA#source#propagate: UNNEEDED, same version is already published
-TBSignatureProfiler#source#propagate: NO, package depends on 'ASSIGN' which is not available
+TBSignatureProfiler#source#propagate: UNNEEDED, same version is already published
 TCC#source#propagate: UNNEEDED, same version is already published
+TCGAbiolinks#source#propagate: UNNEEDED, same version is already published
 TCGAutils#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-TCseq#source#propagate: YES
+TCseq#source#propagate: UNNEEDED, same version is already published
 TDbasedUFE#source#propagate: UNNEEDED, same version is already published
 TDbasedUFEadv#source#propagate: UNNEEDED, same version is already published
 TENET#source#propagate: NO, package depends on 'rtracklayer' which is not available
-tenXplore#source#propagate: NO, package depends on 'ontoProc' which is not available
-TEQC#source#propagate: YES
+tenXplore#source#propagate: UNNEEDED, same version is already published
+TEQC#source#propagate: UNNEEDED, same version is already published
 terapadog#source#propagate: UNNEEDED, same version is already published
 ternarynet#source#propagate: UNNEEDED, same version is already published
-terraTCGAdata#source#propagate: NO, package depends on 'RaggedExperiment' which is not available
+terraTCGAdata#source#propagate: NO, package depends on 'TCGAutils' which is not available
 TFARM#source#propagate: UNNEEDED, same version is already published
 TFBSTools#source#propagate: NO, package depends on 'BSgenome' which is not available
 TFEA.ChIP#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-TFHAZ#source#propagate: NO, package depends on 'ORFik' which is not available
 TFutils#source#propagate: NO, package depends on 'GenomicFiles' which is not available
 thyroidBRS#source#propagate: UNNEEDED, same version is already published
-TiDEomics#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+TiDEomics#source#propagate: UNNEEDED, same version is already published
 tidybulk#source#propagate: UNNEEDED, same version is already published
 tidyCoverage#source#propagate: NO, package depends on 'rtracklayer' which is not available
 tidyexposomics#source#propagate: UNNEEDED, same version is already published
 tidyFlowCore#source#propagate: NO, package depends on 'flowCore' which is not available
-tidyomics#source#propagate: NO, package depends on 'tidySingleCellExperiment' which is not available
+tidyomics#source#propagate: NO, package depends on 'plyranges' which is not available
 tidyprint#source#propagate: UNNEEDED, same version is already published
 tidysbml#source#propagate: UNNEEDED, same version is already published
-tidySingleCellExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-tidySpatialExperiment#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
+tidySingleCellExperiment#source#propagate: UNNEEDED, same version is already published
+tidySpatialExperiment#source#propagate: UNNEEDED, same version is already published
 tidySummarizedExperiment#source#propagate: UNNEEDED, same version is already published
 tigre#source#propagate: UNNEEDED, same version is already published
 TileDBArray#source#propagate: UNNEEDED, same version is already published
@@ -2127,10 +2085,10 @@ timecourse#source#propagate: UNNEEDED, same version is already published
 timeOmics#source#propagate: UNNEEDED, same version is already published
 timescape#source#propagate: UNNEEDED, same version is already published
 TIN#source#propagate: UNNEEDED, same version is already published
-TissueEnrich#source#propagate: YES
+TissueEnrich#source#propagate: UNNEEDED, same version is already published
 tkWidgets#source#propagate: UNNEEDED, same version is already published
 TMixClust#source#propagate: UNNEEDED, same version is already published
-TMSig#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+TMSig#source#propagate: UNNEEDED, same version is already published
 TnT#source#propagate: UNNEEDED, same version is already published
 TOAST#source#propagate: UNNEEDED, same version is already published
 tomoda#source#propagate: UNNEEDED, same version is already published
@@ -2139,33 +2097,32 @@ TOP#source#propagate: UNNEEDED, same version is already published
 topconfects#source#propagate: UNNEEDED, same version is already published
 topdownr#source#propagate: NO, package depends on 'MSnbase' which is not available
 topGO#source#propagate: UNNEEDED, same version is already published
-toppgene#source#propagate: UNNEEDED, same version is already published
 ToxicoGx#source#propagate: NO, package depends on 'CoreGx' which is not available
 TPP#source#propagate: UNNEEDED, same version is already published
 TPP2D#source#propagate: UNNEEDED, same version is already published
-tpSVG#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-tracktables#source#propagate: YES
+tpSVG#source#propagate: UNNEEDED, same version is already published
+tracktables#source#propagate: UNNEEDED, same version is already published
 trackViewer#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-tradeSeq#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+tradeSeq#source#propagate: UNNEEDED, same version is already published
 TraianProt#source#propagate: UNNEEDED, same version is already published
 TrajectoryGeometry#source#propagate: UNNEEDED, same version is already published
-TrajectoryUtils#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+TrajectoryUtils#source#propagate: UNNEEDED, same version is already published
 transcriptogramer#source#propagate: UNNEEDED, same version is already published
 transcriptR#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
-transformGamPoi#source#propagate: NO, package depends on 'glmGamPoi' which is not available
+transformGamPoi#source#propagate: UNNEEDED, same version is already published
 transite#source#propagate: UNNEEDED, same version is already published
 tRanslatome#source#propagate: UNNEEDED, same version is already published
 transmogR#source#propagate: NO, package depends on 'BSgenome' which is not available
 transomics2cytoscape#source#propagate: UNNEEDED, same version is already published
 TreeAndLeaf#source#propagate: UNNEEDED, same version is already published
-treeclimbR#source#propagate: NO, package depends on 'TreeSummarizedExperiment' which is not available
+treeclimbR#source#propagate: NO, package depends on 'diffcyt' which is not available
 treeio#source#propagate: UNNEEDED, same version is already published
-treekoR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-TreeSummarizedExperiment#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+treekoR#source#propagate: NO, package depends on 'diffcyt' which is not available
+TreeSummarizedExperiment#source#propagate: UNNEEDED, same version is already published
 TREG#source#propagate: UNNEEDED, same version is already published
 Trendy#source#propagate: UNNEEDED, same version is already published
 TRESS#source#propagate: NO, package depends on 'rtracklayer' which is not available
-tricycle#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+tricycle#source#propagate: UNNEEDED, same version is already published
 TrIdent#source#propagate: UNNEEDED, same version is already published
 trio#source#propagate: UNNEEDED, same version is already published
 triplex#source#propagate: UNNEEDED, same version is already published
@@ -2174,7 +2131,7 @@ tRNA#source#propagate: UNNEEDED, same version is already published
 tRNAdbImport#source#propagate: UNNEEDED, same version is already published
 tRNAscanImport#source#propagate: NO, package depends on 'rtracklayer' which is not available
 TRONCO#source#propagate: UNNEEDED, same version is already published
-TSCAN#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+TSCAN#source#propagate: UNNEEDED, same version is already published
 TSENAT#source#propagate: UNNEEDED, same version is already published
 tTEscanR#source#propagate: NO, package depends on 'tRNAscanImport' which is not available
 ttgsea#source#propagate: UNNEEDED, same version is already published
@@ -2182,12 +2139,12 @@ TTMap#source#propagate: UNNEEDED, same version is already published
 TurboNorm#source#propagate: UNNEEDED, same version is already published
 TVTB#source#propagate: NO, package depends on 'ensembldb' which is not available
 tweeDEseq#source#propagate: UNNEEDED, same version is already published
+Tweedieverse#source#propagate: NO, package depends on 'scran' which is not available
 twilight#source#propagate: UNNEEDED, same version is already published
 twoddpcr#source#propagate: UNNEEDED, same version is already published
 txcutr#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 tximeta#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 tximport#source#propagate: UNNEEDED, same version is already published
-UCell#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 Ularcirc#source#propagate: NO, package depends on 'BSgenome' which is not available
 UMI4Cats#source#propagate: NO, package depends on 'regioneR' which is not available
 uncoverappLib#source#propagate: NO, package depends on 'Gviz' which is not available
@@ -2199,7 +2156,7 @@ universalmotif#source#propagate: UNNEEDED, same version is already published
 updateObject#source#propagate: UNNEEDED, same version is already published
 UPDhmm#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 uSORT#source#propagate: UNNEEDED, same version is already published
-VAExprs#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+VAExprs#source#propagate: UNNEEDED, same version is already published
 VanillaICE#source#propagate: NO, package depends on 'crlmm' which is not available
 VarCon#source#propagate: NO, package depends on 'BSgenome' which is not available
 variancePartition#source#propagate: UNNEEDED, same version is already published
@@ -2210,26 +2167,24 @@ VariantTools#source#propagate: NO, package depends on 'VariantAnnotation' which 
 VaSP#source#propagate: NO, package depends on 'ballgown' which is not available
 vbmp#source#propagate: UNNEEDED, same version is already published
 VCFArray#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
-VDJdive#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+VDJdive#source#propagate: UNNEEDED, same version is already published
 VegaMC#source#propagate: UNNEEDED, same version is already published
-velociraptor#source#propagate: NO, package depends on 'zellkonverter' which is not available
 veloviz#source#propagate: UNNEEDED, same version is already published
 VennDetail#source#propagate: UNNEEDED, same version is already published
 VERSO#source#propagate: UNNEEDED, same version is already published
 vidger#source#propagate: UNNEEDED, same version is already published
 viper#source#propagate: UNNEEDED, same version is already published
-ViSEAGO#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+ViSEAGO#source#propagate: UNNEEDED, same version is already published
 VisiumIO#source#propagate: NO, package depends on 'TENxIO' which is not available
-vissE#source#propagate: YES
+vissE#source#propagate: UNNEEDED, same version is already published
 vmrseq#source#propagate: NO, package depends on 'bumphunter' which is not available
 Voyager#source#propagate: NO, package depends on 'SpatialFeatureExperiment' which is not available
-VplotR#source#propagate: YES
+VplotR#source#propagate: UNNEEDED, same version is already published
 vsclust#source#propagate: UNNEEDED, same version is already published
 vsn#source#propagate: UNNEEDED, same version is already published
 vtpnet#source#propagate: NO, package depends on 'gwascat' which is not available
 vulcan#source#propagate: NO, package depends on 'ChIPpeakAnno' which is not available
-waddR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
-wateRmelon#source#propagate: NO, package depends on 'methylumi' which is not available
+waddR#source#propagate: UNNEEDED, same version is already published
 wavClusteR#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 wavFeatExt#source#propagate: UNNEEDED, same version is already published
 weaver#source#propagate: UNNEEDED, same version is already published
@@ -2241,23 +2196,21 @@ woven#source#propagate: UNNEEDED, same version is already published
 wpm#source#propagate: UNNEEDED, same version is already published
 wppi#source#propagate: UNNEEDED, same version is already published
 Wrench#source#propagate: UNNEEDED, same version is already published
-wSIR#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+wSIR#source#propagate: UNNEEDED, same version is already published
 XAItest#source#propagate: UNNEEDED, same version is already published
-xCell2#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
+xCell2#source#propagate: UNNEEDED, same version is already published
 xcore#source#propagate: UNNEEDED, same version is already published
 XDE#source#propagate: UNNEEDED, same version is already published
-xenLite#source#propagate: NO, package depends on 'SpatialExperiment' which is not available
-Xeva#source#propagate: NO, package depends on 'ComplexHeatmap' which is not available
+xenLite#source#propagate: NO, package depends on 'TENxIO' which is not available
+Xeva#source#propagate: NO, package depends on 'PharmacoGx' which is not available
 XINA#source#propagate: UNNEEDED, same version is already published
 xmapbridge#source#propagate: UNNEEDED, same version is already published
 XVector#source#propagate: UNNEEDED, same version is already published
-yamss#source#propagate: NO, package depends on 'EBImage' which is not available
+yamss#source#propagate: UNNEEDED, same version is already published
 YAPSA#source#propagate: NO, package depends on 'SomaticSignatures' which is not available
 yarn#source#propagate: NO, package depends on 'quantro' which is not available
 ZarrArray#source#propagate: UNNEEDED, same version is already published
-zellkonverter#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 zenith#source#propagate: NO, package depends on 'EnrichmentBrowser' which is not available
 zFPKM#source#propagate: UNNEEDED, same version is already published
-zinbwave#source#propagate: NO, package depends on 'SingleCellExperiment' which is not available
 zitools#source#propagate: NO, package depends on 'phyloseq' which is not available
 ZygosityPredictor#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
