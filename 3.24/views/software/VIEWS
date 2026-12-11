@@ -3890,8 +3890,8 @@ suggestsMe: APAlyzer, ASURAT, autonomics, bambu, BiocGenerics,
         SpliceImpactR, splicelogic, SpliceWiz, SummarizedExperiment,
         systemPipeR, TFEA.ChIP, tidybulk, topconfects, weitrix,
         wiggleplotr, BioPlex, BloodCancerMultiOmics2017,
-        curatedAdipoChIP, RforProteomics, CALANGO, conos, craftgrn,
-        diffwrap, DIscBIO, DSGEr, easylabel, enrichit, genekitr, goat,
+        curatedAdipoChIP, RforProteomics, CALANGO, conos, diffwrap,
+        DIscBIO, DSGEr, easylabel, enrichit, genekitr, goat,
         locuszoomr, pagoda2, pctax, rliger, scITD, scPairs,
         SurprisalAnalysis, tinyarray, UKBAnalytica, WayFindR
 dependencyCount: 40
@@ -10077,9 +10077,9 @@ Date/Publication: 2026-12-08
 source.ver: src/contrib/BiocDuckDB_1.0.8.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocDuckDB_0.99.34.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.7.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.8.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/BiocDuckDB_1.0.7.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/BiocDuckDB_1.0.8.tgz
 vignettes: vignettes/BiocDuckDB/inst/doc/BiocDuckDB-benchmark.html,
         vignettes/BiocDuckDB/inst/doc/BiocDuckDB.html
 vignetteTitles: 2. Benchmarking BiocDuckDB, 1. Introduction to
@@ -10603,12 +10603,12 @@ importsMe: Bioc.gff, BiocSet, BSgenomeForge, gmapR, HiCExperiment,
 dependencyCount: 9
 
 Package: BiocMaintainerApp
-Version: 1.1.0
+Version: 1.2.1
 Depends: R (>= 4.6.0)
 Imports: shiny, jsonlite, DT, shinyjs, shinythemes
 Suggests: knitr, BiocStyle, testthat (>= 3.0.0)
 License: Artistic-2.0
-MD5sum: 0459195358e1cbf57f7b307225450d7b
+MD5sum: 85df06dc12d3dedbad5f601235f5724a
 NeedsCompilation: no
 Title: View Bioconductor Package Maintainer Information Interactively
 Description: This package allows interactive viewing of package
@@ -10623,14 +10623,14 @@ URL: https://github.com/lshep/BiocMaintainerApp
 VignetteBuilder: knitr
 BugReports: https://github.com/lshep/BiocMaintainerApp/issues
 git_url: https://git.bioconductor.org/packages/BiocMaintainerApp
-git_branch: devel
-git_last_commit: 7ae43e1
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/BiocMaintainerApp_1.1.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: f44ef2b
+git_last_commit_date: 2026-12-10
+Date/Publication: 2026-12-10
+source.ver: src/contrib/BiocMaintainerApp_1.2.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocMaintainerApp_1.1.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BiocMaintainerApp_1.1.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BiocMaintainerApp_1.2.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/BiocMaintainerApp_1.1.0.tgz
 vignettes:
@@ -18555,14 +18555,14 @@ dependsOnMe: PCHiCdata
 dependencyCount: 66
 
 Package: chihaya
-Version: 1.14.0
+Version: 1.14.1
 Depends: DelayedArray
-Imports: methods, Matrix, rhdf5, Rcpp, HDF5Array
+Imports: methods, Matrix, rhdf5, Rcpp, S4Arrays, HDF5Array
 LinkingTo: Rcpp, Rhdf5lib
 Suggests: BiocGenerics, S4Vectors, BiocSingular, ResidualMatrix,
         BiocStyle, testthat, rmarkdown, knitr
 License: GPL-3
-MD5sum: 8edd98519d34972c7110c6de31416bdc
+MD5sum: cd133bd788ae2d30a06a9eee10d2ad9a
 NeedsCompilation: yes
 Title: Save Delayed Operations to a HDF5 File
 Description: Saves the delayed operations of a DelayedArray to a HDF5
@@ -18577,13 +18577,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/ArtifactDB/chihaya-R/issues
 git_url: https://git.bioconductor.org/packages/chihaya
 git_branch: RELEASE_3_24
-git_last_commit: 9e4038c
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/chihaya_1.14.0.tar.gz
+git_last_commit: 1607548
+git_last_commit_date: 2026-12-09
+Date/Publication: 2026-12-10
+source.ver: src/contrib/chihaya_1.14.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/chihaya_1.14.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/chihaya_1.14.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/chihaya_1.14.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/chihaya_1.14.0.tgz
 vignettes: vignettes/chihaya/inst/doc/userguide.html
@@ -33847,11 +33847,11 @@ git_last_commit: 9b37888
 git_last_commit_date: 2026-12-07
 Date/Publication: 2026-12-08
 source.ver: src/contrib/DuckDBArray_1.0.7.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/DuckDBArray_1.0.6.zip
+win.binary.ver: bin/windows/contrib/4.6/DuckDBArray_1.0.7.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBArray_1.0.7.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBArray_1.0.6.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBArray_1.0.7.tgz
 vignettes: vignettes/DuckDBArray/inst/doc/DuckDBArray-backend.html,
         vignettes/DuckDBArray/inst/doc/DuckDBArray-comparison.html,
         vignettes/DuckDBArray/inst/doc/DuckDBArray.html
@@ -33901,7 +33901,7 @@ win.binary.ver: bin/windows/contrib/4.6/DuckDBDataFrame_0.99.35.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBDataFrame_1.0.11.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBDataFrame_1.0.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBDataFrame_1.0.11.tgz
 vignettes:
         vignettes/DuckDBDataFrame/inst/doc/DuckDBDataFrame-design.html,
         vignettes/DuckDBDataFrame/inst/doc/DuckDBDataFrame.html
@@ -34571,7 +34571,7 @@ suggestsMe: compcodeR
 dependencyCount: 43
 
 Package: ECLIPSE
-Version: 1.0.0
+Version: 1.0.1
 Depends: R (>= 4.4.0)
 Imports: dplyr, ggplot2, scRepertoire, stringr, tidyr, VDJdive,
         methods, rlang, tidyselect, magrittr, utils
@@ -34579,7 +34579,7 @@ Suggests: knitr, rmarkdown, ragg, tidyverse, testthat, BiocStyle,
         Seurat, SingleCellExperiment, S4Vectors, SummarizedExperiment,
         SeuratObject, tibble
 License: GPL (>= 3)
-MD5sum: 56ab90691231d25499b90eaba01a0d64
+MD5sum: 96bd1c47d662a23a6e1d18fa0dbfc5f6
 NeedsCompilation: no
 Title: Enhanced CLonotypic Inference via Prediction of Single-cell
         Expression
@@ -34604,15 +34604,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/eburns10/ECLIPSE/issues
 git_url: https://git.bioconductor.org/packages/ECLIPSE
 git_branch: RELEASE_3_24
-git_last_commit: 0580bf5
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/ECLIPSE_1.0.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/ECLIPSE_1.0.0.zip
+git_last_commit: c856b4e
+git_last_commit_date: 2026-12-08
+Date/Publication: 2026-12-09
+source.ver: src/contrib/ECLIPSE_1.0.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/ECLIPSE_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/ECLIPSE_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/ECLIPSE_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/ECLIPSE_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/ECLIPSE_1.0.1.tgz
 vignettes: vignettes/ECLIPSE/inst/doc/ECLIPSE.html
 vignetteTitles: ECLIPSE
 hasREADME: FALSE
@@ -39382,9 +39382,9 @@ importsMe: BioNAR, CelliD, CEMiTool, clustifyr, CoGAPS, cTRAP,
         POMA, postNet, projectR, RegEnrich, RegionalST,
         signatureSearch, ViSEAGO, cinaR, DTSEA, mulea, scITD
 suggestsMe: Cepo, decoupleR, escape, gatom, gCrisprTools, iSEEpathways,
-        mdp, pathMED, sparrow, SpliceWiz, TaxSEA, ttgsea, craftgrn,
-        easybio, easyLSEA, enrichit, futurize, genekitr, GeneNMF,
-        ggpicrust2, goat, grandR, RCPA, rliger, SCORPION, Signac
+        mdp, pathMED, sparrow, SpliceWiz, TaxSEA, ttgsea, easybio,
+        easyLSEA, enrichit, futurize, genekitr, GeneNMF, ggpicrust2,
+        goat, grandR, RCPA, rliger, SCORPION, Signac
 dependencyCount: 38
 
 Package: FilterFFPE
@@ -50485,7 +50485,7 @@ Rfiles: vignettes/GSRI/inst/doc/gsri.R
 dependencyCount: 63
 
 Package: GSVA
-Version: 3.0.5
+Version: 3.0.7
 Depends: R (>= 4.0.0)
 Imports: methods, stats, utils, graphics, tools, parallel,
         BiocGenerics, MatrixGenerics, S4Vectors, S4Arrays, HDF5Array,
@@ -50502,7 +50502,7 @@ Suggests: RUnit, BiocStyle, knitr, rmarkdown, limma, RColorBrewer,
         shinydashboard, data.table, plotly, future, promises,
         shinybusy, shinyjs, batchtools, foreach, doParallel, parallelly
 License: Artistic-2.0
-MD5sum: 040d7b39d5400724c2e008c9db5e5d59
+MD5sum: 8b5754b262005125709f34071ac365ce
 NeedsCompilation: yes
 Title: Gene Set Variation Analysis for Bulk, Single-Cell and
         Spatially-Resolved Omics Data
@@ -50531,13 +50531,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/rcastelo/GSVA/issues
 git_url: https://git.bioconductor.org/packages/GSVA
 git_branch: RELEASE_3_24
-git_last_commit: a1d7453
-git_last_commit_date: 2026-12-04
-Date/Publication: 2026-12-04
-source.ver: src/contrib/GSVA_3.0.5.tar.gz
+git_last_commit: 42106e1
+git_last_commit_date: 2026-12-11
+Date/Publication: 2026-12-11
+source.ver: src/contrib/GSVA_3.0.7.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/GSVA_3.0.5.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GSVA_3.0.5.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GSVA_3.0.6.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/GSVA_3.0.5.tgz
 vignettes: vignettes/GSVA/inst/doc/GSVA_FAQ.html,
@@ -55012,11 +55012,11 @@ git_last_commit_date: 2026-12-08
 Date/Publication: 2026-12-08
 Config/Bioconductor/UnsupportedPlatforms: aarch64-linux-gnu
 source.ver: src/contrib/igblastr_1.4.3.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/igblastr_1.4.2.zip
+win.binary.ver: bin/windows/contrib/4.6/igblastr_1.4.3.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/igblastr_1.4.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/igblastr_1.4.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/igblastr_1.4.3.tgz
 vignettes: vignettes/igblastr/inst/doc/igblastr_overview.html
 vignetteTitles: igblastr overview
 hasREADME: FALSE
@@ -60323,7 +60323,7 @@ Rfiles: vignettes/LedPred/inst/doc/LedPred.R
 dependencyCount: 63
 
 Package: lefser
-Version: 1.24.0
+Version: 1.24.3
 Depends: SummarizedExperiment, R (>= 4.5.0)
 Imports: coin, MASS, ggplot2 (>= 3.4.0), S4Vectors, stats, methods,
         utils, dplyr, testthat, tibble, tidyr, forcats, stringr,
@@ -60332,7 +60332,7 @@ Imports: coin, MASS, ggplot2 (>= 3.4.0), S4Vectors, stats, methods,
 Suggests: knitr, rmarkdown, curatedMetagenomicData, BiocStyle,
         phyloseq, pkgdown, covr, withr
 License: Artistic-2.0
-MD5sum: d2cadf1cf4254e9411448b993e94087f
+MD5sum: 4e68b9f5f3792a777d8c9e8f4e5f410f
 NeedsCompilation: no
 Title: R implementation of the LEfSE method for microbiome biomarker
         discovery
@@ -60356,13 +60356,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/waldronlab/lefser/issues
 git_url: https://git.bioconductor.org/packages/lefser
 git_branch: RELEASE_3_24
-git_last_commit: 23e5509
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/lefser_1.24.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/lefser_1.24.0.zip
+git_last_commit: f489616
+git_last_commit_date: 2026-12-09
+Date/Publication: 2026-12-09
+source.ver: src/contrib/lefser_1.24.3.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/lefser_1.24.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/lefser_1.24.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/lefser_1.24.3.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/lefser_1.24.0.tgz
 vignettes: vignettes/lefser/inst/doc/lefser.html
@@ -70178,7 +70178,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/mitch/inst/doc/infiniumMethArrayWorkflow.R,
         vignettes/mitch/inst/doc/mitchWorkflow.R
-dependencyCount: 103
+dependencyCount: 105
 
 Package: mitoClone2
 Version: 1.20.0
@@ -110923,7 +110923,7 @@ Rfiles: vignettes/SpeCond/inst/doc/SpeCond.R
 dependencyCount: 18
 
 Package: Spectra
-Version: 1.24.0
+Version: 1.24.1
 Depends: R (>= 4.1.0), S4Vectors, BiocParallel
 Imports: ProtGenerics (>= 1.39.2), methods, IRanges, MsCoreUtils (>=
         1.23.6), graphics, grDevices, stats, tools, utils, fs,
@@ -110932,7 +110932,7 @@ Suggests: testthat, knitr (>= 1.1.0), MsDataHub, roxygen2, BiocStyle
         (>= 2.5.19), mzR (>= 2.19.6), rhdf5 (>= 2.32.0), rmarkdown,
         vdiffr (>= 1.0.0), msentropy, patrick
 License: Artistic-2.0
-MD5sum: 4df2e5dc699ac8708dd6afb157d2f064
+MD5sum: e3c008ad2de2d1a2a6dc3c3db1e439df
 NeedsCompilation: no
 Title: Spectra Infrastructure for Mass Spectrometry Data
 Description: The Spectra package defines an efficient infrastructure
@@ -110962,13 +110962,13 @@ VignetteBuilder: knitr
 BugReports: https://github.com/RforMassSpectrometry/Spectra/issues
 git_url: https://git.bioconductor.org/packages/Spectra
 git_branch: RELEASE_3_24
-git_last_commit: c338c9f
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/Spectra_1.24.0.tar.gz
+git_last_commit: 05f4623
+git_last_commit_date: 2026-12-10
+Date/Publication: 2026-12-10
+source.ver: src/contrib/Spectra_1.24.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/Spectra_1.24.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Spectra_1.24.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Spectra_1.24.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/Spectra_1.24.0.tgz
 vignettes: vignettes/Spectra/inst/doc/MsBackend.html,

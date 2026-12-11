@@ -4,17 +4,17 @@ CAGEWorkflow#source#propagate: NO, package depends on 'CAGEfightR' which is not 
 chipseqDB#source#propagate: UNNEEDED, same version is already published
 csawUsersGuide#source#propagate: UNNEEDED, same version is already published
 cytofWorkflow#source#propagate: NO, package depends on 'CATALYST' which is not available
-EGSEA123#source#propagate: NO, package depends on 'EGSEA' which is not available
+EGSEA123#source#propagate: UNNEEDED, same version is already published
 ExpHunterSuite#source#propagate: NO, package depends on 'annotatr' which is not available
-ExpressionNormalizationWorkflow#source#propagate: NO, package depends on 'sva' which is not available
+ExpressionNormalizationWorkflow#source#propagate: UNNEEDED, same version is already published
 fluentGenomics#source#propagate: NO, package depends on 'plyranges' which is not available
 generegulation#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 GeoMxWorkflows#source#propagate: UNNEEDED, same version is already published
 liftOver#source#propagate: NO, package depends on 'gwascat' which is not available
-maEndToEnd#source#propagate: YES
+maEndToEnd#source#propagate: UNNEEDED, same version is already published
 recountWorkflow#source#propagate: NO, package depends on 'recount' which is not available
 RNAseq123#source#propagate: UNNEEDED, same version is already published
-rnaseqDTU#source#propagate: NO, package depends on 'DEXSeq' which is not available
+rnaseqDTU#source#propagate: NO, package depends on 'stageR' which is not available
 rnaseqGene#source#propagate: NO, package depends on 'tximeta' which is not available
 RnaSeqGeneEdgeRQL#source#propagate: UNNEEDED, same version is already published
 savingBiocObjects#source#propagate: UNNEEDED, same version is already published

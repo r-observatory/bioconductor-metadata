@@ -74,7 +74,8 @@ annotationTools#source#propagate: UNNEEDED, same version is already published
 anota#source#propagate: UNNEEDED, same version is already published
 anota2seq#source#propagate: UNNEEDED, same version is already published
 antiProfiles#source#propagate: UNNEEDED, same version is already published
-AnVILAz#source#propagate: UNNEEDED, same version is already published
+AnVIL#source#propagate: YES
+AnVILAz#source#propagate: YES
 AnVILBase#source#propagate: UNNEEDED, same version is already published
 AnVILBilling#source#propagate: UNNEEDED, same version is already published
 AnVILPublish#source#propagate: UNNEEDED, same version is already published
@@ -83,6 +84,7 @@ AnVILWorkflow#source#propagate: UNNEEDED, same version is already published
 apbCatalogR#source#propagate: UNNEEDED, same version is already published
 apComplex#source#propagate: UNNEEDED, same version is already published
 apeglm#source#propagate: UNNEEDED, same version is already published
+APL#source#propagate: UNNEEDED, same version is already published
 aroma.light#source#propagate: UNNEEDED, same version is already published
 ArrayExpress#source#propagate: UNNEEDED, same version is already published
 arrayMvout#source#propagate: NO, package depends on 'lumi' which is not available
@@ -110,6 +112,7 @@ augere.core#source#propagate: UNNEEDED, same version is already published
 augere.de#source#propagate: UNNEEDED, same version is already published
 augere.gsea#source#propagate: UNNEEDED, same version is already published
 augere.screen#source#propagate: UNNEEDED, same version is already published
+augere.solo#source#propagate: UNNEEDED, same version is already published
 AWAggregator#source#propagate: UNNEEDED, same version is already published
 AWFisher#source#propagate: UNNEEDED, same version is already published
 awst#source#propagate: UNNEEDED, same version is already published
@@ -122,19 +125,24 @@ BamScaleR#source#propagate: UNNEEDED, same version is already published
 bamsignals#source#propagate: UNNEEDED, same version is already published
 BANDITS#source#propagate: UNNEEDED, same version is already published
 bandle#source#propagate: NO, package depends on 'MSnbase' which is not available
+Banksy#source#propagate: UNNEEDED, same version is already published
 barbieQ#source#propagate: UNNEEDED, same version is already published
 barmixR#source#propagate: UNNEEDED, same version is already published
 BaseSpaceR#source#propagate: UNNEEDED, same version is already published
 Basic4Cseq#source#propagate: UNNEEDED, same version is already published
+BASiCS#source#propagate: NO, package depends on 'scran' which is not available
 BASiCStan#source#propagate: NO, package depends on 'BASiCS' which is not available
 BasicSTARRseq#source#propagate: UNNEEDED, same version is already published
 basilisk#source#propagate: UNNEEDED, same version is already published
 basilisk.utils#source#propagate: UNNEEDED, same version is already published
 batchCorr#source#propagate: UNNEEDED, same version is already published
+batchelor#source#propagate: UNNEEDED, same version is already published
 BatchQC#source#propagate: NO, package depends on 'scran' which is not available
+BatchSVG#source#propagate: UNNEEDED, same version is already published
 BatchVaria#source#propagate: UNNEEDED, same version is already published
 Battlefield#source#propagate: UNNEEDED, same version is already published
 BayesKnockdown#source#propagate: UNNEEDED, same version is already published
+BayesSpace#source#propagate: NO, package depends on 'scran' which is not available
 bayNorm#source#propagate: UNNEEDED, same version is already published
 baySeq#source#propagate: UNNEEDED, same version is already published
 BBCAnalyzer#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
@@ -162,17 +170,19 @@ bioassayR#source#propagate: UNNEEDED, same version is already published
 Biobase#source#propagate: UNNEEDED, same version is already published
 bioCancer#source#propagate: NO, package depends on 'cBioPortalData' which is not available
 BioCartaImage#source#propagate: UNNEEDED, same version is already published
-BiocAzul#source#propagate: UNNEEDED, same version is already published
+BiocAzul#source#propagate: YES
 BiocBaseUtils#source#propagate: UNNEEDED, same version is already published
 BiocBook#source#propagate: UNNEEDED, same version is already published
 BiocBuildReporter#source#propagate: UNNEEDED, same version is already published
 BiocCheck#source#propagate: UNNEEDED, same version is already published
+BiocDuckDB#source#propagate: NO, package depends on 'MultiAssaySpatialExperiment' which is not available
 BiocFHIR#source#propagate: UNNEEDED, same version is already published
 BiocFileCache#source#propagate: UNNEEDED, same version is already published
 BiocGenerics#source#propagate: UNNEEDED, same version is already published
 biocGraph#source#propagate: UNNEEDED, same version is already published
 BiocHubsShiny#source#propagate: UNNEEDED, same version is already published
 BiocIO#source#propagate: UNNEEDED, same version is already published
+BiocMaintainerApp#source#propagate: YES
 biocmake#source#propagate: UNNEEDED, same version is already published
 BiocNeighbors#source#propagate: UNNEEDED, same version is already published
 BioCor#source#propagate: UNNEEDED, same version is already published
@@ -191,6 +201,7 @@ BiocWorkflowTools#source#propagate: UNNEEDED, same version is already published
 biodb#source#propagate: UNNEEDED, same version is already published
 bioDist#source#propagate: UNNEEDED, same version is already published
 BioGA#source#propagate: UNNEEDED, same version is already published
+biomaRt#source#propagate: UNNEEDED, same version is already published
 biomformat#source#propagate: UNNEEDED, same version is already published
 BioMVCClass#source#propagate: UNNEEDED, same version is already published
 biomvRCNS#source#propagate: NO, package depends on 'Gviz' which is not available
@@ -210,6 +221,7 @@ blase#source#propagate: UNNEEDED, same version is already published
 blima#source#propagate: UNNEEDED, same version is already published
 BLMA#source#propagate: UNNEEDED, same version is already published
 BloodGen3Module#source#propagate: UNNEEDED, same version is already published
+bluster#source#propagate: UNNEEDED, same version is already published
 bnbc#source#propagate: UNNEEDED, same version is already published
 bnem#source#propagate: UNNEEDED, same version is already published
 BOBaFIT#source#propagate: NO, package depends on 'ggbio' which is not available
@@ -228,6 +240,7 @@ BSgenomeForge#source#propagate: NO, package depends on 'BSgenome' which is not a
 bsseq#source#propagate: NO, package depends on 'BSgenome' which is not available
 BufferedMatrix#source#propagate: UNNEEDED, same version is already published
 BufferedMatrixMethods#source#propagate: UNNEEDED, same version is already published
+bugsigdbr#source#propagate: UNNEEDED, same version is already published
 BulkSignalR#source#propagate: UNNEEDED, same version is already published
 BUMHMM#source#propagate: UNNEEDED, same version is already published
 bumphunter#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
@@ -270,12 +283,14 @@ CCPlotR#source#propagate: UNNEEDED, same version is already published
 CCPROMISE#source#propagate: UNNEEDED, same version is already published
 CDI#source#propagate: UNNEEDED, same version is already published
 celaref#source#propagate: UNNEEDED, same version is already published
+celda#source#propagate: YES
 CellBarcode#source#propagate: UNNEEDED, same version is already published
 cellbaseR#source#propagate: UNNEEDED, same version is already published
 CellBench#source#propagate: UNNEEDED, same version is already published
 cellchatr#source#propagate: UNNEEDED, same version is already published
 cellity#source#propagate: UNNEEDED, same version is already published
 CellMapper#source#propagate: UNNEEDED, same version is already published
+CellMentor#source#propagate: UNNEEDED, same version is already published
 cellmig#source#propagate: UNNEEDED, same version is already published
 cellmigRation#source#propagate: UNNEEDED, same version is already published
 CellMixS#source#propagate: UNNEEDED, same version is already published
@@ -308,6 +323,7 @@ chevreulPlot#source#propagate: NO, package depends on 'chevreulProcess' which is
 chevreulProcess#source#propagate: NO, package depends on 'ensembldb' which is not available
 chevreulShiny#source#propagate: NO, package depends on 'chevreulProcess' which is not available
 Chicago#source#propagate: UNNEEDED, same version is already published
+chihaya#source#propagate: YES
 chimeraviz#source#propagate: NO, package depends on 'Gviz' which is not available
 ChIPanalyser#source#propagate: NO, package depends on 'BSgenome' which is not available
 chipenrich#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -319,7 +335,7 @@ chipseq#source#propagate: UNNEEDED, same version is already published
 ChIPseqR#source#propagate: UNNEEDED, same version is already published
 ChIPsim#source#propagate: UNNEEDED, same version is already published
 chopsticks#source#propagate: UNNEEDED, same version is already published
-Chromatograms#source#propagate: UNNEEDED, same version is already published
+Chromatograms#source#propagate: YES
 chromDraw#source#propagate: UNNEEDED, same version is already published
 ChromHeatMap#source#propagate: NO, package depends on 'rtracklayer' which is not available
 chromPlot#source#propagate: UNNEEDED, same version is already published
@@ -349,6 +365,7 @@ clstutils#source#propagate: UNNEEDED, same version is already published
 CluMSID#source#propagate: NO, package depends on 'MSnbase' which is not available
 ClustAll#source#propagate: UNNEEDED, same version is already published
 clustComp#source#propagate: UNNEEDED, same version is already published
+ClusterFoldSimilarity#source#propagate: UNNEEDED, same version is already published
 ClusterGVis#source#propagate: UNNEEDED, same version is already published
 ClusterJudge#source#propagate: UNNEEDED, same version is already published
 clusterProfiler#source#propagate: UNNEEDED, same version is already published
@@ -412,6 +429,7 @@ conumee#source#propagate: NO, package depends on 'minfi' which is not available
 convert#source#propagate: UNNEEDED, same version is already published
 copa#source#propagate: UNNEEDED, same version is already published
 CopyNumberPlots#source#propagate: NO, package depends on 'karyoploteR' which is not available
+Coralysis#source#propagate: NO, package depends on 'scran' which is not available
 coRdon#source#propagate: UNNEEDED, same version is already published
 Cormotif#source#propagate: UNNEEDED, same version is already published
 CorNetto#source#propagate: UNNEEDED, same version is already published
@@ -426,7 +444,7 @@ countsimQC#source#propagate: UNNEEDED, same version is already published
 covEB#source#propagate: UNNEEDED, same version is already published
 CoverageView#source#propagate: NO, package depends on 'rtracklayer' which is not available
 covRNA#source#propagate: UNNEEDED, same version is already published
-CPSM#source#propagate: UNNEEDED, same version is already published
+CPSM#source#propagate: YES
 cpvSNP#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 cqn#source#propagate: UNNEEDED, same version is already published
 CrcBiomeScreen#source#propagate: UNNEEDED, same version is already published
@@ -446,6 +464,7 @@ crumblr#source#propagate: UNNEEDED, same version is already published
 crupR#source#propagate: NO, package depends on 'rtracklayer' which is not available
 csaw#source#propagate: UNNEEDED, same version is already published
 csdR#source#propagate: UNNEEDED, same version is already published
+CSOA#source#propagate: UNNEEDED, same version is already published
 CSSQ#source#propagate: NO, package depends on 'rtracklayer' which is not available
 ctc#source#propagate: UNNEEDED, same version is already published
 CTdata#source#propagate: UNNEEDED, same version is already published
@@ -497,6 +516,7 @@ decemedip#source#propagate: NO, package depends on 'MEDIPS' which is not availab
 DECIPHER#source#propagate: UNNEEDED, same version is already published
 decompTumor2Sig#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 decontam#source#propagate: UNNEEDED, same version is already published
+DeconvoBuddies#source#propagate: NO, package depends on 'scran' which is not available
 deconvR#source#propagate: NO, package depends on 'methylKit' which is not available
 DeeDeeExperiment#source#propagate: UNNEEDED, same version is already published
 DeepPINCS#source#propagate: UNNEEDED, same version is already published
@@ -525,11 +545,14 @@ densvis#source#propagate: UNNEEDED, same version is already published
 DEP#source#propagate: NO, package depends on 'MSnbase' which is not available
 DepecheR#source#propagate: UNNEEDED, same version is already published
 DepInfeR#source#propagate: UNNEEDED, same version is already published
+DEqMS#source#propagate: UNNEEDED, same version is already published
 derfinder#source#propagate: NO, package depends on 'bumphunter' which is not available
 derfinderHelper#source#propagate: UNNEEDED, same version is already published
 DEScan2#source#propagate: NO, package depends on 'ChIPpeakAnno' which is not available
 DESeq2#source#propagate: UNNEEDED, same version is already published
 DEsingle#source#propagate: UNNEEDED, same version is already published
+DESpace#source#propagate: UNNEEDED, same version is already published
+destiny#source#propagate: UNNEEDED, same version is already published
 DEsubs#source#propagate: UNNEEDED, same version is already published
 DEWSeq#source#propagate: UNNEEDED, same version is already published
 DExMA#source#propagate: UNNEEDED, same version is already published
@@ -554,13 +577,13 @@ DirichletMultinomial#source#propagate: UNNEEDED, same version is already publish
 discordant#source#propagate: UNNEEDED, same version is already published
 DiscoRhythm#source#propagate: UNNEEDED, same version is already published
 distinct#source#propagate: UNNEEDED, same version is already published
+dittoSeq#source#propagate: UNNEEDED, same version is already published
 divergence#source#propagate: UNNEEDED, same version is already published
 dks#source#propagate: UNNEEDED, same version is already published
 DMCFB#source#propagate: NO, package depends on 'rtracklayer' which is not available
 DMCHMM#source#propagate: NO, package depends on 'rtracklayer' which is not available
 dmGsea#source#propagate: UNNEEDED, same version is already published
 DMRcaller#source#propagate: NO, package depends on 'BSgenome' which is not available
-DMRcate#source#propagate: NO, package depends on 'bsseq' which is not available
 DMRScan#source#propagate: UNNEEDED, same version is already published
 dmrseq#source#propagate: NO, package depends on 'bsseq' which is not available
 DNABarcodeCompatibility#source#propagate: UNNEEDED, same version is already published
@@ -595,6 +618,7 @@ DuplexDiscovereR#source#propagate: NO, package depends on 'InteractionSet' which
 dupRadar#source#propagate: UNNEEDED, same version is already published
 dyebias#source#propagate: UNNEEDED, same version is already published
 DynDoc#source#propagate: UNNEEDED, same version is already published
+easier#source#propagate: NO, package depends on 'progeny' which is not available
 easylift#source#propagate: NO, package depends on 'rtracklayer' which is not available
 easyreporting#source#propagate: UNNEEDED, same version is already published
 easyRNASeq#source#propagate: NO, package depends on 'genomeIntervals' which is not available
@@ -748,8 +772,11 @@ gcrma#source#propagate: UNNEEDED, same version is already published
 GDCRNATools#source#propagate: UNNEEDED, same version is already published
 gDNAx#source#propagate: NO, package depends on 'GenomicFiles' which is not available
 gDR#source#propagate: YES
+gDRcore#source#propagate: YES
 gDRimport#source#propagate: UNNEEDED, same version is already published
+gDRplots#source#propagate: YES
 gDRstyle#source#propagate: UNNEEDED, same version is already published
+gDRutils#source#propagate: YES
 GDSAnnotator#source#propagate: UNNEEDED, same version is already published
 GDSArray#source#propagate: UNNEEDED, same version is already published
 gdscloud#source#propagate: UNNEEDED, same version is already published
@@ -832,6 +859,7 @@ GIGSEA#source#propagate: UNNEEDED, same version is already published
 ginmappeR#source#propagate: UNNEEDED, same version is already published
 GLAD#source#propagate: UNNEEDED, same version is already published
 GladiaTOX#source#propagate: UNNEEDED, same version is already published
+Glimma#source#propagate: UNNEEDED, same version is already published
 glmGamPoi#source#propagate: UNNEEDED, same version is already published
 glmSparseNet#source#propagate: NO, package depends on 'TCGAutils' which is not available
 GlobalAncova#source#propagate: UNNEEDED, same version is already published
@@ -873,6 +901,7 @@ GreyListChIP#source#propagate: NO, package depends on 'BSgenome' which is not av
 GRmetrics#source#propagate: UNNEEDED, same version is already published
 groHMM#source#propagate: NO, package depends on 'rtracklayer' which is not available
 growkar#source#propagate: UNNEEDED, same version is already published
+GSABenchmark#source#propagate: NO, package depends on 'decoupleR' which is not available
 GSALightning#source#propagate: UNNEEDED, same version is already published
 GSAR#source#propagate: UNNEEDED, same version is already published
 gscreend#source#propagate: UNNEEDED, same version is already published
@@ -882,9 +911,9 @@ GSEAlens#source#propagate: UNNEEDED, same version is already published
 GSEAlm#source#propagate: UNNEEDED, same version is already published
 GSEAmining#source#propagate: UNNEEDED, same version is already published
 gsean#source#propagate: UNNEEDED, same version is already published
-GSgalgoR#source#propagate: UNNEEDED, same version is already published
 GSReg#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 GSRI#source#propagate: UNNEEDED, same version is already published
+GSVA#source#propagate: YES
 gtrellis#source#propagate: UNNEEDED, same version is already published
 GUIDEseq#source#propagate: NO, package depends on 'CRISPRseek' which is not available
 Guitar#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
@@ -896,9 +925,11 @@ GWENA#source#propagate: UNNEEDED, same version is already published
 gypsum#source#propagate: UNNEEDED, same version is already published
 h5mread#source#propagate: UNNEEDED, same version is already published
 h5vc#source#propagate: UNNEEDED, same version is already published
+hammers#source#propagate: UNNEEDED, same version is already published
 hapFabia#source#propagate: UNNEEDED, same version is already published
 Harman#source#propagate: UNNEEDED, same version is already published
 HarmonizR#source#propagate: UNNEEDED, same version is already published
+hcocena#source#propagate: YES
 HDF5Array#source#propagate: UNNEEDED, same version is already published
 HDTD#source#propagate: UNNEEDED, same version is already published
 hdxmsqc#source#propagate: YES
@@ -1010,10 +1041,16 @@ ipdDb#source#propagate: UNNEEDED, same version is already published
 IRanges#source#propagate: UNNEEDED, same version is already published
 ISAnalytics#source#propagate: UNNEEDED, same version is already published
 iscream#source#propagate: UNNEEDED, same version is already published
-iSEEde#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEhub#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEpathways#source#propagate: NO, package depends on 'iSEE' which is not available
-iSEEtree#source#propagate: NO, package depends on 'iSEE' which is not available
+iSEE#source#propagate: YES
+iSEEde#source#propagate: YES
+iSEEfier#source#propagate: YES
+iSEEhex#source#propagate: YES
+iSEEhub#source#propagate: YES
+iSEEid#source#propagate: YES
+iSEEindex#source#propagate: YES
+iSEEpathways#source#propagate: YES
+iSEEtree#source#propagate: YES
+iSEEu#source#propagate: YES
 iSeq#source#propagate: UNNEEDED, same version is already published
 ISLET#source#propagate: UNNEEDED, same version is already published
 islify#source#propagate: UNNEEDED, same version is already published
@@ -1081,7 +1118,9 @@ LOBSTAHS#source#propagate: NO, package depends on 'xcms' which is not available
 loci2path#source#propagate: UNNEEDED, same version is already published
 logicFS#source#propagate: UNNEEDED, same version is already published
 LOLA#source#propagate: UNNEEDED, same version is already published
+looking4clusters#source#propagate: UNNEEDED, same version is already published
 LoomExperiment#source#propagate: UNNEEDED, same version is already published
+looOmics#source#propagate: YES
 loopQTL#source#propagate: NO, package depends on 'InteractionSet' which is not available
 LPE#source#propagate: UNNEEDED, same version is already published
 lpNet#source#propagate: UNNEEDED, same version is already published
@@ -1205,8 +1244,9 @@ MetMashR#source#propagate: UNNEEDED, same version is already published
 MetNet#source#propagate: UNNEEDED, same version is already published
 Mfuzz#source#propagate: UNNEEDED, same version is already published
 MGFM#source#propagate: UNNEEDED, same version is already published
+MGnifyR#source#propagate: UNNEEDED, same version is already published
 mia#source#propagate: UNNEEDED, same version is already published
-miaDash#source#propagate: NO, package depends on 'iSEE' which is not available
+miaDash#source#propagate: YES
 miaSim#source#propagate: UNNEEDED, same version is already published
 miaTime#source#propagate: UNNEEDED, same version is already published
 miaViz#source#propagate: UNNEEDED, same version is already published
@@ -1215,17 +1255,19 @@ MiChip#source#propagate: UNNEEDED, same version is already published
 microbiome#source#propagate: NO, package depends on 'phyloseq' which is not available
 microbiomeDASim#source#propagate: NO, package depends on 'phyloseq' which is not available
 microbiomeExplorer#source#propagate: UNNEEDED, same version is already published
-MicroBioMeta#source#propagate: UNNEEDED, same version is already published
+MicroBioMeta#source#propagate: YES
 MicrobiotaProcess#source#propagate: UNNEEDED, same version is already published
 microRNA#source#propagate: UNNEEDED, same version is already published
 MICSQTL#source#propagate: UNNEEDED, same version is already published
 midasHLA#source#propagate: UNNEEDED, same version is already published
+miloR#source#propagate: UNNEEDED, same version is already published
 mimager#source#propagate: UNNEEDED, same version is already published
 mina#source#propagate: UNNEEDED, same version is already published
 minet#source#propagate: UNNEEDED, same version is already published
 minfi#source#propagate: NO, package depends on 'bumphunter' which is not available
 MinimumDistance#source#propagate: NO, package depends on 'VanillaICE' which is not available
 MiPP#source#propagate: UNNEEDED, same version is already published
+miQC#source#propagate: UNNEEDED, same version is already published
 MIRA#source#propagate: NO, package depends on 'bsseq' which is not available
 MiRaGE#source#propagate: UNNEEDED, same version is already published
 miRBaseConverter#source#propagate: UNNEEDED, same version is already published
@@ -1315,7 +1357,7 @@ MSstatsTMT#source#propagate: UNNEEDED, same version is already published
 MSTree#source#propagate: UNNEEDED, same version is already published
 MuData#source#propagate: UNNEEDED, same version is already published
 Mulcom#source#propagate: UNNEEDED, same version is already published
-MultiAssayExperiment#source#propagate: UNNEEDED, same version is already published
+MultiAssayExperiment#source#propagate: YES
 MultiBaC#source#propagate: UNNEEDED, same version is already published
 multiClust#source#propagate: UNNEEDED, same version is already published
 MultiDataSet#source#propagate: UNNEEDED, same version is already published
@@ -1333,6 +1375,7 @@ multiscan#source#propagate: UNNEEDED, same version is already published
 multistateQTL#source#propagate: UNNEEDED, same version is already published
 multiWGCNA#source#propagate: UNNEEDED, same version is already published
 multtest#source#propagate: UNNEEDED, same version is already published
+mumosa#source#propagate: NO, package depends on 'scran' which is not available
 MungeSumstats#source#propagate: NO, package depends on 'BSgenome' which is not available
 musicatk#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 mutscan#source#propagate: UNNEEDED, same version is already published
@@ -1736,6 +1779,7 @@ RPA#source#propagate: NO, package depends on 'phyloseq' which is not available
 RPBC#source#propagate: UNNEEDED, same version is already published
 rprimer#source#propagate: UNNEEDED, same version is already published
 RProtoBufLib#source#propagate: UNNEEDED, same version is already published
+rpx#source#propagate: UNNEEDED, same version is already published
 Rqc#source#propagate: NO, package depends on 'biovizBase' which is not available
 rqt#source#propagate: UNNEEDED, same version is already published
 RRHO#source#propagate: UNNEEDED, same version is already published
@@ -1791,6 +1835,7 @@ scanMiRApp#source#propagate: NO, package depends on 'ensembldb' which is not ava
 SCANVIS#source#propagate: NO, package depends on 'rtracklayer' which is not available
 SCArray#source#propagate: UNNEEDED, same version is already published
 SCArray.sat#source#propagate: UNNEEDED, same version is already published
+scater#source#propagate: UNNEEDED, same version is already published
 scatterHatch#source#propagate: UNNEEDED, same version is already published
 scBatchQC#source#propagate: UNNEEDED, same version is already published
 scBFA#source#propagate: UNNEEDED, same version is already published
@@ -1802,14 +1847,20 @@ sccomp#source#propagate: UNNEEDED, same version is already published
 scCompoundDE#source#propagate: UNNEEDED, same version is already published
 scConform#source#propagate: UNNEEDED, same version is already published
 scDataviz#source#propagate: NO, package depends on 'flowCore' which is not available
+scDblFinder#source#propagate: NO, package depends on 'rtracklayer' which is not available
 scDD#source#propagate: NO, package depends on 'scran' which is not available
 scDDboost#source#propagate: UNNEEDED, same version is already published
 scde#source#propagate: UNNEEDED, same version is already published
 scDesign3#source#propagate: UNNEEDED, same version is already published
+scDiagnostics#source#propagate: UNNEEDED, same version is already published
+scDotPlot#source#propagate: UNNEEDED, same version is already published
 scds#source#propagate: UNNEEDED, same version is already published
+scECODA#source#propagate: UNNEEDED, same version is already published
 SCFA#source#propagate: UNNEEDED, same version is already published
 scFastDE#source#propagate: UNNEEDED, same version is already published
+scFeatureFilter#source#propagate: UNNEEDED, same version is already published
 scFeatures#source#propagate: NO, package depends on 'ensembldb' which is not available
+scGenePanel#source#propagate: YES
 scGPS#source#propagate: UNNEEDED, same version is already published
 scGraphVerse#source#propagate: UNNEEDED, same version is already published
 schex#source#propagate: UNNEEDED, same version is already published
@@ -1817,12 +1868,14 @@ scHiCcompare#source#propagate: NO, package depends on 'HiCcompare' which is not 
 scHOT#source#propagate: UNNEEDED, same version is already published
 scider#source#propagate: NO, package depends on 'DropletUtils' which is not available
 scifer#source#propagate: NO, package depends on 'flowCore' which is not available
+scLang#source#propagate: UNNEEDED, same version is already published
 scmap#source#propagate: UNNEEDED, same version is already published
 scMerge#source#propagate: NO, package depends on 'scran' which is not available
 scmeth#source#propagate: NO, package depends on 'bsseq' which is not available
 scMitoMut#source#propagate: UNNEEDED, same version is already published
 scMultiSim#source#propagate: UNNEEDED, same version is already published
 SCnorm#source#propagate: UNNEEDED, same version is already published
+scone#source#propagate: NO, package depends on 'RUVSeq' which is not available
 Sconify#source#propagate: NO, package depends on 'flowCore' which is not available
 SCOPE#source#propagate: NO, package depends on 'BSgenome' which is not available
 scoreInvHap#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
@@ -1833,6 +1886,7 @@ scPassport#source#propagate: UNNEEDED, same version is already published
 scPCA#source#propagate: UNNEEDED, same version is already published
 scPipe#source#propagate: NO, package depends on 'DropletUtils' which is not available
 scQTLtools#source#propagate: UNNEEDED, same version is already published
+scrapper#source#propagate: UNNEEDED, same version is already published
 scReClassify#source#propagate: UNNEEDED, same version is already published
 screenCounter#source#propagate: UNNEEDED, same version is already published
 ScreenR#source#propagate: UNNEEDED, same version is already published
@@ -1845,7 +1899,9 @@ scTensor#source#propagate: UNNEEDED, same version is already published
 scTGIF#source#propagate: UNNEEDED, same version is already published
 scTHI#source#propagate: UNNEEDED, same version is already published
 scToppR#source#propagate: UNNEEDED, same version is already published
+scTreeViz#source#propagate: NO, package depends on 'epivizr' which is not available
 scTypeEval#source#propagate: YES
+scuttle#source#propagate: UNNEEDED, same version is already published
 SDAMS#source#propagate: UNNEEDED, same version is already published
 seahtrue#source#propagate: UNNEEDED, same version is already published
 sechm#source#propagate: UNNEEDED, same version is already published
@@ -1882,7 +1938,6 @@ shinyDSP#source#propagate: NO, package depends on 'standR' which is not availabl
 shinyepico#source#propagate: NO, package depends on 'minfi' which is not available
 shinyMethyl#source#propagate: NO, package depends on 'minfi' which is not available
 ShortRead#source#propagate: UNNEEDED, same version is already published
-SIAMCAT#source#propagate: NO, package depends on 'phyloseq' which is not available
 SICtools#source#propagate: UNNEEDED, same version is already published
 SigCheck#source#propagate: UNNEEDED, same version is already published
 sigFeature#source#propagate: UNNEEDED, same version is already published
@@ -1909,7 +1964,10 @@ simplifyEnrichment#source#propagate: UNNEEDED, same version is already published
 sincell#source#propagate: UNNEEDED, same version is already published
 singIST#source#propagate: NO, package depends on 'scran' which is not available
 SingleCellAlleleExperiment#source#propagate: UNNEEDED, same version is already published
+SingleCellExperiment#source#propagate: UNNEEDED, same version is already published
 SingleCellSignalR#source#propagate: UNNEEDED, same version is already published
+singleCellTK#source#propagate: NO, package depends on 'ensembldb' which is not available
+SingleR#source#propagate: UNNEEDED, same version is already published
 singscore#source#propagate: UNNEEDED, same version is already published
 SiPSiC#source#propagate: UNNEEDED, same version is already published
 sitadela#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
@@ -1951,7 +2009,7 @@ SparseSignatures#source#propagate: NO, package depends on 'BSgenome' which is no
 spaSim#source#propagate: UNNEEDED, same version is already published
 SpatialArtifacts#source#propagate: UNNEEDED, same version is already published
 SpatialCPie#source#propagate: UNNEEDED, same version is already published
-SpatialData.plot#source#propagate: NO, package depends on 'spatialdataR' which is not available
+spatialdataR#source#propagate: YES
 spatialDE#source#propagate: UNNEEDED, same version is already published
 SpatialDecon#source#propagate: UNNEEDED, same version is already published
 SpatialExperiment#source#propagate: UNNEEDED, same version is already published
@@ -1967,6 +2025,7 @@ Spectra#source#propagate: YES
 SpectralTAD#source#propagate: NO, package depends on 'HiCcompare' which is not available
 SpectraQL#source#propagate: UNNEEDED, same version is already published
 SpectraStash#source#propagate: UNNEEDED, same version is already published
+SpectriPy#source#propagate: YES
 SPEM#source#propagate: UNNEEDED, same version is already published
 SPIA#source#propagate: UNNEEDED, same version is already published
 SPIAT#source#propagate: UNNEEDED, same version is already published
@@ -1976,7 +2035,7 @@ SpiecEasi#source#propagate: NO, package depends on 'phyloseq' which is not avail
 spikeLI#source#propagate: UNNEEDED, same version is already published
 spiky#source#propagate: NO, package depends on 'BSgenome' which is not available
 spillR#source#propagate: NO, package depends on 'CATALYST' which is not available
-spiSEE#source#propagate: NO, package depends on 'iSEE' which is not available
+spiSEE#source#propagate: NO, package depends on 'SpatialFeatureExperiment' which is not available
 spkTools#source#propagate: UNNEEDED, same version is already published
 splatter#source#propagate: UNNEEDED, same version is already published
 SpliceImpactR#source#propagate: NO, package depends on 'rtracklayer' which is not available
@@ -1984,6 +2043,7 @@ splicelogic#source#propagate: NO, package depends on 'plyranges' which is not av
 SpliceWiz#source#propagate: NO, package depends on 'BSgenome' which is not available
 SplicingFactory#source#propagate: UNNEEDED, same version is already published
 SplicingGraphs#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
+SplineDV#source#propagate: UNNEEDED, same version is already published
 splineTimeR#source#propagate: UNNEEDED, same version is already published
 splots#source#propagate: UNNEEDED, same version is already published
 SpNeigh#source#propagate: UNNEEDED, same version is already published
@@ -2007,6 +2067,7 @@ StabMap#source#propagate: UNNEEDED, same version is already published
 STADyUM#source#propagate: NO, package depends on 'rtracklayer' which is not available
 standR#source#propagate: NO, package depends on 'RUVSeq' which is not available
 STATegRa#source#propagate: UNNEEDED, same version is already published
+StatescopeR#source#propagate: YES
 Statial#source#propagate: UNNEEDED, same version is already published
 statTarget#source#propagate: UNNEEDED, same version is already published
 stepNorm#source#propagate: UNNEEDED, same version is already published
@@ -2059,6 +2120,7 @@ TCseq#source#propagate: UNNEEDED, same version is already published
 TDbasedUFE#source#propagate: UNNEEDED, same version is already published
 TDbasedUFEadv#source#propagate: UNNEEDED, same version is already published
 TENET#source#propagate: NO, package depends on 'rtracklayer' which is not available
+TENxIO#source#propagate: YES
 tenXplore#source#propagate: UNNEEDED, same version is already published
 TEQC#source#propagate: UNNEEDED, same version is already published
 terapadog#source#propagate: UNNEEDED, same version is already published
@@ -2127,6 +2189,7 @@ Trendy#source#propagate: UNNEEDED, same version is already published
 TRESS#source#propagate: NO, package depends on 'rtracklayer' which is not available
 tricycle#source#propagate: UNNEEDED, same version is already published
 TrIdent#source#propagate: UNNEEDED, same version is already published
+TriGer#source#propagate: YES
 trio#source#propagate: UNNEEDED, same version is already published
 triplex#source#propagate: UNNEEDED, same version is already published
 tripr#source#propagate: UNNEEDED, same version is already published
@@ -2148,6 +2211,7 @@ twoddpcr#source#propagate: UNNEEDED, same version is already published
 txcutr#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 tximeta#source#propagate: NO, package depends on 'GenomicFeatures' which is not available
 tximport#source#propagate: UNNEEDED, same version is already published
+UCell#source#propagate: UNNEEDED, same version is already published
 Ularcirc#source#propagate: NO, package depends on 'BSgenome' which is not available
 UMI4Cats#source#propagate: NO, package depends on 'regioneR' which is not available
 uncoverappLib#source#propagate: NO, package depends on 'Gviz' which is not available
@@ -2172,13 +2236,15 @@ vbmp#source#propagate: UNNEEDED, same version is already published
 VCFArray#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
 VDJdive#source#propagate: UNNEEDED, same version is already published
 VegaMC#source#propagate: UNNEEDED, same version is already published
+velociraptor#source#propagate: UNNEEDED, same version is already published
 veloviz#source#propagate: UNNEEDED, same version is already published
 VennDetail#source#propagate: UNNEEDED, same version is already published
 VERSO#source#propagate: UNNEEDED, same version is already published
 vidger#source#propagate: UNNEEDED, same version is already published
 viper#source#propagate: UNNEEDED, same version is already published
 ViSEAGO#source#propagate: UNNEEDED, same version is already published
-VisiumIO#source#propagate: NO, package depends on 'TENxIO' which is not available
+VisiumIO#source#propagate: YES
+visiumStitched#source#propagate: NO, package depends on 'DropletUtils' which is not available
 vissE#source#propagate: UNNEEDED, same version is already published
 vmrseq#source#propagate: NO, package depends on 'bumphunter' which is not available
 Voyager#source#propagate: NO, package depends on 'SpatialFeatureExperiment' which is not available
@@ -2204,7 +2270,8 @@ XAItest#source#propagate: UNNEEDED, same version is already published
 xCell2#source#propagate: UNNEEDED, same version is already published
 xcore#source#propagate: UNNEEDED, same version is already published
 XDE#source#propagate: UNNEEDED, same version is already published
-xenLite#source#propagate: NO, package depends on 'TENxIO' which is not available
+XeniumIO#source#propagate: YES
+xenLite#source#propagate: YES
 Xeva#source#propagate: NO, package depends on 'PharmacoGx' which is not available
 XINA#source#propagate: UNNEEDED, same version is already published
 xmapbridge#source#propagate: UNNEEDED, same version is already published
@@ -2213,7 +2280,9 @@ yamss#source#propagate: UNNEEDED, same version is already published
 YAPSA#source#propagate: NO, package depends on 'SomaticSignatures' which is not available
 yarn#source#propagate: NO, package depends on 'quantro' which is not available
 ZarrArray#source#propagate: UNNEEDED, same version is already published
+zellkonverter#source#propagate: UNNEEDED, same version is already published
 zenith#source#propagate: NO, package depends on 'EnrichmentBrowser' which is not available
 zFPKM#source#propagate: UNNEEDED, same version is already published
+zinbwave#source#propagate: UNNEEDED, same version is already published
 zitools#source#propagate: NO, package depends on 'phyloseq' which is not available
 ZygosityPredictor#source#propagate: NO, package depends on 'VariantAnnotation' which is not available
