@@ -14255,13 +14255,13 @@ importsMe: TENET
 dependencyCount: 85
 
 Package: TENxBrainData
-Version: 1.33.0
+Version: 1.34.0
 Depends: SingleCellExperiment, HDF5Array
 Imports: AnnotationHub (>= 2.9.22), ExperimentHub
 Suggests: knitr, BiocStyle, snow, BiocFileCache, BiocParallel,
         data.table, rmarkdown
 License: CC BY 4.0
-MD5sum: a700aaaf369d9ada0a1ec8c953d53a45
+MD5sum: 53a41092cd190947ec2e727152c71ca0
 NeedsCompilation: no
 Title: Data from the 10X 1.3 Million Brain Cell Study
 Description: Single-cell RNA-seq data for 1.3 million brain cells from
@@ -14273,11 +14273,11 @@ Maintainer: Bioconductor Package Maintainer
         <maintainer@bioconductor.org>
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/TENxBrainData
-git_branch: devel
-git_last_commit: 3c24246
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-30
-source.ver: src/contrib/TENxBrainData_1.33.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: e68deb7
+git_last_commit_date: 2026-11-23
+Date/Publication: 2026-12-10
+source.ver: src/contrib/TENxBrainData_1.34.0.tar.gz
 vignettes: vignettes/TENxBrainData/inst/doc/TENxBrainData.html
 vignetteTitles: Exploring the 1.3 million brain cell scRNA-seq data
         from 10X Genomics

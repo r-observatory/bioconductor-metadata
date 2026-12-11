@@ -1226,8 +1226,8 @@ TENET.ExperimentHub#nebbiolo2#install: OK
 TENET.ExperimentHub#nebbiolo2#buildsrc: OK
 TENET.ExperimentHub#nebbiolo2#checksrc: OK
 TENxBrainData#nebbiolo2#install: OK
-TENxBrainData#nebbiolo2#buildsrc: ERROR
-TENxBrainData#nebbiolo2#checksrc: skipped
+TENxBrainData#nebbiolo2#buildsrc: OK
+TENxBrainData#nebbiolo2#checksrc: OK
 TENxBUSData#nebbiolo2#install: OK
 TENxBUSData#nebbiolo2#buildsrc: OK
 TENxBUSData#nebbiolo2#checksrc: OK
