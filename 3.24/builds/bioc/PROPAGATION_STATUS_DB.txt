@@ -57,7 +57,7 @@ AlphaBeta#source#propagate: UNNEEDED, same version is already published
 AlpsNMR#source#propagate: UNNEEDED, same version is already published
 altcdfenvs#source#propagate: UNNEEDED, same version is already published
 AMOUNTAIN#source#propagate: UNNEEDED, same version is already published
-amplican#source#propagate: UNNEEDED, same version is already published
+amplican#source#propagate: YES
 Anaquin#source#propagate: UNNEEDED, same version is already published
 ANCOMBC#source#propagate: UNNEEDED, same version is already published
 ANF#source#propagate: UNNEEDED, same version is already published
@@ -181,6 +181,7 @@ BioCartaImage#source#propagate: UNNEEDED, same version is already published
 BiocAzul#source#propagate: UNNEEDED, same version is already published
 BiocBaseUtils#source#propagate: UNNEEDED, same version is already published
 BiocBook#source#propagate: UNNEEDED, same version is already published
+BiocBuildReporter#source#propagate: YES
 BiocCheck#source#propagate: UNNEEDED, same version is already published
 BiocDuckDB#source#propagate: UNNEEDED, same version is already published
 BiocFHIR#source#propagate: UNNEEDED, same version is already published
@@ -190,12 +191,12 @@ biocGraph#source#propagate: UNNEEDED, same version is already published
 BiocHail#source#propagate: UNNEEDED, same version is already published
 BiocHubsShiny#source#propagate: UNNEEDED, same version is already published
 BiocIO#source#propagate: UNNEEDED, same version is already published
-BiocMaintainerApp#source#propagate: YES
+BiocMaintainerApp#source#propagate: UNNEEDED, same version is already published
 biocmake#source#propagate: UNNEEDED, same version is already published
 BiocNeighbors#source#propagate: UNNEEDED, same version is already published
 BioCor#source#propagate: UNNEEDED, same version is already published
 BiocParallel#source#propagate: UNNEEDED, same version is already published
-BiocPkgDash#source#propagate: UNNEEDED, same version is already published
+BiocPkgDash#source#propagate: YES
 BiocPkgTools#source#propagate: UNNEEDED, same version is already published
 biocroxytest#source#propagate: UNNEEDED, same version is already published
 BiocSet#source#propagate: UNNEEDED, same version is already published
@@ -249,6 +250,7 @@ BSgenomeForge#source#propagate: UNNEEDED, same version is already published
 bsseq#source#propagate: UNNEEDED, same version is already published
 BufferedMatrix#source#propagate: UNNEEDED, same version is already published
 BufferedMatrixMethods#source#propagate: UNNEEDED, same version is already published
+bugsigdbr#source#propagate: UNNEEDED, same version is already published
 BulkSignalR#source#propagate: UNNEEDED, same version is already published
 BUMHMM#source#propagate: UNNEEDED, same version is already published
 bumphunter#source#propagate: UNNEEDED, same version is already published
@@ -332,7 +334,7 @@ chevreulPlot#source#propagate: UNNEEDED, same version is already published
 chevreulProcess#source#propagate: UNNEEDED, same version is already published
 chevreulShiny#source#propagate: UNNEEDED, same version is already published
 Chicago#source#propagate: UNNEEDED, same version is already published
-chihaya#source#propagate: YES
+chihaya#source#propagate: UNNEEDED, same version is already published
 chimeraviz#source#propagate: UNNEEDED, same version is already published
 ChIPanalyser#source#propagate: UNNEEDED, same version is already published
 chipenrich#source#propagate: UNNEEDED, same version is already published
@@ -345,7 +347,7 @@ ChIPseqR#source#propagate: UNNEEDED, same version is already published
 ChIPsim#source#propagate: UNNEEDED, same version is already published
 ChIPXpress#source#propagate: UNNEEDED, same version is already published
 chopsticks#source#propagate: UNNEEDED, same version is already published
-Chromatograms#source#propagate: UNNEEDED, same version is already published
+Chromatograms#source#propagate: YES
 chromDraw#source#propagate: UNNEEDED, same version is already published
 ChromHeatMap#source#propagate: UNNEEDED, same version is already published
 chromPlot#source#propagate: UNNEEDED, same version is already published
@@ -557,7 +559,6 @@ demuxSNP#source#propagate: UNNEEDED, same version is already published
 DenoIST#source#propagate: UNNEEDED, same version is already published
 densvis#source#propagate: UNNEEDED, same version is already published
 DEP#source#propagate: UNNEEDED, same version is already published
-DepecheR#source#propagate: UNNEEDED, same version is already published
 DepInfeR#source#propagate: UNNEEDED, same version is already published
 derfinder#source#propagate: UNNEEDED, same version is already published
 derfinderHelper#source#propagate: UNNEEDED, same version is already published
@@ -691,6 +692,7 @@ EpiTxDb#source#propagate: UNNEEDED, same version is already published
 epivizr#source#propagate: UNNEEDED, same version is already published
 epivizrChart#source#propagate: UNNEEDED, same version is already published
 epivizrData#source#propagate: UNNEEDED, same version is already published
+epivizrServer#source#propagate: UNNEEDED, same version is already published
 epivizrStandalone#source#propagate: UNNEEDED, same version is already published
 erccdashboard#source#propagate: UNNEEDED, same version is already published
 ERSSA#source#propagate: UNNEEDED, same version is already published
@@ -948,7 +950,7 @@ gsean#source#propagate: UNNEEDED, same version is already published
 GSgalgoR#source#propagate: UNNEEDED, same version is already published
 GSReg#source#propagate: UNNEEDED, same version is already published
 GSRI#source#propagate: UNNEEDED, same version is already published
-GSVA#source#propagate: NO, version to propagate (3.0.6) is lower than published version (3.0.7)
+GSVA#source#propagate: UNNEEDED, same version is already published
 gtrellis#source#propagate: UNNEEDED, same version is already published
 GUIDEseq#source#propagate: UNNEEDED, same version is already published
 Guitar#source#propagate: UNNEEDED, same version is already published
@@ -989,6 +991,7 @@ HilbertCurve#source#propagate: UNNEEDED, same version is already published
 HilbertVis#source#propagate: UNNEEDED, same version is already published
 HilbertVisGUI#source#propagate: UNNEEDED, same version is already published
 HiLDA#source#propagate: UNNEEDED, same version is already published
+hipathia#source#propagate: UNNEEDED, same version is already published
 HIPPO#source#propagate: UNNEEDED, same version is already published
 HIREewas#source#propagate: UNNEEDED, same version is already published
 HistoImagePlot#source#propagate: UNNEEDED, same version is already published
@@ -1135,7 +1138,7 @@ ldblock#source#propagate: UNNEEDED, same version is already published
 LEA#source#propagate: UNNEEDED, same version is already published
 leapR#source#propagate: UNNEEDED, same version is already published
 LedPred#source#propagate: UNNEEDED, same version is already published
-lefser#source#propagate: UNNEEDED, same version is already published
+lefser#source#propagate: YES
 lemur#source#propagate: UNNEEDED, same version is already published
 les#source#propagate: UNNEEDED, same version is already published
 levi#source#propagate: UNNEEDED, same version is already published
@@ -1382,7 +1385,7 @@ MsBackendRawFileReader#source#propagate: UNNEEDED, same version is already publi
 MsBackendSql#source#propagate: UNNEEDED, same version is already published
 MsCoreUtils#source#propagate: UNNEEDED, same version is already published
 MsDataHub#source#propagate: UNNEEDED, same version is already published
-MsExperiment#source#propagate: UNNEEDED, same version is already published
+MsExperiment#source#propagate: YES
 MsFeatures#source#propagate: UNNEEDED, same version is already published
 msImpute#source#propagate: UNNEEDED, same version is already published
 mslp#source#propagate: UNNEEDED, same version is already published
@@ -1494,7 +1497,6 @@ oligoClasses#source#propagate: UNNEEDED, same version is already published
 OLIN#source#propagate: UNNEEDED, same version is already published
 OLINgui#source#propagate: UNNEEDED, same version is already published
 omada#source#propagate: UNNEEDED, same version is already published
-OmaDB#source#propagate: UNNEEDED, same version is already published
 omicade4#source#propagate: UNNEEDED, same version is already published
 OmicCircos#source#propagate: UNNEEDED, same version is already published
 omicplotR#source#propagate: UNNEEDED, same version is already published
@@ -1526,6 +1528,7 @@ OrderedList#source#propagate: UNNEEDED, same version is already published
 ORFhunteR#source#propagate: UNNEEDED, same version is already published
 orthogene#source#propagate: UNNEEDED, same version is already published
 orthoRibbon#source#propagate: UNNEEDED, same version is already published
+orthos#source#propagate: UNNEEDED, same version is already published
 OSAT#source#propagate: UNNEEDED, same version is already published
 Oscope#source#propagate: UNNEEDED, same version is already published
 OSTA.data#source#propagate: UNNEEDED, same version is already published
@@ -1594,6 +1597,7 @@ philr#source#propagate: UNNEEDED, same version is already published
 PhIPData#source#propagate: UNNEEDED, same version is already published
 phosphonormalizer#source#propagate: UNNEEDED, same version is already published
 PhosR#source#propagate: UNNEEDED, same version is already published
+phylobar#source#propagate: UNNEEDED, same version is already published
 PhyloProfile#source#propagate: UNNEEDED, same version is already published
 phyloseq#source#propagate: UNNEEDED, same version is already published
 piano#source#propagate: UNNEEDED, same version is already published
@@ -2097,7 +2101,7 @@ spatialSimGP#source#propagate: UNNEEDED, same version is already published
 speckle#source#propagate: UNNEEDED, same version is already published
 specL#source#propagate: UNNEEDED, same version is already published
 SpeCond#source#propagate: UNNEEDED, same version is already published
-Spectra#source#propagate: YES
+Spectra#source#propagate: UNNEEDED, same version is already published
 SpectralTAD#source#propagate: UNNEEDED, same version is already published
 SpectraQL#source#propagate: UNNEEDED, same version is already published
 SPEM#source#propagate: UNNEEDED, same version is already published
@@ -2257,7 +2261,6 @@ TrajectoryGeometry#source#propagate: UNNEEDED, same version is already published
 TrajectoryUtils#source#propagate: UNNEEDED, same version is already published
 transcriptogramer#source#propagate: UNNEEDED, same version is already published
 transcriptR#source#propagate: UNNEEDED, same version is already published
-transformGamPoi#source#propagate: UNNEEDED, same version is already published
 transite#source#propagate: UNNEEDED, same version is already published
 tRanslatome#source#propagate: UNNEEDED, same version is already published
 transmogR#source#propagate: UNNEEDED, same version is already published
@@ -2336,7 +2339,6 @@ vsclust#source#propagate: UNNEEDED, same version is already published
 vsn#source#propagate: UNNEEDED, same version is already published
 vtpnet#source#propagate: UNNEEDED, same version is already published
 vulcan#source#propagate: UNNEEDED, same version is already published
-waddR#source#propagate: UNNEEDED, same version is already published
 wateRmelon#source#propagate: UNNEEDED, same version is already published
 wavClusteR#source#propagate: UNNEEDED, same version is already published
 wavFeatExt#source#propagate: UNNEEDED, same version is already published
@@ -2427,6 +2429,7 @@ alevinQC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already 
 AlphaBeta#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 altcdfenvs#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 AMOUNTAIN#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+amplican#mac.binary.big-sur-x86_64#propagate: YES
 Anaquin#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ANCOMBC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ANF#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2435,7 +2438,6 @@ animalcules#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is alrea
 annaffy#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 annmap#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 annoLinker#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-annotate#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 AnnotationDbi#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 AnnotationFilter#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 AnnotationForge#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2455,7 +2457,10 @@ AnVILWorkflow#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is alr
 apbCatalogR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 apComplex#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 apeglm#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+APL#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 aroma.light#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+ArrayExpress#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+arrayMvout#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 arrayQuality#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 arrayQualityMetrics#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ARRmNormalization#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2463,25 +2468,90 @@ artMS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already pub
 ASAFE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ASEB#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ASGSCA#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+ASICS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+ASpli#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 AssessORF#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ASSET#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ASSIGN#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 assorthead#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+ASURAT#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+ATACseqQC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+atena#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+atSNP#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+attract#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+AUCell#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 augere.core#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+augere.de#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+augere.gsea#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+augere.screen#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+augere.solo#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+AWAggregator#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 AWFisher#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+awst#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BaalChIP#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 bacon#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BADER#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+ballgown#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bambu#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BamScale#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bamsignals#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BANDITS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+Banksy#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+barbieQ#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+barmixR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BaseSpaceR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+Basic4Cseq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BASiCS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BASiCStan#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BasicSTARRseq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+basilisk.utils#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+batchCorr#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+batchelor#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BatchQC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BatchSVG#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BatchVaria#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+Battlefield#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BayesKnockdown#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BayesSpace#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bayNorm#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+baySeq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BBCAnalyzer#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BCRANK#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+beachmat#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+beachmat.hdf5#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+beachmat.tiledb#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+beadarray#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BeadDataPackR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BEAT#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BEclear#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bedbaser#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BenchHub#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BERT#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bettr#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BgeeCall#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bHIVE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiFET#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+bioassayR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+Biobase#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+Bioc.gff#mac.binary.big-sur-x86_64#propagate: YES
+BioCartaImage#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocAzul#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocBaseUtils#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocBook#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocBuildReporter#mac.binary.big-sur-x86_64#propagate: YES
+BiocCheck#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocFHIR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocFileCache#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocGenerics#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+biocGraph#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BiocHubsShiny#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BiocIO#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BiocMaintainerApp#mac.binary.big-sur-x86_64#propagate: YES
+BiocMaintainerApp#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 biocmake#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BiocNeighbors#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BioCor#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BiocParallel#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BiocPkgDash#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BiocPkgTools#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+BiocPkgDash#mac.binary.big-sur-x86_64#propagate: YES
 biocroxytest#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BiocSet#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BiocSingular#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BiocStyle#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 biocthis#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2492,141 +2562,10 @@ biodb#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already pub
 bioDist#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BioGA#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 biomaRt#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-biomformat#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BioMVCClass#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-biomvRCNS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BioNAR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BioNERO#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BioNet#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BioQC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-biosigner#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-Biostrings#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 BioTIP#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-biotmle#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-biovizBase#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-biscuiteer#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BiSeq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-blacksheepr#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-blase#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-blima#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BLMA#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BloodGen3Module#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-bluster#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-bnbc#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-bnem#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BOBaFIT#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-borealis#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BRAIN#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-branchpointer#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-breakpointR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BreedingExperiment#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-brendaDb#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BREW3R.r#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BridgeDbR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-broadSeq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BrowserViz#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BSgenome#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BSgenomeForge#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-bsseq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BufferedMatrix#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BufferedMatrixMethods#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BulkSignalR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BUMHMM#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-bumphunter#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BumpyMatrix#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BUS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BUScorrect#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BUSpaRse#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-BUSseq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CaDrA#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CAEN#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CAFE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CAGEfightR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cageminer#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CAGEr#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CalibraCurve#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-calm#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CaMutQC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-canceR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cancerclass#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CanvasXpressBio#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cardelino#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-Cardinal#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CardinalIO#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CARDspa#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-carnation#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CARNIVAL#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CATALYST#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-Category#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-categoryCompare#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CatsCradle#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-causalASCEND#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CausalR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cbaf#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cBioPortalData#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CBNplot#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cbpManager#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CCAFE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CCPlotR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CCPROMISE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CDI#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-celaref#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-celda#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellBarcode#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellbaseR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellBench#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellchatr#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellity#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellMapper#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellMentor#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellmig#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellmigRation#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellMixS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellNexus#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellNOptR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellscape#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CellTrails#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cellxgenedp#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CEMiTool#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-censcyt#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ceRNAnetsim#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CeTF#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CexoR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CFAssay#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cfdnakit#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cfDNAPro#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CGEN#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CGHbase#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CGHcall#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-cghMCR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CGHnormaliter#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CGHregions#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CGRphylo2#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChemmineOB#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChemmineR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CHETAH#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chevreulPlot#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chevreulProcess#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chevreulShiny#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-Chicago#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chihaya#mac.binary.big-sur-x86_64#propagate: YES
-chimeraviz#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPanalyser#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chipenrich#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPexoQual#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPpeakAnno#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPQC#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPseeker#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chipseq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPseqR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPsim#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChIPXpress#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chopsticks#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-Chromatograms#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-chromDraw#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChromHeatMap#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 chromPlot#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ChromSCape#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 chromVAR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 CHRONOS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 cicero#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2741,7 +2680,6 @@ crisprBowtie#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is alre
 crisprBwa#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 crisprDesign#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 crisprScore#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-CRISPRseek#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 crisprShiny#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 crisprVerse#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 crisprViz#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2830,6 +2768,7 @@ DenoIST#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already p
 DEP#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 DepecheR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 DepInfeR#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+DEqMS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 derfinder#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 derfinderHelper#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 DEScan2#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -2915,7 +2854,7 @@ EBcoexpress#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is alrea
 EBImage#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 EBSEA#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 EBSeq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-ECLIPSE#mac.binary.big-sur-x86_64#propagate: YES
+ECLIPSE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 ecolitk#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 EDASeq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 edge#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -3129,7 +3068,6 @@ GeoDiff#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already p
 GEOfastq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 GEOmetadb#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 geomeTriD#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-GeomxTools#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 GEOquery#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 GEOsubmission#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 GeoTcgaData#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -3634,7 +3572,7 @@ MsBackendRawFileReader#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same versi
 MsBackendSql#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 MsCoreUtils#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 MsDataHub#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-MsExperiment#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+MsExperiment#mac.binary.big-sur-x86_64#propagate: YES
 MsFeatures#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 msImpute#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 mslp#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -3642,6 +3580,7 @@ msmsEDA#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already p
 msmsTests#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 MSnbase#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 mspms#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+msPurity#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 msqrob2#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 MsQuality#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 MsStash#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -4169,6 +4108,7 @@ scFastDE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already 
 scFeatureFilter#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 scFeatures#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 scGPS#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+scGraphVerse#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 schex#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 scHiCcompare#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 scHOT#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -4262,7 +4202,6 @@ sigsquared#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is alread
 sigvar#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SIM#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SIMAT#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-SimBu#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SIMD#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SimFFPE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SimiCviz#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -4327,7 +4266,7 @@ spatialSimGP#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is alre
 speckle#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 specL#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SpeCond#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-Spectra#mac.binary.big-sur-x86_64#propagate: YES
+Spectra#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SpectralTAD#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SpectraQL#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 SpectraStash#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -4428,6 +4367,7 @@ TCGAutils#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already
 TCseq#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 TDbasedUFE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 TDbasedUFEadv#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
+TEKRABber#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 TENET#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 TENxIO#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 tenXplore#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -4450,7 +4390,6 @@ tidyprint#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already
 tidysbml#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 tidySingleCellExperiment#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 tidySpatialExperiment#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-tidySummarizedExperiment#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 tigre#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 TileDBArray#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 tilingArray#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
@@ -4535,7 +4474,6 @@ VAExprs#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already p
 VanillaICE#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 VarCon#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 variancePartition#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
-VariantAnnotation#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 VariantFiltering#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 VariantTools#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
 VaSP#mac.binary.big-sur-x86_64#propagate: UNNEEDED, same version is already published
