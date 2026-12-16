@@ -65,7 +65,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/BP4RNAseq/inst/doc/vignette.R
-dependencyCount: 85
+dependencyCount: 84
 
 Package: CAGEWorkflow
 Version: 1.30.0
@@ -101,7 +101,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CAGEWorkflow/inst/doc/CAGEWorkflow.R
-dependencyCount: 160
+dependencyCount: 163
 
 Package: chipseqDB
 Version: 1.38.0
@@ -239,7 +239,7 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 233
+dependencyCount: 237
 
 Package: EGSEA123
 Version: 1.38.0
@@ -272,7 +272,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/EGSEA123/inst/doc/EGSEAWorkflow.R
-dependencyCount: 195
+dependencyCount: 200
 
 Package: ExpHunterSuite
 Version: 1.22.0
@@ -317,7 +317,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/ExpHunterSuite/inst/doc/hunter.R
-dependencyCount: 307
+dependencyCount: 311
 
 Package: ExpressionNormalizationWorkflow
 Version: 1.40.0
@@ -482,7 +482,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/GeoMxWorkflows/inst/doc/GeomxTools_RNA-NGS_Analysis.R
-dependencyCount: 150
+dependencyCount: 154
 
 Package: highthroughputassays
 Version: 1.38.0
@@ -558,7 +558,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/liftOver/inst/doc/liftov.R
 suggestsMe: bedbaser
-dependencyCount: 118
+dependencyCount: 122
 
 Package: maEndToEnd
 Version: 2.34.0
@@ -652,18 +652,18 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles:
         vignettes/methylationArrayAnalysis/inst/doc/methylationArrayAnalysis.R
-dependencyCount: 229
+dependencyCount: 233
 
 Package: recountWorkflow
-Version: 1.38.0
+Version: 1.38.2
 Depends: R (>= 3.6.0)
 Imports: recount, GenomicRanges, limma, edgeR, DESeq2, pheatmap,
         regionReport, clusterProfiler, org.Hs.eg.db, gplots, derfinder,
         GenomicState, bumphunter, derfinderPlot
-Suggests: BiocStyle, BiocWorkflowTools, knitr, magick, sessioninfo,
+Suggests: BiocStyle, BiocWorkflowTools, DT, knitr, magick, sessioninfo,
         rmarkdown
 License: Artistic-2.0
-MD5sum: 733fbf38136ce76b352415310c4bc1e0
+MD5sum: 5c0c4f72d968c2a8235370715320739b
 NeedsCompilation: no
 Title: recount workflow: accessing over 70,000 human RNA-seq samples
         with Bioconductor
@@ -685,17 +685,19 @@ Description: The recount2 resource is composed of over 70,000 uniformly
         use the data.
 biocViews: Workflow, ResourceQueryingWorkflow
 Author: Leonardo Collado-Torres [aut, cre], Abhinav Nellore [ctb],
-        Andrew E. Jaffe [ctb]
+        Andrew E. Jaffe [ctb], Nicholas Eagles [ctb] (ORCID:
+        <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
-URL: https://github.com/LieberInstitute/recountWorkflow
+URL: https://github.com/LieberInstitute/recountWorkflow,
+        https://research.libd.org/recountWorkflow/
 VignetteBuilder: knitr
-BugReports: https://support.bioconductor.org/t/recountWorkflow/
+BugReports: https://support.bioconductor.org/tag/recountWorkflow
 git_url: https://git.bioconductor.org/packages/recountWorkflow
 git_branch: RELEASE_3_24
-git_last_commit: 1b0a973
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-24
-source.ver: src/contrib/recountWorkflow_1.38.0.tar.gz
+git_last_commit: 00535d3
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/recountWorkflow_1.38.2.tar.gz
 vignettes: vignettes/recountWorkflow/inst/doc/recount-workflow.html
 vignetteTitles: recount workflow: accessing over 70,,000 human RNA-seq
         samples with Bioconductor
@@ -704,7 +706,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/recountWorkflow/inst/doc/recount-workflow.R
-dependencyCount: 246
+dependencyCount: 250
 
 Package: RNAseq123
 Version: 1.38.0
@@ -746,7 +748,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/RNAseq123/inst/doc/designmatrices.R,
         vignettes/RNAseq123/inst/doc/limmaWorkflow_CHN.R,
         vignettes/RNAseq123/inst/doc/limmaWorkflow.R
-dependencyCount: 146
+dependencyCount: 151
 
 Package: rnaseqDTU
 Version: 1.34.0
@@ -785,7 +787,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/rnaseqDTU/inst/doc/rnaseqDTU.R
-dependencyCount: 183
+dependencyCount: 187
 
 Package: rnaseqGene
 Version: 1.38.0
@@ -826,7 +828,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/rnaseqGene/inst/doc/rnaseqGene.R
-dependencyCount: 206
+dependencyCount: 210
 
 Package: RnaSeqGeneEdgeRQL
 Version: 1.38.0
@@ -972,7 +974,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles:
         vignettes/seqpac/inst/doc/seqpac_-_A_guide_to_sRNA_analysis_using_sequence-based_counts.R
-dependencyCount: 195
+dependencyCount: 199
 
 Package: sequencing
 Version: 1.38.0
@@ -1022,7 +1024,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/sequencing/inst/doc/sequencing.R
-dependencyCount: 110
+dependencyCount: 115
 
 Package: simpleSingleCell
 Version: 1.38.0

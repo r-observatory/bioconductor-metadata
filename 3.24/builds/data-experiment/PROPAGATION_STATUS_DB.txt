@@ -88,7 +88,7 @@ CytoMethIC#source#propagate: UNNEEDED, same version is already published
 DAPARdata#source#propagate: UNNEEDED, same version is already published
 DaparToolshedData#source#propagate: UNNEEDED, same version is already published
 davidTiling#source#propagate: UNNEEDED, same version is already published
-derfinderData#source#propagate: UNNEEDED, same version is already published
+derfinderData#source#propagate: YES
 DeSousa2013#source#propagate: UNNEEDED, same version is already published
 DExMAdata#source#propagate: UNNEEDED, same version is already published
 diffloopdata#source#propagate: UNNEEDED, same version is already published
@@ -239,7 +239,6 @@ MetaScope#source#propagate: UNNEEDED, same version is already published
 MethylAidData#source#propagate: UNNEEDED, same version is already published
 methylclockData#source#propagate: UNNEEDED, same version is already published
 MethylSeqData#source#propagate: UNNEEDED, same version is already published
-MicrobiomeBenchmarkData#source#propagate: UNNEEDED, same version is already published
 microbiomeDataSets#source#propagate: UNNEEDED, same version is already published
 microRNAome#source#propagate: UNNEEDED, same version is already published
 minfiData#source#propagate: UNNEEDED, same version is already published
@@ -303,7 +302,6 @@ prostateCancerGrasso#source#propagate: UNNEEDED, same version is already publish
 prostateCancerStockholm#source#propagate: UNNEEDED, same version is already published
 prostateCancerTaylor#source#propagate: UNNEEDED, same version is already published
 prostateCancerVarambally#source#propagate: UNNEEDED, same version is already published
-ProteinGymR#source#propagate: UNNEEDED, same version is already published
 PscanRBackgrounds#source#propagate: UNNEEDED, same version is already published
 ptairData#source#propagate: UNNEEDED, same version is already published
 PtH2O2lipids#source#propagate: UNNEEDED, same version is already published
@@ -355,6 +353,7 @@ simpIntLists#source#propagate: UNNEEDED, same version is already published
 Single.mTEC.Transcriptomes#source#propagate: UNNEEDED, same version is already published
 SingleCellMultiModal#source#propagate: UNNEEDED, same version is already published
 SingleMoleculeFootprintingData#source#propagate: UNNEEDED, same version is already published
+smokingMouse#source#propagate: YES
 SNAData#source#propagate: UNNEEDED, same version is already published
 SNAGEEdata#source#propagate: UNNEEDED, same version is already published
 SNPhoodData#source#propagate: UNNEEDED, same version is already published
@@ -383,7 +382,7 @@ TCGAcrcmRNA#source#propagate: UNNEEDED, same version is already published
 TCGAMethylation450k#source#propagate: UNNEEDED, same version is already published
 TCGAWorkflowData#source#propagate: UNNEEDED, same version is already published
 TENET.ExperimentHub#source#propagate: UNNEEDED, same version is already published
-TENxBrainData#source#propagate: YES
+TENxBrainData#source#propagate: UNNEEDED, same version is already published
 TENxBUSData#source#propagate: UNNEEDED, same version is already published
 TENxPBMCData#source#propagate: UNNEEDED, same version is already published
 TENxVisiumData#source#propagate: UNNEEDED, same version is already published

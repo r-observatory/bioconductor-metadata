@@ -753,7 +753,7 @@ MethylSeqData#nebbiolo2#buildsrc: OK
 MethylSeqData#nebbiolo2#checksrc: OK
 MicrobiomeBenchmarkData#nebbiolo2#install: OK
 MicrobiomeBenchmarkData#nebbiolo2#buildsrc: OK
-MicrobiomeBenchmarkData#nebbiolo2#checksrc: OK
+MicrobiomeBenchmarkData#nebbiolo2#checksrc: ERROR
 microbiomeDataSets#nebbiolo2#install: OK
 microbiomeDataSets#nebbiolo2#buildsrc: OK
 microbiomeDataSets#nebbiolo2#checksrc: OK
@@ -948,7 +948,7 @@ prostateCancerVarambally#nebbiolo2#buildsrc: OK
 prostateCancerVarambally#nebbiolo2#checksrc: WARNINGS
 ProteinGymR#nebbiolo2#install: OK
 ProteinGymR#nebbiolo2#buildsrc: OK
-ProteinGymR#nebbiolo2#checksrc: OK
+ProteinGymR#nebbiolo2#checksrc: ERROR
 PscanRBackgrounds#nebbiolo2#install: OK
 PscanRBackgrounds#nebbiolo2#buildsrc: OK
 PscanRBackgrounds#nebbiolo2#checksrc: OK
@@ -1137,7 +1137,7 @@ SingleMoleculeFootprintingData#nebbiolo2#buildsrc: OK
 SingleMoleculeFootprintingData#nebbiolo2#checksrc: OK
 smokingMouse#nebbiolo2#install: OK
 smokingMouse#nebbiolo2#buildsrc: OK
-smokingMouse#nebbiolo2#checksrc: ERROR
+smokingMouse#nebbiolo2#checksrc: OK
 SNAData#nebbiolo2#install: OK
 SNAData#nebbiolo2#buildsrc: OK
 SNAData#nebbiolo2#checksrc: OK

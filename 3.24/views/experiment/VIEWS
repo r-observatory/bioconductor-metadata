@@ -28,7 +28,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/adductData/inst/doc/adductData.R
-dependencyCount: 65
+dependencyCount: 70
 
 Package: affycompData
 Version: 1.52.0
@@ -435,7 +435,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/AnnotatedBCGEData/inst/doc/AnnotatedBCGEData.R
-dependencyCount: 81
+dependencyCount: 85
 
 Package: antiProfilesData
 Version: 1.50.0
@@ -503,7 +503,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/aracne.networks/inst/doc/aracne.networks.R
-dependencyCount: 97
+dependencyCount: 103
 
 Package: ARRmData
 Version: 1.50.0
@@ -672,7 +672,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/AWAggregatorData/inst/doc/AWAggregatorData-vignette.R
 suggestsMe: AWAggregator
-dependencyCount: 64
+dependencyCount: 69
 
 Package: bcellViper
 Version: 1.50.0
@@ -762,7 +762,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/BeadArrayUseCases/inst/doc/BeadArrayUseCases.R
-dependencyCount: 101
+dependencyCount: 105
 
 Package: BeadSorted.Saliva.EPIC
 Version: 1.22.0
@@ -798,7 +798,7 @@ hasLICENSE: FALSE
 Rfiles:
         vignettes/BeadSorted.Saliva.EPIC/inst/doc/BeadSorted.Saliva.EPIC.R
 suggestsMe: dnaEPICO
-dependencyCount: 150
+dependencyCount: 154
 
 Package: beta7
 Version: 1.52.0
@@ -866,7 +866,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/BioImageDbs/inst/doc/BioImageBbs_Datasets.R,
         vignettes/BioImageDbs/inst/doc/BioImageDbs.R
-dependencyCount: 100
+dependencyCount: 105
 
 Package: BioPlex
 Version: 1.20.0
@@ -910,7 +910,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/BioPlex/inst/doc/BasicChecks.R,
         vignettes/BioPlex/inst/doc/BioPlex.R
-dependencyCount: 80
+dependencyCount: 84
 
 Package: biotmleData
 Version: 1.38.0
@@ -973,7 +973,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/biscuiteerData/inst/doc/biscuiteerData.R
 dependsOnMe: biscuiteer
-dependencyCount: 65
+dependencyCount: 70
 
 Package: bladderbatch
 Version: 1.52.0
@@ -1086,7 +1086,7 @@ hasLICENSE: FALSE
 Rfiles:
         vignettes/BloodCancerMultiOmics2017/inst/doc/BloodCancerMultiOmics2017-dataOverview.R,
         vignettes/BloodCancerMultiOmics2017/inst/doc/BloodCancerMultiOmics2017.R
-dependencyCount: 158
+dependencyCount: 162
 
 Package: bodymapRat
 Version: 1.30.0
@@ -1122,7 +1122,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/bodymapRat/inst/doc/bodymapRat.R
 suggestsMe: qsmooth
-dependencyCount: 75
+dependencyCount: 80
 
 Package: breakpointRdata
 Version: 1.32.0
@@ -1476,7 +1476,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/bugphyzz/inst/doc/bugphyzz.R,
         vignettes/bugphyzz/inst/doc/sources.R
-dependencyCount: 45
+dependencyCount: 51
 
 Package: cancerdata
 Version: 1.52.0
@@ -1671,7 +1671,7 @@ dependsOnMe: OSCA.workflows, SingleRBook
 importsMe: singleCellTK
 suggestsMe: augere.solo, ontoProc, scCertify, scDiagnostics,
         scGraphVerse, SingleR, sketchR, tidySingleCellExperiment
-dependencyCount: 95
+dependencyCount: 100
 
 Package: CellMapperData
 Version: 1.40.0
@@ -1702,7 +1702,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CellMapperData/inst/doc/CellMapperData.R
 suggestsMe: CellMapper
-dependencyCount: 65
+dependencyCount: 70
 
 Package: cfToolsData
 Version: 1.12.0
@@ -1748,7 +1748,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/cfToolsData/inst/doc/cfToolsData.R
 importsMe: cfTools
-dependencyCount: 64
+dependencyCount: 69
 
 Package: ChAMPdata
 Version: 2.46.0
@@ -1843,7 +1843,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/ChIPDBData/inst/doc/using_chipdb.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: chipenrich.data
 Version: 2.38.0
@@ -1955,7 +1955,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/chipseqDBData/inst/doc/chipseqDBData.R
 dependsOnMe: csawBook
 suggestsMe: BamScale, chipseqDB
-dependencyCount: 77
+dependencyCount: 82
 
 Package: ChIPXpressData
 Version: 1.52.0
@@ -2019,7 +2019,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/CLAMPData/inst/doc/CLAMPData.R
 suggestsMe: CLAMP
-dependencyCount: 64
+dependencyCount: 69
 
 Package: CLL
 Version: 1.54.0
@@ -2091,7 +2091,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CLLmethylation/inst/doc/CLLmethylation.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: CluMSIDdata
 Version: 1.30.0
@@ -2158,7 +2158,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/clustifyrdatahub/inst/doc/clustifyrdatahub.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: cMap2data
 Version: 1.50.0
@@ -2413,7 +2413,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CopyNeutralIMA/inst/doc/CopyNeutralIMA.R
-dependencyCount: 66
+dependencyCount: 71
 
 Package: CoSIAdata
 Version: 1.14.0
@@ -2461,7 +2461,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/CoSIAdata/inst/doc/CoSIAdata_vignette.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: COSMIC.67
 Version: 1.50.0
@@ -2556,7 +2556,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/crisprScoreData/inst/doc/crisprScoreData.R
 dependsOnMe: crisprScore
 importsMe: crisprVerse
-dependencyCount: 64
+dependencyCount: 69
 
 Package: curatedAdipoArray
 Version: 1.26.0
@@ -2637,7 +2637,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/curatedAdipoChIP/inst/doc/curatedAdipoChIP.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: curatedAdipoRNA
 Version: 1.30.0
@@ -2717,7 +2717,7 @@ hasLICENSE: FALSE
 Rfiles:
         vignettes/curatedBladderData/inst/doc/curatedBladderData_vignette.R
 suggestsMe: covEB
-dependencyCount: 44
+dependencyCount: 50
 
 Package: curatedBreastData
 Version: 2.42.0
@@ -2759,7 +2759,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/curatedBreastData/inst/doc/curatedBreastData-manual.R
-dependencyCount: 77
+dependencyCount: 83
 
 Package: curatedCRCData
 Version: 2.46.0
@@ -2802,7 +2802,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/curatedCRCData/inst/doc/curatedCRCData_vignette.R
-dependencyCount: 44
+dependencyCount: 50
 
 Package: curatedMetagenomicData
 Version: 3.22.0
@@ -2858,7 +2858,7 @@ Rfiles:
         vignettes/curatedMetagenomicData/inst/doc/curatedMetagenomicData.R
 suggestsMe: CrcBiomeScreen, lefser, MMUPHin, MultiOmicsBridge,
         OmicsMLRepoR, OMA
-dependencyCount: 149
+dependencyCount: 154
 
 Package: curatedOvarianData
 Version: 1.52.0
@@ -2906,7 +2906,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/curatedOvarianData/inst/doc/curatedOvarianData.R
 suggestsMe: doppelgangR, TOP
-dependencyCount: 44
+dependencyCount: 50
 
 Package: curatedPCaData
 Version: 1.10.0
@@ -2957,7 +2957,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/curatedPCaData/inst/doc/overview.R
-dependencyCount: 80
+dependencyCount: 85
 
 Package: curatedTBData
 Version: 2.10.0
@@ -2997,7 +2997,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/curatedTBData/inst/doc/curatedTBData.R
 suggestsMe: BatchQC
-dependencyCount: 76
+dependencyCount: 81
 
 Package: curatedTCGAData
 Version: 1.36.0
@@ -3045,7 +3045,7 @@ Rfiles: vignettes/curatedTCGAData/inst/doc/curatedTCGAData.R
 importsMe: AMARETTO
 suggestsMe: CNVRanger, glmSparseNet, imageFeatureTCGA, mgcca,
         TCGAutils, TDbasedUFEadv
-dependencyCount: 83
+dependencyCount: 88
 
 Package: CytoMethIC
 Version: 1.10.0
@@ -3098,7 +3098,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/CytoMethIC/inst/doc/CytoMethIC.R,
         vignettes/CytoMethIC/inst/doc/Oncology.R
-dependencyCount: 113
+dependencyCount: 117
 
 Package: DAPARdata
 Version: 1.44.0
@@ -3141,7 +3141,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/DAPARdata/inst/doc/dapardata.R
 importsMe: DAPAR, Prostar
-dependencyCount: 135
+dependencyCount: 141
 
 Package: DaparToolshedData
 Version: 1.0.0
@@ -3184,7 +3184,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/DaparToolshedData/inst/doc/DaparToolshedData.R
-dependencyCount: 118
+dependencyCount: 123
 
 Package: davidTiling
 Version: 1.54.0
@@ -3281,15 +3281,15 @@ Rfiles: vignettes/depmap/inst/doc/depmap.R,
         vignettes/depmap/inst/doc/using_depmap.R
 importsMe: CBNplot, DeepTarget
 suggestsMe: CRISPRball, mastR, BioPlex
-dependencyCount: 64
+dependencyCount: 69
 
 Package: derfinderData
-Version: 2.32.0
+Version: 2.32.2
 Depends: R (>= 3.5.0)
 Suggests: sessioninfo, knitr (>= 1.6), RefManageR, rmarkdown (>=
         0.3.3), BiocStyle
 License: Artistic-2.0
-MD5sum: 8989412653ebb6c0ef974bb0907bb0d6
+MD5sum: a21db9481241d04f585448f69693cf2a
 NeedsCompilation: no
 Title: Processed BigWigs from BrainSpan for examples
 Description: Processed 22 samples from BrainSpan keeping only the
@@ -3299,17 +3299,20 @@ biocViews: ExperimentData, Homo_sapiens_Data, RNASeqData
 Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2140-308X>), Andrew Jaffe [aut]
         (ORCID: <https://orcid.org/0000-0001-6886-1454>), Jeffrey Leek
-        [aut, ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>)
+        [aut, ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>),
+        Nicholas Eagles [ctb] (ORCID:
+        <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
-URL: https://github.com/leekgroup/derfinderData
+URL: https://github.com/leekgroup/derfinderData,
+        https://leekgroup.github.io/derfinderData/
 VignetteBuilder: knitr
 BugReports: https://github.com/leekgroup/derfinderData/issues
 git_url: https://git.bioconductor.org/packages/derfinderData
 git_branch: RELEASE_3_24
-git_last_commit: 13e14a9
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-25
-source.ver: src/contrib/derfinderData_2.32.0.tar.gz
+git_last_commit: 46589da
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/derfinderData_2.32.2.tar.gz
 vignettes: vignettes/derfinderData/inst/doc/derfinderData.html
 vignetteTitles: Introduction to derfinderData
 hasREADME: FALSE
@@ -3444,7 +3447,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/diggitdata/inst/doc/diggitdata.R
 suggestsMe: diggit
-dependencyCount: 88
+dependencyCount: 94
 
 Package: DLBCL
 Version: 1.54.0
@@ -3505,7 +3508,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/DMRcatedata/inst/doc/DMRcatedata.R
 suggestsMe: DMRcate
-dependencyCount: 206
+dependencyCount: 210
 
 Package: DMRsegaldata
 Version: 1.2.0
@@ -3545,7 +3548,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/DMRsegaldata/inst/doc/DMRsegaldata.R
 suggestsMe: CMEnt
-dependencyCount: 64
+dependencyCount: 69
 
 Package: DNAZooData
 Version: 1.14.0
@@ -3582,7 +3585,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/DNAZooData/inst/doc/DNAZooData.R
 importsMe: OHCA
-dependencyCount: 87
+dependencyCount: 91
 
 Package: dominatRData
 Version: 1.2.0
@@ -3696,7 +3699,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/DoReMiTra/inst/doc/DoReMiTra.R
-dependencyCount: 121
+dependencyCount: 126
 
 Package: dressCheck
 Version: 0.52.0
@@ -3760,7 +3763,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/DropletTestFiles/inst/doc/motivation.R
 dependsOnMe: OSCA.intro, OSCA.workflows, scrapbook
 suggestsMe: DropletUtils, TENxIO
-dependencyCount: 64
+dependencyCount: 69
 
 Package: DrugVsDiseasedata
 Version: 1.50.0
@@ -3831,7 +3834,7 @@ Rfiles: vignettes/DuoClustering2018/inst/doc/combine_data_clustering.R,
         vignettes/DuoClustering2018/inst/doc/plot_performance.R,
         vignettes/DuoClustering2018/inst/doc/run_clustering.R
 suggestsMe: corral, scry
-dependencyCount: 81
+dependencyCount: 86
 
 Package: DvDdata
 Version: 1.50.0
@@ -3888,7 +3891,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 suggestsMe: dyebias
-dependencyCount: 82
+dependencyCount: 86
 
 Package: easierData
 Version: 1.20.0
@@ -3935,7 +3938,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/easierData/inst/doc/easierData.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: EatonEtAlChIPseq
 Version: 0.52.0
@@ -4061,7 +4064,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/ELMER.data/inst/doc/vignettes.R
 dependsOnMe: ELMER
 importsMe: EpiMix
-dependencyCount: 48
+dependencyCount: 53
 
 Package: emtdata
 Version: 1.22.0
@@ -4105,7 +4108,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/emtdata/inst/doc/emtdataR.R
-dependencyCount: 78
+dependencyCount: 83
 
 Package: EMTscoreData
 Version: 1.2.0
@@ -4146,7 +4149,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/EMTscoreData/inst/doc/EMTscoreData.R
 suggestsMe: EMTscore
-dependencyCount: 132
+dependencyCount: 137
 
 Package: eoPredData
 Version: 1.8.0
@@ -4183,7 +4186,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/eoPredData/inst/doc/eoPredData.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: EpiMix.data
 Version: 1.16.0
@@ -4222,7 +4225,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/EpiMix.data/inst/doc/RetrieveData.R
 dependsOnMe: EpiMix
-dependencyCount: 64
+dependencyCount: 69
 
 Package: epimutacionsData
 Version: 1.18.0
@@ -4296,7 +4299,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/EpipwR.data/inst/doc/EpipwR.data.R
 importsMe: EpipwR
-dependencyCount: 64
+dependencyCount: 69
 
 Package: estrogen
 Version: 1.60.0
@@ -4402,7 +4405,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/ewceData/inst/doc/ewceData.R
 importsMe: EWCE
-dependencyCount: 64
+dependencyCount: 69
 
 Package: faahKO
 Version: 1.54.0
@@ -4434,7 +4437,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 importsMe: cosmiq
 suggestsMe: CAMERA, IPO, lcmsPlot, MAIT, peakPantheR, xcms
-dependencyCount: 145
+dependencyCount: 149
 
 Package: fabiaData
 Version: 1.52.0
@@ -4524,7 +4527,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: ffpe
-dependencyCount: 167
+dependencyCount: 171
 
 Package: fibroEset
 Version: 1.56.0
@@ -4594,7 +4597,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/FieldEffectCrc/inst/doc/FieldEffectCrc.R
-dependencyCount: 114
+dependencyCount: 119
 
 Package: FIs
 Version: 1.42.0
@@ -4763,7 +4766,7 @@ Rfiles:
         vignettes/FlowSorted.Blood.450k/inst/doc/FlowSorted.Blood.450k.R
 dependsOnMe: methylCC, methylationArrayAnalysis
 suggestsMe: dnaEPICO, mCSEA, minfi, wateRmelon, FlowSorted.Blood.EPIC
-dependencyCount: 145
+dependencyCount: 149
 
 Package: FlowSorted.Blood.EPIC
 Version: 2.18.0
@@ -4826,7 +4829,7 @@ Rfiles:
 importsMe: HiBED
 suggestsMe: DMRcate, dnaEPICO, wateRmelon,
         FlowSorted.CordBloodCombined.450k
-dependencyCount: 150
+dependencyCount: 154
 
 Package: FlowSorted.CordBlood.450k
 Version: 1.42.0
@@ -4856,7 +4859,7 @@ hasREADME: FALSE
 hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 145
+dependencyCount: 149
 
 Package: FlowSorted.CordBloodCombined.450k
 Version: 1.30.0
@@ -4906,7 +4909,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles:
         vignettes/FlowSorted.CordBloodCombined.450k/inst/doc/FlowSorted.CordBloodCombined.450k.R
-dependencyCount: 152
+dependencyCount: 156
 
 Package: FlowSorted.CordBloodNorway.450k
 Version: 1.40.0
@@ -4934,7 +4937,7 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 145
+dependencyCount: 149
 
 Package: FlowSorted.DLPFC.450k
 Version: 1.50.0
@@ -4969,7 +4972,7 @@ hasLICENSE: FALSE
 Rfiles:
         vignettes/FlowSorted.DLPFC.450k/inst/doc/FlowSorted.DLPFC.450k.R
 importsMe: HiBED
-dependencyCount: 145
+dependencyCount: 149
 
 Package: flowWorkspaceData
 Version: 3.26.0
@@ -5033,7 +5036,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/fourDNData/inst/doc/fourDNData.R
 importsMe: OHCA
-dependencyCount: 86
+dependencyCount: 90
 
 Package: frmaExampleData
 Version: 1.50.0
@@ -5185,7 +5188,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/gDNAinRNAseqData/inst/doc/gDNAinRNAseqData.R
 suggestsMe: gDNAx
-dependencyCount: 79
+dependencyCount: 84
 
 Package: gDRtestData
 Version: 1.12.1
@@ -5264,7 +5267,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 dependsOnMe: goseq
 importsMe: SMITE
-dependencyCount: 89
+dependencyCount: 93
 
 Package: genomationData
 Version: 1.46.0
@@ -5334,7 +5337,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/GenomicDistributionsData/inst/doc/intro.R
 suggestsMe: GenomicDistributions
-dependencyCount: 95
+dependencyCount: 100
 
 Package: GeuvadisTranscriptExpr
 Version: 1.42.0
@@ -5553,7 +5556,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/GSE103322/inst/doc/GSE103322.R
-dependencyCount: 79
+dependencyCount: 83
 
 Package: GSE13015
 Version: 1.22.0
@@ -5590,7 +5593,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/GSE13015/inst/doc/GSE13015.R
-dependencyCount: 80
+dependencyCount: 84
 
 Package: GSE142512
 Version: 1.0.0
@@ -5629,7 +5632,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/GSE142512/inst/doc/GSE142512.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: GSE159526
 Version: 1.20.0
@@ -5711,7 +5714,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/GSE280465/inst/doc/GSE280465.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: GSE62944
 Version: 1.42.0
@@ -5748,7 +5751,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/GSE62944/inst/doc/GSE62944.R
 suggestsMe: GSEABenchmarkeR
-dependencyCount: 79
+dependencyCount: 83
 
 Package: GSVAdata
 Version: 1.50.0
@@ -5781,7 +5784,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 importsMe: singleCellTK
 suggestsMe: GSAR, GSVA
-dependencyCount: 79
+dependencyCount: 84
 
 Package: GWASdata
 Version: 1.52.0
@@ -5809,7 +5812,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: GENESIS, GWASTools
-dependencyCount: 65
+dependencyCount: 71
 
 Package: h5vcData
 Version: 2.34.0
@@ -5991,7 +5994,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/hapmapsnp6/inst/doc/hapmapsnp6.R
 suggestsMe: crlmm, oligoClasses
-dependencyCount: 64
+dependencyCount: 69
 
 Package: harbChIP
 Version: 1.52.0
@@ -6099,7 +6102,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/HarmonizedTCGAData/inst/doc/HarmonizedTCGAData.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: HCAData
 Version: 1.30.0
@@ -6137,7 +6140,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/HCAData/inst/doc/hcadata.R
 dependsOnMe: OSCA.workflows
-dependencyCount: 83
+dependencyCount: 88
 
 Package: HCATonsilData
 Version: 1.12.0
@@ -6182,7 +6185,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/HCATonsilData/inst/doc/HCATonsilData.R
-dependencyCount: 101
+dependencyCount: 106
 
 Package: HD2013SGI
 Version: 1.54.0
@@ -6272,7 +6275,7 @@ Rfiles: vignettes/HDCytoData/inst/doc/Contribution_guidelines.R,
         vignettes/HDCytoData/inst/doc/HDCytoData_package.R
 dependsOnMe: cytofWorkflow
 suggestsMe: bHIVE, CytoMDS, diffcyt, MDSvis, tidyFlowCore
-dependencyCount: 83
+dependencyCount: 88
 
 Package: healthyControlsPresenceChecker
 Version: 1.17.0
@@ -6315,7 +6318,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles:
         vignettes/healthyControlsPresenceChecker/inst/doc/healthyControlsPresenceChecker.R
-dependencyCount: 87
+dependencyCount: 91
 
 Package: healthyFlowData
 Version: 1.52.0
@@ -6567,7 +6570,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/HiBED/inst/doc/HiBED.R
-dependencyCount: 152
+dependencyCount: 156
 
 Package: HiCDataHumanIMR90
 Version: 1.34.0
@@ -6667,7 +6670,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/HiContactsData/inst/doc/HiContactsData.R
 importsMe: OHCA
 suggestsMe: HiCExperiment, HiContacts, HiCool, HiSpaR, plyinteractions
-dependencyCount: 64
+dependencyCount: 69
 
 Package: HighlyReplicatedRNASeq
 Version: 1.26.0
@@ -6707,7 +6710,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles:
         vignettes/HighlyReplicatedRNASeq/inst/doc/HighlyReplicatedRNASeq.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: Hiiragi2013
 Version: 1.50.0
@@ -6824,7 +6827,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/HMP16SData/inst/doc/HMP16SData.R
-dependencyCount: 108
+dependencyCount: 112
 
 Package: HSMMSingleCell
 Version: 1.34.0
@@ -6898,7 +6901,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/HumanAffyData/inst/doc/HumanAffyData.R
 suggestsMe: CellMapper
-dependencyCount: 64
+dependencyCount: 69
 
 Package: humanHippocampus2024
 Version: 1.6.0
@@ -6942,7 +6945,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/humanHippocampus2024/inst/doc/humanHippocampus2024.R
-dependencyCount: 80
+dependencyCount: 85
 
 Package: HumanRetinaLRSData
 Version: 1.2.0
@@ -6987,7 +6990,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/HumanRetinaLRSData/inst/doc/example_analysis.R
-dependencyCount: 70
+dependencyCount: 76
 
 Package: humanStemCell
 Version: 0.54.0
@@ -7059,7 +7062,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/HuMMANet/inst/doc/HuMMANet.R
-dependencyCount: 76
+dependencyCount: 81
 
 Package: IHWpaper
 Version: 1.42.0
@@ -7235,7 +7238,7 @@ Rfiles:
         vignettes/imcdatasets/inst/doc/Guidelines_Contribution_Dataset-formatting.R,
         vignettes/imcdatasets/inst/doc/imcdatasets.R
 importsMe: OSTA
-dependencyCount: 151
+dependencyCount: 156
 
 Package: iModMixData
 Version: 1.4.0
@@ -7274,7 +7277,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/iModMixData/inst/doc/iModMixData.R
 importsMe: iModMix
-dependencyCount: 64
+dependencyCount: 69
 
 Package: ITALICSData
 Version: 2.52.0
@@ -7423,7 +7426,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/JohnsonKinaseData/inst/doc/JohnsonKinaseData.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: KEGGandMetacoreDzPathwaysGEO
 Version: 1.34.0
@@ -7627,7 +7630,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/LegATo/inst/doc/LegATo_vignette.R
-dependencyCount: 194
+dependencyCount: 200
 
 Package: leukemiasEset
 Version: 1.50.0
@@ -7719,7 +7722,7 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-dependencyCount: 160
+dependencyCount: 164
 
 Package: LRcellTypeMarkers
 Version: 1.22.0
@@ -7762,7 +7765,7 @@ hasLICENSE: TRUE
 Rfiles:
         vignettes/LRcellTypeMarkers/inst/doc/LRcellTypeMarkers-vignette.R
 suggestsMe: LRcell
-dependencyCount: 64
+dependencyCount: 69
 
 Package: lumiBarnes
 Version: 1.54.0
@@ -7793,7 +7796,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: arrayMvout, lumi
-dependencyCount: 167
+dependencyCount: 171
 
 Package: LungCancerACvsSCCGEO
 Version: 1.50.0
@@ -8078,7 +8081,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MAQCsubset/inst/doc/maqcNotes.R
 suggestsMe: arrayMvout
-dependencyCount: 167
+dependencyCount: 171
 
 Package: marinerData
 Version: 1.14.0
@@ -8112,7 +8115,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/marinerData/inst/doc/marinerData.R
 suggestsMe: mariner
-dependencyCount: 64
+dependencyCount: 69
 
 Package: mCSEAdata
 Version: 1.34.0
@@ -8180,7 +8183,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/mcsurvdata/inst/doc/mcsurvdata.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: MEDIPSData
 Version: 1.50.0
@@ -8284,7 +8287,7 @@ Rfiles: vignettes/MerfishData/inst/doc/Merfish_mouse_colon_ibd.R,
         vignettes/MerfishData/inst/doc/Merfish_mouse_hypothalamus.R,
         vignettes/MerfishData/inst/doc/Merfish_mouse_ileum.R
 suggestsMe: scConform
-dependencyCount: 110
+dependencyCount: 115
 
 Package: MetaGxBreast
 Version: 1.34.0
@@ -8317,7 +8320,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MetaGxBreast/inst/doc/MetaGxBreast.R
-dependencyCount: 76
+dependencyCount: 81
 
 Package: MetaGxOvarian
 Version: 1.34.0
@@ -8352,7 +8355,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MetaGxOvarian/inst/doc/MetaGxOvarian.R
-dependencyCount: 76
+dependencyCount: 81
 
 Package: MetaGxPancreas
 Version: 1.34.0
@@ -8394,7 +8397,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MetaGxPancreas/inst/doc/MetaGxPancreas.R
-dependencyCount: 76
+dependencyCount: 81
 
 Package: metaMSdata
 Version: 1.50.0
@@ -8464,7 +8467,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MetaScope/inst/doc/MetaScope_vignette.R
-dependencyCount: 98
+dependencyCount: 102
 
 Package: MethylAidData
 Version: 1.46.0
@@ -8501,7 +8504,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MethylAidData/inst/doc/MethylAidData.R
 suggestsMe: MethylAid
-dependencyCount: 172
+dependencyCount: 176
 
 Package: methylclockData
 Version: 1.22.0
@@ -8547,7 +8550,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/methylclockData/inst/doc/methylcockData.R
-dependencyCount: 110
+dependencyCount: 115
 
 Package: MethylSeqData
 Version: 1.24.0
@@ -8581,7 +8584,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MethylSeqData/inst/doc/MethylSeqData.R
-dependencyCount: 84
+dependencyCount: 89
 
 Package: MicrobiomeBenchmarkData
 Version: 1.16.0
@@ -8632,7 +8635,7 @@ Rfiles: vignettes/MicrobiomeBenchmarkData/inst/doc/datasets.R,
         vignettes/MicrobiomeBenchmarkData/inst/doc/MicrobiomeBenchmarkData.R,
         vignettes/MicrobiomeBenchmarkData/inst/doc/recalibrare_spikein_data.R
 suggestsMe: bugphyzz
-dependencyCount: 83
+dependencyCount: 88
 
 Package: microbiomeDataSets
 Version: 1.22.0
@@ -8676,7 +8679,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/microbiomeDataSets/inst/doc/microbiomeDataSets.R
 suggestsMe: mia, OMA
-dependencyCount: 96
+dependencyCount: 101
 
 Package: microRNAome
 Version: 1.36.0
@@ -8737,7 +8740,7 @@ suggestsMe: bigmelon, conumee, dnaEPICO, ENmix, funtooNorm, Harman,
         mCSEA, MEAL, MethylAid, minfi, missMethyl, MultiDataSet,
         recountmethylation, regionalpcs, shinyepico, shinyMethyl,
         skewr, MethylAidData
-dependencyCount: 147
+dependencyCount: 151
 
 Package: minfiDataEPIC
 Version: 1.40.0
@@ -8764,7 +8767,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: MethylAid, minfi, recountmethylation, REMP, MethylAidData
-dependencyCount: 147
+dependencyCount: 151
 
 Package: minionSummaryData
 Version: 1.44.0
@@ -9021,7 +9024,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles:
         vignettes/MouseAgingData/inst/doc/MouseAgingData_parabiosis_droplet.R
-dependencyCount: 76
+dependencyCount: 81
 
 Package: MouseGastrulationData
 Version: 1.28.0
@@ -9062,7 +9065,7 @@ Rfiles:
         vignettes/MouseGastrulationData/inst/doc/MouseGastrulationData.R
 dependsOnMe: scrapbook
 suggestsMe: Coralysis, miloR
-dependencyCount: 81
+dependencyCount: 86
 
 Package: MouseThymusAgeing
 Version: 1.22.0
@@ -9100,7 +9103,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MouseThymusAgeing/inst/doc/MouseThymusAgeing.R
 suggestsMe: miloR
-dependencyCount: 76
+dependencyCount: 81
 
 Package: msd16s
 Version: 1.34.0
@@ -9211,7 +9214,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/msigdb/inst/doc/msigdb.R
 importsMe: mastR, postNet, singIST, vissE
 suggestsMe: escape, IsoNetAnalyzeR
-dependencyCount: 71
+dependencyCount: 76
 
 Package: MSMB
 Version: 1.32.0
@@ -9466,7 +9469,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/multiWGCNAdata/inst/doc/multiWGCNAdata.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: muscData
 Version: 1.28.0
@@ -9504,7 +9507,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/muscData/inst/doc/muscData.R
 suggestsMe: dreamlet, glmGamPoi
-dependencyCount: 76
+dependencyCount: 81
 
 Package: muSpaData
 Version: 1.6.0
@@ -9540,7 +9543,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/muSpaData/inst/doc/muSpaData.R
 importsMe: OSTA
 suggestsMe: DESpace
-dependencyCount: 64
+dependencyCount: 69
 
 Package: MutSeqRData
 Version: 1.2.0
@@ -9629,7 +9632,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: arrayMvout
-dependencyCount: 167
+dependencyCount: 171
 
 Package: NanoporeRNASeq
 Version: 1.24.0
@@ -9670,7 +9673,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/NanoporeRNASeq/inst/doc/NanoporeRNASeq.R
 suggestsMe: bambu
-dependencyCount: 64
+dependencyCount: 69
 
 Package: nanotubes
 Version: 1.30.0
@@ -9799,7 +9802,7 @@ Rfiles: vignettes/NestLink/inst/doc/analyze-flycode-detectibilty.R,
         vignettes/NestLink/inst/doc/make-data.R,
         vignettes/NestLink/inst/doc/simulate-flycodes.R,
         vignettes/NestLink/inst/doc/supplement-note1.R
-dependencyCount: 97
+dependencyCount: 102
 
 Package: NetActivityData
 Version: 1.16.0
@@ -9931,7 +9934,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/nmrdata/inst/doc/nmrdata.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: nullrangesData
 Version: 1.20.0
@@ -9973,7 +9976,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/nullrangesData/inst/doc/nullrangesData.R
 suggestsMe: iSEEhub, nullranges
-dependencyCount: 77
+dependencyCount: 82
 
 Package: NxtIRFdata
 Version: 1.20.0
@@ -10013,7 +10016,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/NxtIRFdata/inst/doc/NxtIRFdata.R
 dependsOnMe: SpliceWiz
-dependencyCount: 88
+dependencyCount: 93
 
 Package: ObMiTi
 Version: 1.22.0
@@ -10049,7 +10052,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/ObMiTi/inst/doc/ObMiTi.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: oct4
 Version: 1.30.0
@@ -10121,7 +10124,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/octad.db/inst/doc/octad.db.R
 dependsOnMe: octad
-dependencyCount: 64
+dependencyCount: 69
 
 Package: OMICsPCAdata
 Version: 1.32.0
@@ -10151,7 +10154,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/OMICsPCAdata/inst/doc/vignettes.R
 dependsOnMe: OMICsPCA
-dependencyCount: 46
+dependencyCount: 52
 
 Package: OnassisJavaLibs
 Version: 1.36.0
@@ -10257,7 +10260,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/orthosData/inst/doc/orthosData.R
 importsMe: orthos
-dependencyCount: 82
+dependencyCount: 87
 
 Package: pasilla
 Version: 1.42.0
@@ -10303,7 +10306,7 @@ Rfiles: vignettes/pasilla/inst/doc/create_objects.R
 importsMe: blacksheepr
 suggestsMe: BADER, DEXSeq, EnhancedVolcano, gsean, regionReport,
         ReportingTools, tidybulk, tidyprint, pasillaBamSubset
-dependencyCount: 109
+dependencyCount: 113
 
 Package: pasillaBamSubset
 Version: 0.52.0
@@ -10555,7 +10558,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/PhyloProfileData/inst/doc/PhyloProfileData.R
-dependencyCount: 80
+dependencyCount: 85
 
 Package: plotgardenerData
 Version: 1.20.0
@@ -10673,7 +10676,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/preciseTADhub/inst/doc/preciseTADhub.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: PREDAsampledata
 Version: 0.54.0
@@ -10763,7 +10766,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 importsMe: bandle
 suggestsMe: MSnbase, pRoloc, pRolocGUI, RforProteomics
-dependencyCount: 135
+dependencyCount: 141
 
 Package: prostateCancerCamcap
 Version: 1.42.0
@@ -10967,7 +10970,7 @@ hasLICENSE: FALSE
 Rfiles:
         vignettes/ProteinGymR/inst/doc/data_import_and_representation.R,
         vignettes/ProteinGymR/inst/doc/visualization_exploration.R
-dependencyCount: 71
+dependencyCount: 76
 
 Package: PscanRBackgrounds
 Version: 1.0.0
@@ -11015,7 +11018,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/PscanRBackgrounds/inst/doc/PscanRBackgrounds.R
 suggestsMe: PscanR
-dependencyCount: 64
+dependencyCount: 69
 
 Package: ptairData
 Version: 1.22.0
@@ -11101,7 +11104,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 suggestsMe: LOBSTAHS
-dependencyCount: 160
+dependencyCount: 164
 
 Package: pumadata
 Version: 2.50.0
@@ -11295,7 +11298,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/qPLEXdata/inst/doc/qPLEXdata.R
 suggestsMe: qPLEXanalyzer
-dependencyCount: 149
+dependencyCount: 153
 
 Package: QUBICdata
 Version: 1.42.0
@@ -11366,7 +11369,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/raerdata/inst/doc/raerdata.R
 suggestsMe: raer
-dependencyCount: 96
+dependencyCount: 101
 
 Package: rcellminerData
 Version: 2.36.0
@@ -11477,7 +11480,7 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: ReactomeGSA
-dependencyCount: 131
+dependencyCount: 135
 
 Package: RegParallel
 Version: 1.31.0
@@ -11573,7 +11576,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/RforProteomics/inst/doc/RforProteomics.R,
         vignettes/RforProteomics/inst/doc/RProtVis.R
 suggestsMe: MSstatsQC
-dependencyCount: 144
+dependencyCount: 150
 
 Package: rheumaticConditionWOLLBOLD
 Version: 1.52.0
@@ -11701,7 +11704,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/RNAmodR.Data/inst/doc/RNAmodR.Data.R
 suggestsMe: RNAmodR, RNAmodR.AlkAnilineSeq, RNAmodR.ML,
         RNAmodR.RiboMethSeq
-dependencyCount: 110
+dependencyCount: 115
 
 Package: RNAseqData.HNRNPC.bam.chr14
 Version: 0.52.0
@@ -11736,8 +11739,8 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 dependsOnMe: sequencing
-suggestsMe: BiocParallel, cigarillo, GenomicAlignments, GenomicFiles,
-        GenomicRanges, roar, Rsamtools, SplicingGraphs
+suggestsMe: cigarillo, GenomicAlignments, GenomicFiles, GenomicRanges,
+        roar, Rsamtools, SplicingGraphs, BiocParallel
 dependencyCount: 0
 
 Package: RnaSeqSampleSizeData
@@ -12391,7 +12394,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/scaeData/inst/doc/scaeData.R
 suggestsMe: SingleCellAlleleExperiment
-dependencyCount: 64
+dependencyCount: 69
 
 Package: scanMiRData
 Version: 1.20.0
@@ -12467,7 +12470,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/scATAC.Explorer/inst/doc/scATAC.Explorer.R
-dependencyCount: 74
+dependencyCount: 80
 
 Package: SCLCBam
 Version: 1.46.0
@@ -12537,7 +12540,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/scMultiome/inst/doc/scMultiome.R
 suggestsMe: epiregulon, epiregulon.extra
-dependencyCount: 101
+dependencyCount: 106
 
 Package: scpdata
 Version: 1.22.0
@@ -12588,7 +12591,7 @@ hasLICENSE: FALSE
 Rfiles: vignettes/scpdata/inst/doc/contribution_guidelines.R,
         vignettes/scpdata/inst/doc/scpdata.R
 suggestsMe: scp
-dependencyCount: 119
+dependencyCount: 124
 
 Package: scRNAseq
 Version: 2.28.0
@@ -12640,7 +12643,7 @@ suggestsMe: APL, augere.solo, BASiCS, batchelor, BiocDuckDB, bluster,
         SingleCellExperiment, SingleR, SplineDV, StatescopeR, UCell,
         velociraptor, zellkonverter, zinbwave, LISTO, scStability,
         speakeasyR
-dependencyCount: 121
+dependencyCount: 126
 
 Package: scTHI.data
 Version: 1.26.0
@@ -12804,7 +12807,7 @@ Rfiles: vignettes/sesameData/inst/doc/sesameData.R
 dependsOnMe: sesame
 importsMe: knowYourCG, TENET, CytoMethIC
 suggestsMe: ELMER, iNETgrate
-dependencyCount: 72
+dependencyCount: 76
 
 Package: seventyGeneData
 Version: 1.50.0
@@ -12886,7 +12889,7 @@ Rfiles: vignettes/SFEData/inst/doc/SFEData.R
 importsMe: OSTA
 suggestsMe: alabaster.sfe, concordexR, jazzPanda,
         SpatialFeatureExperiment, Voyager, xenLite
-dependencyCount: 64
+dependencyCount: 69
 
 Package: shinyMethylData
 Version: 1.34.0
@@ -12949,7 +12952,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/signatureSearchData/inst/doc/signatureSearchData.R
 suggestsMe: signatureSearch, DFD
-dependencyCount: 77
+dependencyCount: 82
 
 Package: SimBenchData
 Version: 1.22.0
@@ -12984,7 +12987,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/SimBenchData/inst/doc/SimBenchData-vignette.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: simpIntLists
 Version: 1.50.0
@@ -13125,7 +13128,7 @@ Rfiles: vignettes/SingleCellMultiModal/inst/doc/CITEseq.R,
         vignettes/SingleCellMultiModal/inst/doc/seqFISH.R,
         vignettes/SingleCellMultiModal/inst/doc/SingleCellMultiModal.R
 suggestsMe: decontX, MuData, StabMap
-dependencyCount: 88
+dependencyCount: 93
 
 Package: SingleMoleculeFootprintingData
 Version: 1.22.0
@@ -13165,15 +13168,15 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles:
         vignettes/SingleMoleculeFootprintingData/inst/doc/SingleMoleculeFootprintingData.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: smokingMouse
-Version: 1.11.0
+Version: 1.12.2
 Suggests: AnnotationHubData, BiocStyle, ExperimentHub,
         ExperimentHubData, knitr, RefManageR, rmarkdown, sessioninfo,
-        testthat (>= 3.0.0)
+        SummarizedExperiment, testthat (>= 3.0.0)
 License: Artistic-2.0
-MD5sum: 7484abd05bc416d55d4ee69e63bda8be
+MD5sum: 341edbcce6f186ef86af1c0a5d4ddef7
 NeedsCompilation: no
 Title: Provides access to smokingMouse project data
 Description: This is an ExperimentHub package that provides access to
@@ -13189,17 +13192,19 @@ Description: This is an ExperimentHub package that provides access to
         expressed in the different experiments.
 biocViews: ExperimentHub, ExpressionData, Mus_musculus_Data, RNASeqData
 Author: Daianna Gonzalez-Padilla [aut, cre] (ORCID:
-        <https://orcid.org/0009-0005-8348-3195>)
+        <https://orcid.org/0009-0005-8348-3195>), Nicholas Eagles [ctb]
+        (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Daianna Gonzalez-Padilla <glezdaianna@gmail.com>
-URL: https://github.com/LieberInstitute/smokingMouse
+URL: https://github.com/LieberInstitute/smokingMouse,
+        https://research.libd.org/smokingMouse/
 VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/smokingMouse
 git_url: https://git.bioconductor.org/packages/smokingMouse
-git_branch: devel
-git_last_commit: 9a01d42
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-30
-source.ver: src/contrib/smokingMouse_1.11.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: ec3ed1a
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/smokingMouse_1.12.2.tar.gz
 vignettes: vignettes/smokingMouse/inst/doc/smokingMouse.html
 vignetteTitles: Introduction to smokingMouse
 hasREADME: FALSE
@@ -13397,7 +13402,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/SpaMTPData/inst/doc/SpaMTPData.R
-dependencyCount: 80
+dependencyCount: 85
 
 Package: SpatialDatasets
 Version: 1.12.0
@@ -13437,7 +13442,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/SpatialDatasets/inst/doc/SpatialDatasets_overview.R
 suggestsMe: lisaClust, multipointR, spicyR
-dependencyCount: 80
+dependencyCount: 85
 
 Package: spatialDmelxsim
 Version: 1.20.0
@@ -13475,7 +13480,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/spatialDmelxsim/inst/doc/spatialDmelxsim.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: spatialLIBD
 Version: 1.25.5
@@ -13544,8 +13549,8 @@ Rfiles: vignettes/spatialLIBD/inst/doc/guide_to_spatial_registration.R,
         vignettes/spatialLIBD/inst/doc/spatialLIBD.R,
         vignettes/spatialLIBD/inst/doc/TenX_data_download.R
 importsMe: DeconvoBuddies, visiumStitched, OSTA
-suggestsMe: Banksy, BatchSVG, BayesSpace, DESpace, GSVA
-dependencyCount: 196
+suggestsMe: Banksy, BatchSVG, BayesSpace, DESpace
+dependencyCount: 201
 
 Package: SpikeIn
 Version: 1.56.0
@@ -13697,9 +13702,10 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/STexampleData/inst/doc/STexampleData_overview.R
 importsMe: OSTA
-suggestsMe: Battlefield, BulkSignalR, escheR, ggsc, ggspavis, nnSVG,
-        poem, smoothclust, spatialSimGP, spoon, SpotSweeper, SVP, tpSVG
-dependencyCount: 80
+suggestsMe: Battlefield, BulkSignalR, escheR, ggsc, ggspavis, GSVA,
+        nnSVG, poem, smoothclust, spatialSimGP, spoon, SpotSweeper,
+        SVP, tpSVG
+dependencyCount: 85
 
 Package: SubcellularSpatialData
 Version: 1.10.0
@@ -13743,7 +13749,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles:
         vignettes/SubcellularSpatialData/inst/doc/SubcellularSpatialData.R
-dependencyCount: 66
+dependencyCount: 72
 
 Package: SVM2CRMdata
 Version: 1.46.0
@@ -13835,7 +13841,7 @@ Rfiles: vignettes/systemPipeRdata/inst/doc/new.R,
         vignettes/systemPipeRdata/inst/doc/systemPipeRNAseq.R,
         vignettes/systemPipeRdata/inst/doc/systemPipeVARseq.R
 suggestsMe: systemPipeR, systemPipeShiny
-dependencyCount: 52
+dependencyCount: 57
 
 Package: TabulaMurisData
 Version: 1.32.0
@@ -13868,7 +13874,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/TabulaMurisData/inst/doc/TabulaMurisData.R
-dependencyCount: 64
+dependencyCount: 69
 
 Package: TabulaMurisSenisData
 Version: 1.20.0
@@ -13912,7 +13918,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/TabulaMurisSenisData/inst/doc/TabulaMurisSenisData.R
 suggestsMe: SETA, SPOTlight
-dependencyCount: 85
+dependencyCount: 90
 
 Package: TargetScoreData
 Version: 1.50.0
@@ -14031,7 +14037,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/tartare/inst/doc/tartare.R
 suggestsMe: MsBackendRawFileReader, rawDiag, rawrr
-dependencyCount: 64
+dependencyCount: 69
 
 Package: TBX20BamSubset
 Version: 1.50.0
@@ -14252,7 +14258,7 @@ hasLICENSE: FALSE
 Rfiles:
         vignettes/TENET.ExperimentHub/inst/doc/TENET.ExperimentHub_vignette.R
 importsMe: TENET
-dependencyCount: 85
+dependencyCount: 90
 
 Package: TENxBrainData
 Version: 1.34.0
@@ -14287,7 +14293,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/TENxBrainData/inst/doc/TENxBrainData.R
 suggestsMe: h5mread, HDF5Array
-dependencyCount: 83
+dependencyCount: 88
 
 Package: TENxBUSData
 Version: 1.28.0
@@ -14325,7 +14331,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/TENxBUSData/inst/doc/downloading-10x-hgmm-data.R
 suggestsMe: BUSpaRse
-dependencyCount: 64
+dependencyCount: 69
 
 Package: TENxPBMCData
 Version: 1.32.0
@@ -14366,7 +14372,7 @@ suggestsMe: adverSCarial, ASURAT, celda, concordexR, decontX,
         ExperimentSubset, glmGamPoi, GSVA, iSEE, mbkmeans, scBatchQC,
         scGraphVerse, schex, scone, scry, Seqtometry, sketchR,
         transformGamPoi
-dependencyCount: 83
+dependencyCount: 88
 
 Package: TENxVisiumData
 Version: 1.22.0
@@ -14407,7 +14413,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/TENxVisiumData/inst/doc/vignette.R
 suggestsMe: GSVA, SPOTlight
-dependencyCount: 80
+dependencyCount: 85
 
 Package: TENxXeniumData
 Version: 1.10.0
@@ -14447,7 +14453,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/TENxXeniumData/inst/doc/TENxXeniumData.R
 suggestsMe: jazzPanda
-dependencyCount: 171
+dependencyCount: 176
 
 Package: timecoursedata
 Version: 1.24.0
@@ -14613,7 +14619,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/TMExplorer/inst/doc/TMExplorer.R
-dependencyCount: 61
+dependencyCount: 67
 
 Package: tofsimsData
 Version: 1.42.0
@@ -14669,7 +14675,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 suggestsMe: topdownr
-dependencyCount: 138
+dependencyCount: 143
 
 Package: TransOmicsData
 Version: 1.10.0
@@ -14754,7 +14760,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/tuberculosis/inst/doc/tuberculosis.R
-dependencyCount: 75
+dependencyCount: 80
 
 Package: tweeDEseqCountData
 Version: 1.52.0
@@ -14896,7 +14902,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/VectraPolarisData/inst/doc/VectraPolarisData.R
-dependencyCount: 80
+dependencyCount: 85
 
 Package: vulcandata
 Version: 1.36.0
@@ -14971,7 +14977,7 @@ hasINSTALL: FALSE
 hasLICENSE: TRUE
 Rfiles: vignettes/WeberDivechaLCdata/inst/doc/WeberDivechaLCdata.R
 suggestsMe: BatchSVG, nnSVG
-dependencyCount: 80
+dependencyCount: 85
 
 Package: WES.1KG.WUGSC
 Version: 1.46.0
@@ -15071,7 +15077,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/xcoredata/inst/doc/xcoredata.R
 suggestsMe: xcore
-dependencyCount: 64
+dependencyCount: 69
 
 Package: XhybCasneuf
 Version: 1.52.0

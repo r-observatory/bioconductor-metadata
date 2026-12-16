@@ -19,7 +19,7 @@ bcellViper#source#propagate: UNNEEDED, same version is already published
 beadarrayExampleData#source#propagate: UNNEEDED, same version is already published
 BeadSorted.Saliva.EPIC#source#propagate: NO, package depends on 'minfi' which is not available
 beta7#source#propagate: UNNEEDED, same version is already published
-BioImageDbs#source#propagate: YES
+BioImageDbs#source#propagate: UNNEEDED, same version is already published
 BioPlex#source#propagate: UNNEEDED, same version is already published
 biotmleData#source#propagate: UNNEEDED, same version is already published
 biscuiteerData#source#propagate: UNNEEDED, same version is already published
@@ -76,13 +76,13 @@ curatedBreastData#source#propagate: UNNEEDED, same version is already published
 curatedCRCData#source#propagate: UNNEEDED, same version is already published
 curatedMetagenomicData#source#propagate: UNNEEDED, same version is already published
 curatedOvarianData#source#propagate: UNNEEDED, same version is already published
-curatedPCaData#source#propagate: YES
+curatedPCaData#source#propagate: UNNEEDED, same version is already published
 curatedTBData#source#propagate: UNNEEDED, same version is already published
 curatedTCGAData#source#propagate: UNNEEDED, same version is already published
 DAPARdata#source#propagate: NO, package depends on 'MSnbase' which is not available
-DaparToolshedData#source#propagate: NO, package depends on 'QFeatures' which is not available
+DaparToolshedData#source#propagate: YES
 davidTiling#source#propagate: UNNEEDED, same version is already published
-derfinderData#source#propagate: UNNEEDED, same version is already published
+derfinderData#source#propagate: YES
 DeSousa2013#source#propagate: UNNEEDED, same version is already published
 DExMAdata#source#propagate: UNNEEDED, same version is already published
 diffloopdata#source#propagate: UNNEEDED, same version is already published
@@ -92,7 +92,7 @@ DMRcatedata#source#propagate: NO, package depends on 'GenomicFeatures' which is 
 DMRsegaldata#source#propagate: UNNEEDED, same version is already published
 DNAZooData#source#propagate: NO, package depends on 'HiCExperiment' which is not available
 dominatRData#source#propagate: UNNEEDED, same version is already published
-DonaPLLP2013#source#propagate: YES
+DonaPLLP2013#source#propagate: UNNEEDED, same version is already published
 DoReMiTra#source#propagate: UNNEEDED, same version is already published
 dressCheck#source#propagate: UNNEEDED, same version is already published
 DropletTestFiles#source#propagate: UNNEEDED, same version is already published
@@ -135,7 +135,7 @@ gageData#source#propagate: UNNEEDED, same version is already published
 gaschYHS#source#propagate: UNNEEDED, same version is already published
 gcspikelite#source#propagate: UNNEEDED, same version is already published
 gDNAinRNAseqData#source#propagate: UNNEEDED, same version is already published
-gDRtestData#source#propagate: YES
+gDRtestData#source#propagate: UNNEEDED, same version is already published
 geneLenDataBase#source#propagate: NO, package depends on 'rtracklayer' which is not available
 genomationData#source#propagate: UNNEEDED, same version is already published
 GenomicDistributionsData#source#propagate: NO, package depends on 'BSgenome' which is not available
@@ -164,7 +164,7 @@ HarmanData#source#propagate: UNNEEDED, same version is already published
 HarmonizedTCGAData#source#propagate: UNNEEDED, same version is already published
 HCAData#source#propagate: UNNEEDED, same version is already published
 HCATonsilData#source#propagate: UNNEEDED, same version is already published
-HD2013SGI#source#propagate: YES
+HD2013SGI#source#propagate: UNNEEDED, same version is already published
 HDCytoData#source#propagate: NO, package depends on 'flowCore' which is not available
 healthyFlowData#source#propagate: NO, package depends on 'flowCore' which is not available
 HEEBOdata#source#propagate: UNNEEDED, same version is already published
@@ -186,7 +186,6 @@ HumanAffyData#source#propagate: UNNEEDED, same version is already published
 humanHippocampus2024#source#propagate: UNNEEDED, same version is already published
 HumanRetinaLRSData#source#propagate: UNNEEDED, same version is already published
 humanStemCell#source#propagate: UNNEEDED, same version is already published
-HuMMANet#source#propagate: UNNEEDED, same version is already published
 IHWpaper#source#propagate: UNNEEDED, same version is already published
 Illumina450ProbeVariants.db#source#propagate: UNNEEDED, same version is already published
 IlluminaDataTestFiles#source#propagate: UNNEEDED, same version is already published
@@ -220,7 +219,7 @@ mCSEAdata#source#propagate: UNNEEDED, same version is already published
 mcsurvdata#source#propagate: UNNEEDED, same version is already published
 MEDIPSData#source#propagate: UNNEEDED, same version is already published
 MEEBOdata#source#propagate: UNNEEDED, same version is already published
-MerfishData#source#propagate: YES
+MerfishData#source#propagate: UNNEEDED, same version is already published
 MetaGxBreast#source#propagate: UNNEEDED, same version is already published
 MetaGxOvarian#source#propagate: UNNEEDED, same version is already published
 MetaGxPancreas#source#propagate: UNNEEDED, same version is already published
@@ -254,7 +253,6 @@ multiWGCNAdata#source#propagate: UNNEEDED, same version is already published
 muscData#source#propagate: UNNEEDED, same version is already published
 muSpaData#source#propagate: UNNEEDED, same version is already published
 MutSeqRData#source#propagate: UNNEEDED, same version is already published
-mvoutData#source#propagate: NO, package depends on 'lumi' which is not available
 NanoporeRNASeq#source#propagate: UNNEEDED, same version is already published
 nanotubes#source#propagate: UNNEEDED, same version is already published
 NCIgraphData#source#propagate: UNNEEDED, same version is already published
@@ -272,7 +270,7 @@ OMICsPCAdata#source#propagate: UNNEEDED, same version is already published
 OnassisJavaLibs#source#propagate: UNNEEDED, same version is already published
 optimalFlowData#source#propagate: UNNEEDED, same version is already published
 orthosData#source#propagate: UNNEEDED, same version is already published
-pasilla#source#propagate: YES
+pasilla#source#propagate: UNNEEDED, same version is already published
 pasillaBamSubset#source#propagate: UNNEEDED, same version is already published
 PathNetData#source#propagate: UNNEEDED, same version is already published
 PCHiCdata#source#propagate: UNNEEDED, same version is already published
@@ -290,6 +288,7 @@ prostateCancerGrasso#source#propagate: UNNEEDED, same version is already publish
 prostateCancerStockholm#source#propagate: UNNEEDED, same version is already published
 prostateCancerTaylor#source#propagate: UNNEEDED, same version is already published
 prostateCancerVarambally#source#propagate: UNNEEDED, same version is already published
+ProteinGymR#source#propagate: UNNEEDED, same version is already published
 PscanRBackgrounds#source#propagate: UNNEEDED, same version is already published
 ptairData#source#propagate: UNNEEDED, same version is already published
 PtH2O2lipids#source#propagate: NO, package depends on 'xcms' which is not available
@@ -323,7 +322,7 @@ scanMiRData#source#propagate: UNNEEDED, same version is already published
 scATAC.Explorer#source#propagate: UNNEEDED, same version is already published
 SCLCBam#source#propagate: UNNEEDED, same version is already published
 scMultiome#source#propagate: UNNEEDED, same version is already published
-scpdata#source#propagate: NO, package depends on 'QFeatures' which is not available
+scpdata#source#propagate: YES
 scRNAseq#source#propagate: NO, package depends on 'ensembldb' which is not available
 scTHI.data#source#propagate: UNNEEDED, same version is already published
 seq2pathway.data#source#propagate: UNNEEDED, same version is already published
@@ -336,8 +335,9 @@ shinyMethylData#source#propagate: UNNEEDED, same version is already published
 signatureSearchData#source#propagate: UNNEEDED, same version is already published
 SimBenchData#source#propagate: UNNEEDED, same version is already published
 simpIntLists#source#propagate: UNNEEDED, same version is already published
-SingleCellMultiModal#source#propagate: YES
+SingleCellMultiModal#source#propagate: UNNEEDED, same version is already published
 SingleMoleculeFootprintingData#source#propagate: UNNEEDED, same version is already published
+smokingMouse#source#propagate: YES
 SNAData#source#propagate: UNNEEDED, same version is already published
 SNAGEEdata#source#propagate: UNNEEDED, same version is already published
 SNPhoodData#source#propagate: UNNEEDED, same version is already published

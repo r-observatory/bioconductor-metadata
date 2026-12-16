@@ -584,8 +584,8 @@ humanStemCell#nebbiolo1#install: OK
 humanStemCell#nebbiolo1#buildsrc: OK
 humanStemCell#nebbiolo1#checksrc: WARNINGS
 HuMMANet#nebbiolo1#install: OK
-HuMMANet#nebbiolo1#buildsrc: OK
-HuMMANet#nebbiolo1#checksrc: OK
+HuMMANet#nebbiolo1#buildsrc: ERROR
+HuMMANet#nebbiolo1#checksrc: skipped
 IHWpaper#nebbiolo1#install: OK
 IHWpaper#nebbiolo1#buildsrc: OK
 IHWpaper#nebbiolo1#checksrc: OK
@@ -792,7 +792,7 @@ MutSeqRData#nebbiolo1#buildsrc: OK
 MutSeqRData#nebbiolo1#checksrc: OK
 mvoutData#nebbiolo1#install: OK
 mvoutData#nebbiolo1#buildsrc: OK
-mvoutData#nebbiolo1#checksrc: OK
+mvoutData#nebbiolo1#checksrc: ERROR
 NanoporeRNASeq#nebbiolo1#install: OK
 NanoporeRNASeq#nebbiolo1#buildsrc: OK
 NanoporeRNASeq#nebbiolo1#checksrc: OK
@@ -899,8 +899,8 @@ prostateCancerVarambally#nebbiolo1#install: OK
 prostateCancerVarambally#nebbiolo1#buildsrc: OK
 prostateCancerVarambally#nebbiolo1#checksrc: WARNINGS
 ProteinGymR#nebbiolo1#install: OK
-ProteinGymR#nebbiolo1#buildsrc: ERROR
-ProteinGymR#nebbiolo1#checksrc: skipped
+ProteinGymR#nebbiolo1#buildsrc: OK
+ProteinGymR#nebbiolo1#checksrc: OK
 PscanRBackgrounds#nebbiolo1#install: OK
 PscanRBackgrounds#nebbiolo1#buildsrc: OK
 PscanRBackgrounds#nebbiolo1#checksrc: OK
@@ -1053,7 +1053,7 @@ SingleMoleculeFootprintingData#nebbiolo1#buildsrc: OK
 SingleMoleculeFootprintingData#nebbiolo1#checksrc: OK
 smokingMouse#nebbiolo1#install: OK
 smokingMouse#nebbiolo1#buildsrc: OK
-smokingMouse#nebbiolo1#checksrc: ERROR
+smokingMouse#nebbiolo1#checksrc: OK
 SNAData#nebbiolo1#install: OK
 SNAData#nebbiolo1#buildsrc: OK
 SNAData#nebbiolo1#checksrc: OK

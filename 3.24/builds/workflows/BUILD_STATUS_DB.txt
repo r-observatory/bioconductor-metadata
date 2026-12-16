@@ -11,7 +11,7 @@ chipseqDB#nebbiolo2#buildsrc: OK
 csawUsersGuide#nebbiolo2#install: OK
 csawUsersGuide#nebbiolo2#buildsrc: OK
 cytofWorkflow#nebbiolo2#install: OK
-cytofWorkflow#nebbiolo2#buildsrc: OK
+cytofWorkflow#nebbiolo2#buildsrc: ERROR
 EGSEA123#nebbiolo2#install: OK
 EGSEA123#nebbiolo2#buildsrc: OK
 ExpHunterSuite#nebbiolo2#install: OK
@@ -29,7 +29,7 @@ highthroughputassays#nebbiolo2#buildsrc: OK
 liftOver#nebbiolo2#install: OK
 liftOver#nebbiolo2#buildsrc: OK
 maEndToEnd#nebbiolo2#install: OK
-maEndToEnd#nebbiolo2#buildsrc: OK
+maEndToEnd#nebbiolo2#buildsrc: ERROR
 methylationArrayAnalysis#nebbiolo2#install: OK
 methylationArrayAnalysis#nebbiolo2#buildsrc: ERROR
 recountWorkflow#nebbiolo2#install: OK
