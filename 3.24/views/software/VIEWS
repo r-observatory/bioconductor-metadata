@@ -4058,7 +4058,7 @@ Rfiles: vignettes/AnnotationGx/inst/doc/Cellosaurus.R,
         vignettes/AnnotationGx/inst/doc/Unichem.R
 
 Package: AnnotationHub
-Version: 4.4.0
+Version: 4.4.1
 Depends: BiocGenerics (>= 0.15.10), BiocFileCache (>= 2.99.3)
 Imports: utils, methods, grDevices, RSQLite, BiocManager, BiocVersion,
         curl, rappdirs, AnnotationDbi (>= 1.31.19), S4Vectors, httr2,
@@ -4070,7 +4070,7 @@ Suggests: IRanges, Seqinfo, GenomeInfoDb, GenomicRanges,
         SummarizedExperiment, ExperimentHub, gdsfmt, rmarkdown, HubPub
 Enhances: AnnotationHubData
 License: Artistic-2.0
-MD5sum: f9f3d9049beb055d69b0e69571eb0b9a
+MD5sum: be4859344ee9049194a2d4ff56497fa3
 NeedsCompilation: yes
 Title: Client to access AnnotationHub resources
 Description: This package provides a client for the Bioconductor
@@ -4093,10 +4093,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/AnnotationHub/issues
 git_url: https://git.bioconductor.org/packages/AnnotationHub
 git_branch: RELEASE_3_24
-git_last_commit: 1754704
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/AnnotationHub_4.4.0.tar.gz
+git_last_commit: 66315e1
+git_last_commit_date: 2026-12-14
+Date/Publication: 2026-12-15
+source.ver: src/contrib/AnnotationHub_4.4.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/AnnotationHub_4.4.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationHub_4.4.0.tgz
@@ -9133,14 +9133,14 @@ Rfiles: vignettes/BgeeCall/inst/doc/bgeecall-manual.R
 dependencyCount: 130
 
 Package: BgeeDB
-Version: 2.40.0
+Version: 2.40.1
 Depends: R (>= 3.6.0), topGO, tidyr
 Imports: R.utils, data.table, curl, RCurl, digest, methods, stats,
         utils, dplyr, RSQLite, grDevices, graphics, graph, Biobase,
         zellkonverter, anndata, HDF5Array, bread
 Suggests: knitr, BiocStyle, testthat, rmarkdown, markdown, Rgraphviz
 License: GPL-3 + file LICENSE
-MD5sum: 8c842fa6621be972db577372df17beef
+MD5sum: ed4c7a9cece924a0036b40c5948dec68
 NeedsCompilation: no
 Title: Annotation and gene expression data retrieval from Bgee
         database. TopAnat, an anatomical entities Enrichment Analysis
@@ -9166,10 +9166,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/BgeeDB/BgeeDB_R/issues
 git_url: https://git.bioconductor.org/packages/BgeeDB
 git_branch: RELEASE_3_24
-git_last_commit: ebc0b92
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/BgeeDB_2.40.0.tar.gz
+git_last_commit: 850aa9f
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/BgeeDB_2.40.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BgeeDB_2.39.6.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BgeeDB_2.39.6.tgz
@@ -10378,10 +10378,10 @@ importsMe: a4Preproc, affycoretools, affylmGUI, alabaster.bumpy,
         locuszoomr, oncoPredict, revert, RNAseqQC, Signac, TaxaNorm,
         TmCalculator, toxpiR, treediff, TSdeeplearning, vennDiagramLab
 suggestsMe: acde, adverSCarial, aggregateBioVar, AIMS, AlphaMissenseR,
-        ASSET, ASURAT, BaalChIP, baySeq, bigmelon, BiocParallel,
-        BiocStyle, biocViews, biosigner, BLMA, BloodGen3Module, bnem,
-        borealis, BUScorrect, BUSseq, CAFE, CAMERA, CausalR, ccrepe,
-        CDI, cellmigRation, CexoR, chihaya, ChIPanalyser, ChIPXpress,
+        ASSET, ASURAT, BaalChIP, baySeq, bigmelon, BiocStyle,
+        biocViews, biosigner, BLMA, BloodGen3Module, bnem, borealis,
+        BUScorrect, BUSseq, CAFE, CAMERA, CausalR, ccrepe, CDI,
+        cellmigRation, CexoR, chihaya, ChIPanalyser, ChIPXpress,
         CHRONOS, cleanUpdTSeq, clipper, ClustAll, clustComp,
         CNORfeeder, CNORfuzzy, consensus, cosmiq, COSNet, cpvSNP,
         crumblr, cypress, DEsubs, DExMA, DMRcaller, DMRcate, DNAcycP2,
@@ -10418,7 +10418,7 @@ suggestsMe: acde, adverSCarial, aggregateBioVar, AIMS, AlphaMissenseR,
         healthyControlsPresenceChecker, microRNAome, RegParallel,
         scMultiome, sesameData, xcoredata, ExpHunterSuite, adjclust,
         aroma.affymetrix, ggpicrust2, gkmSVM, GSEMA, inDAGO, MarZIC,
-        pagoda2, polyRAD
+        pagoda2, polyRAD, BiocParallel
 dependencyCount: 5
 
 Package: biocGraph
@@ -10790,18 +10790,18 @@ Rfiles: vignettes/BioCor/inst/doc/BioCor_1_basics.R,
 dependencyCount: 58
 
 Package: BiocParallel
-Version: 1.48.0
+Version: 1.48.1
 Depends: methods, R (>= 4.1.0)
 Imports: stats, utils, futile.logger, parallel, snow, codetools
-LinkingTo: BH (>= 1.87.0), cpp11
+LinkingTo: BH (>= 1.90.0), cpp11
 Suggests: BiocGenerics, tools, foreach, BBmisc, doParallel,
         GenomicRanges, RNAseqData.HNRNPC.bam.chr14,
         TxDb.Hsapiens.UCSC.hg19.knownGene, VariantAnnotation,
         Rsamtools, GenomicAlignments, ShortRead, RUnit, BiocStyle,
         knitr, batchtools, data.table
 Enhances: Rmpi
-License: GPL-2 | GPL-3 | BSL-1.0
-MD5sum: 9627f336a5c0b9a9460af509bed4fed5
+License: GPL-2 | GPL-3
+MD5sum: c04cb452ac3a60c5cf17e6dfe00e6882
 NeedsCompilation: yes
 Title: Bioconductor facilities for parallel evaluation
 Description: This package provides modified versions and novel
@@ -10823,10 +10823,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/BiocParallel/issues
 git_url: https://git.bioconductor.org/packages/BiocParallel
 git_branch: RELEASE_3_24
-git_last_commit: dac97cd
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/BiocParallel_1.48.0.tar.gz
+git_last_commit: 77c151e
+git_last_commit_date: 2026-12-14
+Date/Publication: 2026-12-15
+source.ver: src/contrib/BiocParallel_1.48.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocParallel_1.48.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocParallel_1.48.0.tgz
@@ -11296,45 +11296,44 @@ suggestsMe: ACE, ADAM, ADAMgui, ADImpute, AffiXcan, affycoretools,
         bioCancer, BioCartaImage, BiocAzul, BiocBaseUtils, BiocBook,
         BiocBuildReporter, BiocCheck, BiocFHIR, BiocFileCache,
         BiocHail, BiocHubsShiny, BiocIO, BiocMaintainerApp, biocmake,
-        BiocNeighbors, BioCor, BiocParallel, BiocPkgDash, BiocPkgTools,
-        biocroxytest, BiocSet, BiocSingular, BiocSklearn, biocthis,
-        biocViews, biodb, biomaRt, biomformat, BioNAR, BioNERO,
-        biosigner, Biostrings, biotmle, biscuiteer, blacksheepr, blase,
-        blima, bluster, bnbc, bnem, BOBaFIT, borealis, branchpointer,
-        breakpointR, BreastSubtypeR, brendaDb, BREW3R.r, BridgeDbR,
-        BrowserViz, BSgenomeForge, bsseq, bugsigdbr, BUMHMM,
-        BumpyMatrix, BUScorrect, BUSpaRse, BUSseq, CAFE, CAGEfightR,
-        cageminer, CAGEr, CalibraCurve, CaMutQC, canceR, cardelino,
-        Cardinal, CardinalIO, CARDspa, carnation, CARNIVAL, CATALYST,
-        CatsCradle, cbaf, cBioPortalData, CBN2Path, CBNplot,
-        cbpManager, CCAFE, ccfindR, ccImpute, CCPlotR, ccrepe, CDI,
-        celda, CellBarcode, cellbaseR, CellBench, CelliD, cellity,
-        CellMapper, CellMentor, cellmig, CellMixS, cellxgenedp,
-        censcyt, Cepo, CexoR, cfdnakit, cfDNAPro, cfTools, ChemmineOB,
-        ChemmineR, chevreulPlot, chevreulProcess, chevreulShiny,
-        Chicago, chihaya, chipenrich, ChIPexoQual, ChIPpeakAnno,
-        ChIPQC, chipseq, Chromatograms, ChromSCape, cigarillo, CIMICE,
-        CircSeqAlignTk, CiteFuse, ClassifyR, cleanUpdTSeq,
-        CleanUpRNAseq, cleaver, clevRvis, clipper, cliProfiler,
-        ClonalSim, ClustAll, clusterExperiment, ClusterFoldSimilarity,
-        clusterSeq, ClusterSignificance, clustifyr, ClustIRR,
-        clustSIGNAL, cmapR, CNEr, CNVfilteR, CNVMetrics, CNVRanger,
-        COCOA, CoGAPS, cogeqc, Cogito, comapr, coMethDMR, compcodeR,
-        CompensAID, CompoundDb, compSPOT, concordexR, CONFESS,
-        consensusOV, consensusSeekeR, consICA, CONSTANd, conumee,
-        CopyNumberPlots, Coralysis, coRdon, CoreGx, corral, coseq,
-        CoSIA, cosmiq, covRNA, CPSM, cpvSNP, CrcBiomeScreen,
-        CRISPRball, crisprBase, crisprBowtie, crisprBwa, crisprDesign,
-        crisprScore, CRISPRseek, crisprShiny, CrispRVariants,
-        crisprVerse, crisprViz, crumblr, crupR, csaw, csdR, CSOA, CSSQ,
-        CTdata, CTDquerier, CTexploreR, ctsGE, CTSV, customCMPdb,
-        cydar, cypress, CyTOFpower, CytoGLMM, cytoKernel, cytomapper,
-        CytoMDS, CytoPipeline, CytoPipelineGUI, cytoviewer, dada2,
-        dagLogo, DAMEfinder, damidBind, DaMiRseq, Damsel, dandelionR,
-        DAPAR, dcanr, DCATS, ddPCRclust, decemedip, decompTumor2Sig,
-        decontam, decontX, DeconvoBuddies, deconvR, decoupleR,
-        DeeDeeExperiment, DeepTarget, DEFormats, DegCre, DEGreport,
-        DelayedArray, DelayedDataFrame, DelayedMatrixStats,
+        BiocNeighbors, BioCor, BiocPkgDash, BiocPkgTools, biocroxytest,
+        BiocSet, BiocSingular, BiocSklearn, biocthis, biocViews, biodb,
+        biomaRt, biomformat, BioNAR, BioNERO, biosigner, Biostrings,
+        biotmle, biscuiteer, blacksheepr, blase, blima, bluster, bnbc,
+        bnem, BOBaFIT, borealis, branchpointer, breakpointR,
+        BreastSubtypeR, brendaDb, BREW3R.r, BridgeDbR, BrowserViz,
+        BSgenomeForge, bsseq, bugsigdbr, BUMHMM, BumpyMatrix,
+        BUScorrect, BUSpaRse, BUSseq, CAFE, CAGEfightR, cageminer,
+        CAGEr, CalibraCurve, CaMutQC, canceR, cardelino, Cardinal,
+        CardinalIO, CARDspa, carnation, CARNIVAL, CATALYST, CatsCradle,
+        cbaf, cBioPortalData, CBN2Path, CBNplot, cbpManager, CCAFE,
+        ccfindR, ccImpute, CCPlotR, ccrepe, CDI, celda, CellBarcode,
+        cellbaseR, CellBench, CelliD, cellity, CellMapper, CellMentor,
+        cellmig, CellMixS, cellxgenedp, censcyt, Cepo, CexoR, cfdnakit,
+        cfDNAPro, cfTools, ChemmineOB, ChemmineR, chevreulPlot,
+        chevreulProcess, chevreulShiny, Chicago, chihaya, chipenrich,
+        ChIPexoQual, ChIPpeakAnno, ChIPQC, chipseq, Chromatograms,
+        ChromSCape, cigarillo, CIMICE, CircSeqAlignTk, CiteFuse,
+        ClassifyR, cleanUpdTSeq, CleanUpRNAseq, cleaver, clevRvis,
+        clipper, cliProfiler, ClonalSim, ClustAll, clusterExperiment,
+        ClusterFoldSimilarity, clusterSeq, ClusterSignificance,
+        clustifyr, ClustIRR, clustSIGNAL, cmapR, CNEr, CNVfilteR,
+        CNVMetrics, CNVRanger, COCOA, CoGAPS, cogeqc, Cogito, comapr,
+        coMethDMR, compcodeR, CompensAID, CompoundDb, compSPOT,
+        concordexR, CONFESS, consensusOV, consensusSeekeR, consICA,
+        CONSTANd, conumee, CopyNumberPlots, Coralysis, coRdon, CoreGx,
+        corral, coseq, CoSIA, cosmiq, covRNA, CPSM, cpvSNP,
+        CrcBiomeScreen, CRISPRball, crisprBase, crisprBowtie,
+        crisprBwa, crisprDesign, crisprScore, CRISPRseek, crisprShiny,
+        CrispRVariants, crisprVerse, crisprViz, crumblr, crupR, csaw,
+        csdR, CSOA, CSSQ, CTdata, CTDquerier, CTexploreR, ctsGE, CTSV,
+        customCMPdb, cydar, cypress, CyTOFpower, CytoGLMM, cytoKernel,
+        cytomapper, CytoMDS, CytoPipeline, CytoPipelineGUI, cytoviewer,
+        dada2, dagLogo, DAMEfinder, damidBind, DaMiRseq, Damsel,
+        dandelionR, DAPAR, dcanr, DCATS, ddPCRclust, decemedip,
+        decompTumor2Sig, decontam, decontX, DeconvoBuddies, deconvR,
+        decoupleR, DeeDeeExperiment, DeepTarget, DEFormats, DegCre,
+        DEGreport, DelayedArray, DelayedDataFrame, DelayedMatrixStats,
         DelayedRandomArray, DelayedTensor, DELocal, DeMixT, demuxmix,
         demuxSNP, DenoIST, densvis, DepecheR, DepInfeR, derfinder,
         derfinderHelper, derfinderPlot, DEScan2, DESpace, DEWSeq,
@@ -11593,17 +11592,17 @@ suggestsMe: ACE, ADAM, ADAMgui, ADImpute, AffiXcan, affycoretools,
         ggBubbles, GSEMA, ipd, ipsRdbs, magmaR, MariNET, MarZIC,
         multiclassPairs, nemoR, net4pg, nfcore.utils, openSkies,
         presto, Rediscover, rjsoncons, rworkflows, SCIntRuler, SRscore,
-        StepReg, StepRegShiny, survrec, TFactSR, tidyGenR
+        StepReg, StepRegShiny, survrec, TFactSR, tidyGenR, BiocParallel
 dependencyCount: 32
 
 Package: biocthis
-Version: 1.24.24
+Version: 1.24.25
 Imports: BiocManager, cli (>= 3.6.0), desc, fs, glue, rlang (>= 1.0.0),
         styler, usethis (>= 2.0.1)
 Suggests: BiocStyle, clipr, covr, devtools, knitr, pkgdown, RefManageR,
         rmarkdown, rstudioapi, sessioninfo, testthat, utils, yaml
 License: Artistic-2.0
-MD5sum: a849669f516f2323437bbb5e801ebc88
+MD5sum: e8f3805a0da0bb8b78c45ace357c1d49
 NeedsCompilation: no
 Title: Automate package and project setup for Bioconductor packages
 Description: This package expands the usethis package with the goal of
@@ -11612,7 +11611,8 @@ Description: This package expands the usethis package with the goal of
 biocViews: Software, ReportWriting
 Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2140-308X>), Marcel Ramos [ctb]
-        (ORCID: <https://orcid.org/0000-0002-3242-0582>)
+        (ORCID: <https://orcid.org/0000-0002-3242-0582>), Nicholas
+        Eagles [ctb] (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
 URL: https://github.com/lcolladotor/biocthis,
         https://lcolladotor.github.io/biocthis/
@@ -11620,10 +11620,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/lcolladotor/biocthis/issues
 git_url: https://git.bioconductor.org/packages/biocthis
 git_branch: RELEASE_3_24
-git_last_commit: 8139ebd
-git_last_commit_date: 2026-12-11
-Date/Publication: 2026-12-13
-source.ver: src/contrib/biocthis_1.24.24.tar.gz
+git_last_commit: 936baf3
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/biocthis_1.24.25.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/biocthis_1.24.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/biocthis_1.24.0.tgz
@@ -13096,7 +13096,7 @@ Rfiles: vignettes/BloodGen3Module/inst/doc/BloodGen3Module.R
 dependencyCount: 129
 
 Package: bluster
-Version: 1.24.0
+Version: 1.24.1
 Imports: stats, methods, utils, cluster, Matrix, Rcpp, igraph,
         S4Vectors, BiocParallel, BiocNeighbors
 LinkingTo: Rcpp, assorthead
@@ -13104,7 +13104,7 @@ Suggests: knitr, rmarkdown, testthat, BiocStyle, dynamicTreeCut,
         scRNAseq, scater, scrapper, pheatmap, viridis, mbkmeans,
         kohonen, apcluster, DirichletMultinomial, vegan, fastcluster
 License: GPL-3
-MD5sum: 9309fcf6810350fbd87c3cf5c2a469ea
+MD5sum: 8f77a3b871be424de8cc61c076076787
 NeedsCompilation: yes
 Title: Clustering Algorithms for Bioconductor
 Description: Wraps common clustering algorithms in an easily extended
@@ -13120,10 +13120,10 @@ SystemRequirements: C++17
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/bluster
 git_branch: RELEASE_3_24
-git_last_commit: c6e4205
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/bluster_1.24.0.tar.gz
+git_last_commit: 8e707c1
+git_last_commit_date: 2026-12-14
+Date/Publication: 2026-12-15
+source.ver: src/contrib/bluster_1.24.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/bluster_1.24.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/bluster_1.24.0.tgz
@@ -16627,7 +16627,7 @@ win.binary.ver: bin/windows/contrib/4.6/celda_1.30.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/celda_1.30.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/celda_1.30.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/celda_1.30.2.tgz
 vignettes: vignettes/celda/inst/doc/celda.html,
         vignettes/celda/inst/doc/decontX.html
 vignetteTitles: Analysis of single-cell genomic data with celda,
@@ -28643,11 +28643,11 @@ git_last_commit: 1b29f21
 git_last_commit_date: 2026-12-13
 Date/Publication: 2026-12-14
 source.ver: src/contrib/DeconvoBuddies_1.6.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/DeconvoBuddies_1.6.0.zip
+win.binary.ver: bin/windows/contrib/4.6/DeconvoBuddies_1.6.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DeconvoBuddies_1.6.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DeconvoBuddies_1.6.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/DeconvoBuddies_1.6.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/DeconvoBuddies_1.6.1.tgz
 vignettes: vignettes/DeconvoBuddies/inst/doc/DeconvoBuddies.html,
         vignettes/DeconvoBuddies/inst/doc/Deconvolution_Benchmark_DLPFC.html,
         vignettes/DeconvoBuddies/inst/doc/Marker_Finding.html
@@ -30134,7 +30134,7 @@ importsMe: PRONE
 dependencyCount: 34
 
 Package: derfinder
-Version: 1.48.2
+Version: 1.48.4
 Depends: R (>= 3.5.0)
 Imports: BiocGenerics (>= 0.25.1), AnnotationDbi (>= 1.27.9),
         BiocParallel (>= 1.15.15), bumphunter (>= 1.9.2), cli (>=
@@ -30149,7 +30149,7 @@ Suggests: BiocStyle (>= 2.5.19), sessioninfo, derfinderData (>=
         RefManageR, rmarkdown (>= 0.3.3), testthat (>= 2.1.0),
         TxDb.Hsapiens.UCSC.hg19.knownGene, covr
 License: Artistic-2.0
-MD5sum: 9381d21f7226b9d764db6c5ac6ba718e
+MD5sum: 454caf53f22a200a9510d0c4ed7c97b3
 NeedsCompilation: no
 Title: Annotation-agnostic differential expression analysis of RNA-seq
         data at base-pair resolution via the DER Finder approach
@@ -30166,7 +30166,8 @@ Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2140-308X>), Alyssa C. Frazee
         [ctb], Andrew E. Jaffe [aut] (ORCID:
         <https://orcid.org/0000-0001-6886-1454>), Jeffrey T. Leek [aut,
-        ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>)
+        ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>), Nicholas
+        Eagles [ctb] (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
 URL: https://github.com/lcolladotor/derfinder,
         https://lcolladotor.github.io/derfinder/
@@ -30174,10 +30175,10 @@ VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/derfinder
 git_url: https://git.bioconductor.org/packages/derfinder
 git_branch: RELEASE_3_24
-git_last_commit: d5e9512
-git_last_commit_date: 2026-12-13
-Date/Publication: 2026-12-14
-source.ver: src/contrib/derfinder_1.48.2.tar.gz
+git_last_commit: d27e441
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/derfinder_1.48.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/derfinder_1.48.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/derfinder_1.48.0.tgz
@@ -30198,7 +30199,7 @@ suggestsMe: megadepth
 dependencyCount: 136
 
 Package: derfinderHelper
-Version: 1.48.1
+Version: 1.48.3
 Depends: R(>= 3.2.2)
 Imports: cli (>= 3.6.0), IRanges (>= 1.99.27), Matrix, methods, rlang
         (>= 1.0.0), S4Vectors (>= 0.2.2)
@@ -30206,7 +30207,7 @@ Suggests: sessioninfo, knitr (>= 1.6), BiocStyle (>= 2.5.19),
         RefManageR, rmarkdown (>= 0.3.3), testthat, covr
 License: Artistic-2.0
 Archs: x64
-MD5sum: 6edd631884bbb8a4da4df3070284bc64
+MD5sum: 4736f27a79d706db616d977e7331bbbc
 NeedsCompilation: no
 Title: derfinder helper package
 Description: Helper package for speeding up the derfinder package when
@@ -30220,7 +30221,8 @@ Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2140-308X>), Andrew E. Jaffe [aut]
         (ORCID: <https://orcid.org/0000-0001-6886-1454>), Jeffrey T.
         Leek [aut, ths] (ORCID:
-        <https://orcid.org/0000-0002-2873-2671>)
+        <https://orcid.org/0000-0002-2873-2671>), Nicholas Eagles [ctb]
+        (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
 URL: https://github.com/leekgroup/derfinderHelper,
         https://leekgroup.github.io/derfinderHelper/
@@ -30228,10 +30230,10 @@ VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/derfinderHelper
 git_url: https://git.bioconductor.org/packages/derfinderHelper
 git_branch: RELEASE_3_24
-git_last_commit: 98e14e3
-git_last_commit_date: 2026-12-13
-Date/Publication: 2026-12-14
-source.ver: src/contrib/derfinderHelper_1.48.1.tar.gz
+git_last_commit: a962288
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/derfinderHelper_1.48.3.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/derfinderHelper_1.48.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/derfinderHelper_1.48.0.tgz
@@ -30248,7 +30250,7 @@ importsMe: derfinder
 dependencyCount: 13
 
 Package: derfinderPlot
-Version: 1.48.2
+Version: 1.48.4
 Depends: R(>= 3.2)
 Imports: cli (>= 3.6.0), derfinder (>= 1.1.0), Seqinfo, GenomeInfoDb
         (>= 1.45.9), GenomicFeatures, GenomicRanges (>= 1.17.40), ggbio
@@ -30261,7 +30263,7 @@ Suggests: biovizBase (>= 1.27.2), bumphunter (>= 1.7.6), derfinderData
         testthat, TxDb.Hsapiens.UCSC.hg19.knownGene, covr
 License: Artistic-2.0
 Archs: x64
-MD5sum: 555b0a4120d3948c491bbc253e1fed95
+MD5sum: 9dec45c965826a518aa57d8481939de7
 NeedsCompilation: no
 Title: Plotting functions for derfinder
 Description: This package provides plotting functions for results from
@@ -30274,7 +30276,8 @@ Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2140-308X>), Andrew E. Jaffe [aut]
         (ORCID: <https://orcid.org/0000-0001-6886-1454>), Jeffrey T.
         Leek [aut, ths] (ORCID:
-        <https://orcid.org/0000-0002-2873-2671>)
+        <https://orcid.org/0000-0002-2873-2671>), Nicholas Eagles [ctb]
+        (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
 URL: https://github.com/leekgroup/derfinderPlot,
         https://leekgroup.github.io/derfinderPlot/
@@ -30282,10 +30285,10 @@ VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/derfinderPlot
 git_url: https://git.bioconductor.org/packages/derfinderPlot
 git_branch: RELEASE_3_24
-git_last_commit: c7e1c6b
-git_last_commit_date: 2026-12-12
-Date/Publication: 2026-12-13
-source.ver: src/contrib/derfinderPlot_1.48.2.tar.gz
+git_last_commit: a956481
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/derfinderPlot_1.48.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/derfinderPlot_1.47.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/derfinderPlot_1.47.0.tgz
@@ -33938,14 +33941,14 @@ Rfiles: vignettes/DuckDBDataFrame/inst/doc/DuckDBDataFrame-design.R,
         vignettes/DuckDBDataFrame/inst/doc/DuckDBDataFrame.R
 
 Package: DuckDBGRanges
-Version: 1.0.3
+Version: 1.0.4
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, GenomicRanges
 Imports: bit64, BiocGenerics, S4Vectors, IRanges, Seqinfo,
         DelayedArray, DBI, dplyr, dbplyr
 Suggests: knitr, rmarkdown, BiocStyle, testthat, microbenchmark, arrow,
         TxDb.Hsapiens.UCSC.hg38.knownGene
 License: MIT + file LICENSE
-MD5sum: b7f19ebf7cd4c300b2bdb9c263724d5e
+MD5sum: 0f0aee034f83a6fe85af313611797c67
 NeedsCompilation: no
 Title: DuckDB-Backed GenomicRanges Implementation
 Description: Provides DuckDB-backed implementations of GenomicRanges
@@ -33966,10 +33969,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBGRanges/issues
 git_url: https://git.bioconductor.org/packages/DuckDBGRanges
 git_branch: RELEASE_3_24
-git_last_commit: f143806
-git_last_commit_date: 2026-12-14
-Date/Publication: 2026-12-14
-source.ver: src/contrib/DuckDBGRanges_1.0.3.tar.gz
+git_last_commit: 7bada3f
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/DuckDBGRanges_1.0.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBGRanges_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBGRanges_1.0.1.tgz
@@ -44852,12 +44855,13 @@ importsMe: APAlyzer, ASpli, ATACseqQC, ATACseqTFEA, atena, BaalChIP,
         strandCheckR, TAPseq, TCseq, trackViewer, transcriptR,
         UMI4Cats, VaSP, VplotR, ZygosityPredictor, leeBamViews,
         alakazam, PACVr, VALERIE
-suggestsMe: amplican, BindingSiteFinder, BiocParallel, cigarillo, csaw,
-        DEXSeq, EpiCompare, ExperimentHub, extraChIPs, gage,
-        GenomeInfoDb, GenomicDataCommons, GenomicFeatures,
-        GenomicRanges, GenomicTuples, igblastr, igvShiny, IRanges,
-        QuasR, Rsamtools, similaRpeak, systemPipeR, NanoporeRNASeq,
-        RNAseqData.HNRNPC.bam.chr14, futurize, ggchord, seqmagick
+suggestsMe: amplican, BindingSiteFinder, cigarillo, csaw, DEXSeq,
+        EpiCompare, ExperimentHub, extraChIPs, gage, GenomeInfoDb,
+        GenomicDataCommons, GenomicFeatures, GenomicRanges,
+        GenomicTuples, igblastr, igvShiny, IRanges, QuasR, Rsamtools,
+        similaRpeak, systemPipeR, NanoporeRNASeq,
+        RNAseqData.HNRNPC.bam.chr14, futurize, ggchord, seqmagick,
+        BiocParallel
 dependencyCount: 41
 
 Package: GenomicCoordinates
@@ -45702,20 +45706,20 @@ importsMe: ACE, alabaster.se, ALDEx2, amplican, annoLinker,
         ocrRBBR, oncoPredict, PACVr, PopPsiSeqR, RapidoPGS, revert,
         RiskyCNV, SATS, scPloidy, Signac, tepr, TmCalculator, VALERIE
 suggestsMe: AlphaMissenseR, AnnotationHub, autonomics, biobroom,
-        BiocGenerics, BiocParallel, CCAFE, Chicago, ComplexHeatmap,
-        DFplyr, epivizrChart, GenomeInfoDb, ggmanh, Glimma, GSReg,
-        GWASTools, HDF5Array, InteractiveComplexHeatmap, IRanges,
-        iscream, iSEE, LACHESIS, maftools, MiRaGE, MIRit, omicsPrint,
-        parglms, recountmethylation, RTCGA, S4Vectors, SeqGSEA,
-        Seqinfo, shiny.gosling, splatter, TFutils, universalmotif,
-        updateObject, alternativeSplicingEvents.hg19,
-        alternativeSplicingEvents.hg38, CTCF, GenomicState,
-        BeadArrayUseCases, GeuvadisTranscriptExpr, MEDIPSData,
-        MetaScope, nanotubes, RNAmodR.Data, Single.mTEC.Transcriptomes,
-        systemPipeRdata, xcoredata, CAGEWorkflow, biocohort, chicane,
-        DGEobj, ggchord, gkmSVM, GRIN2, lstar, methFuse, MoBPS,
-        polyRAD, Rgff, rliger, seqmagick, seqout, Seurat, sigminer,
-        smer, SNPassoc, updog, valr
+        BiocGenerics, CCAFE, Chicago, ComplexHeatmap, DFplyr,
+        epivizrChart, GenomeInfoDb, ggmanh, Glimma, GSReg, GWASTools,
+        HDF5Array, InteractiveComplexHeatmap, IRanges, iscream, iSEE,
+        LACHESIS, maftools, MiRaGE, MIRit, omicsPrint, parglms,
+        recountmethylation, RTCGA, S4Vectors, SeqGSEA, Seqinfo,
+        shiny.gosling, splatter, TFutils, universalmotif, updateObject,
+        alternativeSplicingEvents.hg19, alternativeSplicingEvents.hg38,
+        CTCF, GenomicState, BeadArrayUseCases, GeuvadisTranscriptExpr,
+        MEDIPSData, MetaScope, nanotubes, RNAmodR.Data,
+        Single.mTEC.Transcriptomes, systemPipeRdata, xcoredata,
+        CAGEWorkflow, biocohort, chicane, DGEobj, ggchord, gkmSVM,
+        GRIN2, lstar, methFuse, MoBPS, polyRAD, Rgff, rliger,
+        seqmagick, seqout, Seurat, sigminer, smer, SNPassoc, updog,
+        valr, BiocParallel
 dependencyCount: 10
 
 Package: GenomicScores
@@ -46449,11 +46453,11 @@ git_last_commit: 56d57f6
 git_last_commit_date: 2026-12-14
 Date/Publication: 2026-12-14
 source.ver: src/contrib/gesel_1.0.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/gesel_1.0.0.zip
+win.binary.ver: bin/windows/contrib/4.6/gesel_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/gesel_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/gesel_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/gesel_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/gesel_1.0.1.tgz
 vignettes: vignettes/gesel/inst/doc/userguide.html
 vignetteTitles: Working with the Gesel database
 hasREADME: FALSE
@@ -50508,7 +50512,7 @@ Rfiles: vignettes/GSRI/inst/doc/gsri.R
 dependencyCount: 63
 
 Package: GSVA
-Version: 3.0.9
+Version: 3.0.10
 Depends: R (>= 4.0.0)
 Imports: methods, stats, utils, graphics, tools, parallel,
         BiocGenerics, MatrixGenerics, S4Vectors, S4Arrays, HDF5Array,
@@ -50525,7 +50529,7 @@ Suggests: RUnit, BiocStyle, knitr, rmarkdown, limma, RColorBrewer,
         shinydashboard, data.table, plotly, future, promises,
         shinybusy, shinyjs, batchtools, foreach, doParallel, parallelly
 License: Artistic-2.0
-MD5sum: 5d4072cd385da3092dc388de627afb40
+MD5sum: cb5022c2b208343a5d163625fb9c29cb
 NeedsCompilation: yes
 Title: Gene Set Variation Analysis for Bulk, Single-Cell and
         Spatially-Resolved Omics Data
@@ -50554,10 +50558,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/rcastelo/GSVA/issues
 git_url: https://git.bioconductor.org/packages/GSVA
 git_branch: RELEASE_3_24
-git_last_commit: 18da5e8
-git_last_commit_date: 2026-12-14
-Date/Publication: 2026-12-14
-source.ver: src/contrib/GSVA_3.0.9.tar.gz
+git_last_commit: edd5bb5
+git_last_commit_date: 2026-12-16
+Date/Publication: 2026-12-16
+source.ver: src/contrib/GSVA_3.0.10.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/GSVA_3.0.7.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/GSVA_3.0.7.tgz
@@ -50575,7 +50579,7 @@ vignetteTitles: GSVA FAQ, Using GSVA on GPUs,, HPC clusters and the
 hasREADME: FALSE
 hasNEWS: TRUE
 hasINSTALL: FALSE
-hasLICENSE: TRUE
+hasLICENSE: FALSE
 Rfiles: vignettes/GSVA/inst/doc/GSVA_FAQ.R,
         vignettes/GSVA/inst/doc/GSVA_GPU_HPC_cloud.R,
         vignettes/GSVA/inst/doc/GSVA_proteomics.R,
@@ -55170,11 +55174,11 @@ git_last_commit: f576e9f
 git_last_commit_date: 2026-12-12
 Date/Publication: 2026-12-13
 source.ver: src/contrib/igvR_1.34.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/igvR_1.34.0.zip
+win.binary.ver: bin/windows/contrib/4.6/igvR_1.34.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/igvR_1.34.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/igvR_1.34.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/igvR_1.34.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/igvR_1.34.1.tgz
 vignettes: vignettes/igvR/inst/doc/v00.basicIntro.html,
         vignettes/igvR/inst/doc/v01.stockGenome.html,
         vignettes/igvR/inst/doc/v02.customGenome.html,
@@ -55241,11 +55245,11 @@ git_last_commit: 68aaf88
 git_last_commit_date: 2026-12-12
 Date/Publication: 2026-12-13
 source.ver: src/contrib/igvShiny_1.10.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/igvShiny_1.10.0.zip
+win.binary.ver: bin/windows/contrib/4.6/igvShiny_1.10.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/igvShiny_1.10.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/igvShiny_1.10.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/igvShiny_1.10.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/igvShiny_1.10.1.tgz
 vignettes: vignettes/igvShiny/inst/doc/getting-started.html,
         vignettes/igvShiny/inst/doc/track-options.html
 vignetteTitles: Getting started with igvShiny, Track options reference
@@ -65071,12 +65075,13 @@ Rfiles: vignettes/MEDME/inst/doc/MEDME.R
 dependencyCount: 98
 
 Package: megadepth
-Version: 1.23.0
-Imports: xfun, utils, fs, GenomicRanges, readr, cmdfun, dplyr, magrittr
+Version: 1.24.10
+Imports: cli (>= 3.6.0), rlang (>= 1.0.0), xfun, utils, fs,
+        GenomicRanges, readr, cmdfun, dplyr, magrittr
 Suggests: covr, knitr, BiocStyle, sessioninfo, rmarkdown, rtracklayer,
         derfinder, GenomeInfoDb, tools, RefManageR, testthat
 License: Artistic-2.0
-MD5sum: b35d7607504e42d36179596aea844376
+MD5sum: f6c43804038cc5814f1501377cbdbf25
 NeedsCompilation: no
 Title: megadepth: BigWig and BAM related utilities
 Description: This package provides an R interface to Megadepth by
@@ -65090,21 +65095,23 @@ Description: This package provides an R interface to Megadepth by
         https://bioconductor.org/packages/recount3.
 biocViews: Software, Coverage, DataImport, Transcriptomics, RNASeq,
         Preprocessing
-Author: Leonardo Collado-Torres [aut] (ORCID:
-        <https://orcid.org/0000-0003-2140-308X>), David Zhang [aut,
-        cre] (ORCID: <https://orcid.org/0000-0003-2382-8460>)
-Maintainer: David Zhang <david.zhang.12@ucl.ac.uk>
-URL: https://github.com/LieberInstitute/megadepth
+Author: Leonardo Collado-Torres [aut, cre] (ORCID:
+        <https://orcid.org/0000-0003-2140-308X>), David Zhang [aut]
+        (ORCID: <https://orcid.org/0000-0003-2382-8460>), Nicholas
+        Eagles [ctb] (ORCID: <https://orcid.org/0000-0002-9808-5254>)
+Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
+URL: https://github.com/LieberInstitute/megadepth,
+        https://research.libd.org/megadepth/
 SystemRequirements: megadepth
         (<https://github.com/ChristopherWilks/megadepth>)
 VignetteBuilder: knitr
-BugReports: https://support.bioconductor.org/t/megadepth
+BugReports: https://support.bioconductor.org/tag/megadepth
 git_url: https://git.bioconductor.org/packages/megadepth
-git_branch: devel
-git_last_commit: 73f027d
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/megadepth_1.23.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: fe51d2e
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/megadepth_1.24.10.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/megadepth_1.23.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/megadepth_1.23.0.tgz
@@ -92773,7 +92780,7 @@ Rfiles: vignettes/reconsi/inst/doc/reconsiVignette.R
 dependencyCount: 77
 
 Package: recount
-Version: 1.40.1
+Version: 1.40.4
 Depends: R (>= 3.5.0), SummarizedExperiment
 Imports: BiocParallel, cli (>= 3.6.0), derfinder, downloader, GEOquery,
         GenomeInfoDb, GenomicRanges, IRanges, methods, RCurl, rentrez,
@@ -92785,7 +92792,7 @@ Suggests: AnnotationDbi, BiocManager, BiocStyle (>= 2.5.19), DESeq2,
         1.9.4), rmarkdown (>= 0.9.5), testthat (>= 2.1.0), covr,
         pheatmap, DT, edgeR, ggplot2, RColorBrewer
 License: Artistic-2.0
-MD5sum: b6a0a91fbf180b42afca23ba88aeb937
+MD5sum: 56e8570ad26f819fbce8db37f22b3292
 NeedsCompilation: no
 Title: Explore and download data from the recount project
 Description: Explore and download data from the recount project
@@ -92812,7 +92819,8 @@ Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         [ctb] (ORCID: <https://orcid.org/0000-0003-0086-0687>), Ben
         Langmead [ctb] (ORCID:
         <https://orcid.org/0000-0003-2437-1976>), Jeffrey T. Leek [aut,
-        ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>)
+        ths] (ORCID: <https://orcid.org/0000-0002-2873-2671>), Nicholas
+        Eagles [ctb] (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
 URL: https://github.com/leekgroup/recount,
         https://leekgroup.github.io/recount/
@@ -92820,10 +92828,10 @@ VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/recount
 git_url: https://git.bioconductor.org/packages/recount
 git_branch: RELEASE_3_24
-git_last_commit: 1be6eee
-git_last_commit_date: 2026-12-12
-Date/Publication: 2026-12-13
-source.ver: src/contrib/recount_1.40.1.tar.gz
+git_last_commit: 7c3b4a8
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/recount_1.40.4.tar.gz
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/recount_1.40.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -93471,7 +93479,7 @@ Rfiles: vignettes/regioneReloaded/inst/doc/regioneReloaded.R
 dependencyCount: 97
 
 Package: regionReport
-Version: 1.48.1
+Version: 1.48.2
 Depends: R(>= 3.2)
 Imports: BiocStyle (>= 2.5.19), cli (>= 3.6.0), derfinder (>= 1.25.3),
         DEFormats, DESeq2, Seqinfo, GenomeInfoDb, GenomicRanges, knitr
@@ -93483,7 +93491,7 @@ Suggests: BiocManager, biovizBase, bumphunter (>= 1.7.6), derfinderPlot
         ggplot2, grid, gridExtra, IRanges, mgcv, pasilla, pheatmap,
         RColorBrewer, TxDb.Hsapiens.UCSC.hg19.knownGene, whisker
 License: Artistic-2.0
-MD5sum: eb8f29081f8c000b66c043142064143b
+MD5sum: 291f683c7a0b3d370392e6b3817dd4dc
 NeedsCompilation: no
 Title: Generate HTML or PDF reports for a set of genomic regions or
         DESeq2/edgeR results
@@ -93500,7 +93508,8 @@ Author: Leonardo Collado-Torres [aut, cre] (ORCID:
         <https://orcid.org/0000-0003-2140-308X>), Andrew E. Jaffe [aut]
         (ORCID: <https://orcid.org/0000-0001-6886-1454>), Jeffrey T.
         Leek [aut, ths] (ORCID:
-        <https://orcid.org/0000-0002-2873-2671>)
+        <https://orcid.org/0000-0002-2873-2671>), Nicholas Eagles [ctb]
+        (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Leonardo Collado-Torres <lcolladotor@gmail.com>
 URL: https://github.com/leekgroup/regionReport,
         https://leekgroup.github.io/regionReport/
@@ -93508,10 +93517,10 @@ VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/regionReport
 git_url: https://git.bioconductor.org/packages/regionReport
 git_branch: RELEASE_3_24
-git_last_commit: aceaa5a
-git_last_commit_date: 2026-12-13
-Date/Publication: 2026-12-14
-source.ver: src/contrib/regionReport_1.48.1.tar.gz
+git_last_commit: 7437cf1
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/regionReport_1.48.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/regionReport_1.47.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/regionReport_1.47.0.tgz
@@ -97841,14 +97850,14 @@ importsMe: alabaster.files, alabaster.vcf, AllelicImbalance, annmap,
         PlasmaMutationDetector, revert, scPloidy, Signac, umiAnalyzer,
         VALERIE
 suggestsMe: AnnotationHub, bamsignals, BaseSpaceR, BiocGenerics,
-        BiocParallel, biomvRCNS, BSgenomeForge, Chicago, cigarillo,
-        ELViS, epivizrChart, gage, GenomeInfoDb, GenomicDataCommons,
+        biomvRCNS, BSgenomeForge, Chicago, cigarillo, ELViS,
+        epivizrChart, gage, GenomeInfoDb, GenomicDataCommons,
         GenomicFeatures, GenomicRanges, gwascat, HIBAG, igvShiny,
         IRanges, iscream, ldblock, MOSim, MungeSumstats, omicsPrint,
         RNAmodR.ML, SeqArray, similaRpeak, TENxIO,
         GeuvadisTranscriptExpr, NanoporeRNASeq, systemPipeRdata,
         chipseqDB, futurize, gaawr2, ggchord, inDAGO, karyotapR, MoBPS,
-        polyRAD, seqmagick, seqout
+        polyRAD, seqmagick, seqout, BiocParallel
 dependencyCount: 28
 
 Package: rsbml
@@ -98477,7 +98486,7 @@ Rfiles: vignettes/Rtpca/inst/doc/Rtpca.R
 dependencyCount: 48
 
 Package: rtracklayer
-Version: 1.73.0
+Version: 1.74.1
 Depends: R (>= 3.5), methods, GenomicRanges (>= 1.37.2)
 Imports: XML (>= 1.98-0), BiocGenerics (>= 0.35.3), S4Vectors (>=
         0.23.18), IRanges (>= 2.13.13), XVector (>= 0.19.7), Seqinfo,
@@ -98490,7 +98499,7 @@ Suggests: GenomeInfoDb, BSgenome (>= 1.33.4), humanStemCell, microRNA
         GenomicFeatures, BSgenome.Hsapiens.UCSC.hg19,
         TxDb.Hsapiens.UCSC.hg19.knownGene, RUnit
 License: Artistic-2.0 + file LICENSE
-MD5sum: 4432582abee4d30dc4479e243537820b
+MD5sum: b96c8acc30182668e4eb3bceec3d2deb
 NeedsCompilation: yes
 Title: R interface to genome annotation files and the UCSC genome
         browser
@@ -98504,11 +98513,11 @@ biocViews: Annotation,Visualization,DataImport
 Author: Michael Lawrence, Vince Carey, Robert Gentleman
 Maintainer: Michael Lawrence <lawremi@gmail.com>
 git_url: https://git.bioconductor.org/packages/rtracklayer
-git_branch: devel
-git_last_commit: 3d56402
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/rtracklayer_1.73.0.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: f8c903d
+git_last_commit_date: 2026-12-14
+Date/Publication: 2026-12-15
+source.ver: src/contrib/rtracklayer_1.74.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/rtracklayer_1.74.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/rtracklayer_1.74.0.tgz
@@ -98972,7 +98981,7 @@ suggestsMe: TRONCO
 dependencyCount: 54
 
 Package: S4Arrays
-Version: 1.14.1
+Version: 1.14.2
 Depends: R (>= 4.3.0), methods, Matrix, abind, BiocGenerics (>=
         0.45.2), S4Vectors (>= 0.47.6), IRanges
 Imports: stats
@@ -98980,7 +98989,7 @@ LinkingTo: S4Vectors
 Suggests: BiocParallel, SparseArray (>= 0.0.4), DelayedArray,
         HDF5Array, testthat, knitr, rmarkdown, BiocStyle
 License: Artistic-2.0
-MD5sum: 2695662c6c1c60227cc601c2ed9d6afc
+MD5sum: 66e23f533aef143e1e4cf01569e31d38
 NeedsCompilation: yes
 Title: Foundation of array-like containers in Bioconductor
 Description: The S4Arrays package defines the Array virtual class to be
@@ -99000,10 +99009,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/S4Arrays/issues
 git_url: https://git.bioconductor.org/packages/S4Arrays
 git_branch: RELEASE_3_24
-git_last_commit: fded422
-git_last_commit_date: 2026-12-10
-Date/Publication: 2026-12-14
-source.ver: src/contrib/S4Arrays_1.14.1.tar.gz
+git_last_commit: 152b56c
+git_last_commit_date: 2026-12-14
+Date/Publication: 2026-12-15
+source.ver: src/contrib/S4Arrays_1.14.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/S4Arrays_1.14.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/S4Arrays_1.14.0.tgz
@@ -106434,9 +106443,9 @@ importsMe: amplican, basecallQC, BEAT, CellBarcode, chipseq, ChIPseqR,
         FLAMES, fraq, GOTHiC, icetea, IONiseR, metabinR, nucleR,
         posDemux, QuasR, R453Plus1Toolbox, RSVSim, scruff, UMI4Cats,
         seqpac, DBTC, QsRutils, tidyGenR
-suggestsMe: BiocParallel, CSAR, DspikeIn, GenomicAlignments, Rsamtools,
-        S4Vectors, HiCDataLymphoblast, systemPipeRdata, yeastRNASeq,
-        demulticoder, inDAGO, vectra
+suggestsMe: CSAR, DspikeIn, GenomicAlignments, Rsamtools, S4Vectors,
+        HiCDataLymphoblast, systemPipeRdata, yeastRNASeq, demulticoder,
+        inDAGO, vectra, BiocParallel
 dependencyCount: 53
 
 Package: SIAMCAT
@@ -107929,7 +107938,7 @@ suggestsMe: tidySingleCellExperiment
 dependencyCount: 207
 
 Package: singleCellTK
-Version: 2.24.0
+Version: 2.24.1
 Depends: R (>= 4.0), SummarizedExperiment, SingleCellExperiment,
         DelayedArray, Biobase
 Imports: ape, anndata, AnnotationHub, batchelor, BiocParallel, celldex,
@@ -107954,7 +107963,7 @@ Suggests: scMerge (>= 1.2.0), testthat, Rsubread, BiocStyle, knitr,
         RColorBrewer, fastmap (>= 1.1.0), harmony, SeuratObject,
         optparse
 License: MIT + file LICENSE
-MD5sum: 6cdb50db2195e3b075fbfbbfaedf9f95
+MD5sum: a0b5c964065604cec252a25ea2868c85
 NeedsCompilation: no
 Title: Comprehensive and Interactive Analysis of Single Cell RNA-Seq
         Data
@@ -107999,10 +108008,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/compbiomed/singleCellTK/issues
 git_url: https://git.bioconductor.org/packages/singleCellTK
 git_branch: RELEASE_3_24
-git_last_commit: f54a63d
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/singleCellTK_2.24.0.tar.gz
+git_last_commit: e866860
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/singleCellTK_2.24.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/singleCellTK_2.24.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/singleCellTK_2.24.0.tgz
@@ -111501,11 +111510,11 @@ git_last_commit: 22e6fa0
 git_last_commit_date: 2026-12-13
 Date/Publication: 2026-12-14
 source.ver: src/contrib/spicyR_2.0.3.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/spicyR_1.99.56.zip
+win.binary.ver: bin/windows/contrib/4.6/spicyR_2.0.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/spicyR_1.99.56.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/spicyR_2.0.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/spicyR_1.99.56.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/spicyR_2.0.3.tgz
 vignettes: vignettes/spicyR/inst/doc/image_method.html,
         vignettes/spicyR/inst/doc/spicyR.html
 vignetteTitles: The original image-level test (method = "image"),
@@ -120070,14 +120079,14 @@ suggestsMe: ANCOMBC, dar, LimROTS, maaslin3, philr, PLSDAbatch, LegATo,
 dependencyCount: 71
 
 Package: TREG
-Version: 1.18.1
+Version: 1.18.2
 Depends: R (>= 4.2), SummarizedExperiment
 Imports: cli (>= 3.6.0), Matrix, purrr, rafalib, rlang (>= 1.0.0)
 Suggests: BiocFileCache, BiocStyle, dplyr, ggplot2, knitr, pheatmap,
         sessioninfo, RefManageR, rmarkdown, testthat (>= 3.0.0),
         tibble, tidyr, SingleCellExperiment
 License: Artistic-2.0
-MD5sum: 9c28bd52452b126151ec3caed770f04b
+MD5sum: f57576ad24b0415fe75f528bcf8c5d3c
 NeedsCompilation: no
 Title: Tools for finding Total RNA Expression Genes in single nucleus
         RNA-seq data
@@ -120096,7 +120105,8 @@ biocViews: Software, SingleCell, RNASeq, GeneExpression,
 Author: Louise Huuki-Myers [aut, cre] (ORCID:
         <https://orcid.org/0000-0001-5148-3602>), Leonardo
         Collado-Torres [ctb] (ORCID:
-        <https://orcid.org/0000-0003-2140-308X>)
+        <https://orcid.org/0000-0003-2140-308X>), Nicholas Eagles [ctb]
+        (ORCID: <https://orcid.org/0000-0002-9808-5254>)
 Maintainer: Louise Huuki-Myers <lahuuki@gmail.com>
 URL: https://github.com/LieberInstitute/TREG,
         https://research.libd.org/TREG/
@@ -120104,10 +120114,10 @@ VignetteBuilder: knitr
 BugReports: https://support.bioconductor.org/tag/TREG
 git_url: https://git.bioconductor.org/packages/TREG
 git_branch: RELEASE_3_24
-git_last_commit: 9b5b26f
-git_last_commit_date: 2026-12-12
-Date/Publication: 2026-12-13
-source.ver: src/contrib/TREG_1.18.1.tar.gz
+git_last_commit: 9438d3a
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-15
+source.ver: src/contrib/TREG_1.18.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/TREG_1.18.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/TREG_1.18.0.tgz
@@ -121603,7 +121613,7 @@ git_last_commit: aff144d
 git_last_commit_date: 2026-12-14
 Date/Publication: 2026-12-14
 source.ver: src/contrib/UCSC.utils_1.10.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/UCSC.utils_1.10.0.zip
+win.binary.ver: bin/windows/contrib/4.6/UCSC.utils_1.10.1.zip
 vignettes: vignettes/UCSC.utils/inst/doc/UCSC.utils.html
 vignetteTitles: The UCSC.utils package
 hasREADME: FALSE
@@ -122428,13 +122438,13 @@ importsMe: AllelicImbalance, APAlyzer, appreci8R, BadRegionFinder,
         scoreInvHap, SEMPLR, signeR, SigsPack, SNPhood, svaRetro,
         tadar, tLOH, transmogR, TVTB, Uniquorn, UPDhmm, VCFArray,
         YAPSA, ZygosityPredictor, COSMIC.67, gpcp
-suggestsMe: alabaster.files, AnnotationHub, BiocParallel, cellbaseR,
-        CrispRVariants, epialleleR, GenomicDataCommons, GenomicRanges,
-        GenomicScores, GWASTools, igvShiny, ldblock, omicsPrint,
-        podkat, Rsamtools, RVS, SeqArray, shiny.gosling, splatter,
-        supersigs, systemPipeR, trackViewer, trio, vtpnet,
-        AshkenazimSonChr21, GeuvadisTranscriptExpr, ggchord, ldsep,
-        MoBPS, polyRAD, SNPassoc, updog
+suggestsMe: alabaster.files, AnnotationHub, cellbaseR, CrispRVariants,
+        epialleleR, GenomicDataCommons, GenomicRanges, GenomicScores,
+        GWASTools, igvShiny, ldblock, omicsPrint, podkat, Rsamtools,
+        RVS, SeqArray, shiny.gosling, splatter, supersigs, systemPipeR,
+        trackViewer, trio, vtpnet, AshkenazimSonChr21,
+        GeuvadisTranscriptExpr, ggchord, ldsep, MoBPS, polyRAD,
+        SNPassoc, updog, BiocParallel
 dependencyCount: 75
 
 Package: VariantExperiment
