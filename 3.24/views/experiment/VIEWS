@@ -11739,8 +11739,8 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 dependsOnMe: sequencing
-suggestsMe: cigarillo, GenomicAlignments, GenomicFiles, GenomicRanges,
-        roar, Rsamtools, SplicingGraphs, BiocParallel
+suggestsMe: BiocParallel, cigarillo, GenomicAlignments, GenomicFiles,
+        GenomicRanges, roar, Rsamtools, SplicingGraphs
 dependencyCount: 0
 
 Package: RnaSeqSampleSizeData

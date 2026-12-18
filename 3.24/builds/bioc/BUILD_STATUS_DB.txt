@@ -558,7 +558,7 @@ BG2#nebbiolo2#buildsrc: OK
 BG2#nebbiolo2#checksrc: OK
 BgeeCall#nebbiolo2#install: OK
 BgeeCall#nebbiolo2#buildsrc: OK
-BgeeCall#nebbiolo2#checksrc: ERROR
+BgeeCall#nebbiolo2#checksrc: OK
 BgeeDB#nebbiolo2#install: OK
 BgeeDB#nebbiolo2#buildsrc: OK
 BgeeDB#nebbiolo2#checksrc: OK
@@ -750,7 +750,7 @@ BLMA#nebbiolo2#buildsrc: OK
 BLMA#nebbiolo2#checksrc: OK
 BloodGen3Module#nebbiolo2#install: OK
 BloodGen3Module#nebbiolo2#buildsrc: OK
-BloodGen3Module#nebbiolo2#checksrc: ERROR
+BloodGen3Module#nebbiolo2#checksrc: WARNINGS
 bluster#nebbiolo2#install: OK
 bluster#nebbiolo2#buildsrc: OK
 bluster#nebbiolo2#checksrc: OK
@@ -1251,7 +1251,7 @@ cmapR#nebbiolo2#buildsrc: OK
 cmapR#nebbiolo2#checksrc: OK
 CMEnt#nebbiolo2#install: OK
 CMEnt#nebbiolo2#buildsrc: OK
-CMEnt#nebbiolo2#checksrc: TIMEOUT
+CMEnt#nebbiolo2#checksrc: OK
 cn.farms#nebbiolo2#install: OK
 cn.farms#nebbiolo2#buildsrc: OK
 cn.farms#nebbiolo2#checksrc: OK
@@ -1413,7 +1413,7 @@ CopyNumberPlots#nebbiolo2#buildsrc: OK
 CopyNumberPlots#nebbiolo2#checksrc: OK
 Coralysis#nebbiolo2#install: OK
 Coralysis#nebbiolo2#buildsrc: OK
-Coralysis#nebbiolo2#checksrc: ERROR
+Coralysis#nebbiolo2#checksrc: WARNINGS
 coRdon#nebbiolo2#install: OK
 coRdon#nebbiolo2#buildsrc: OK
 coRdon#nebbiolo2#checksrc: OK
@@ -1443,7 +1443,7 @@ cosmosR#nebbiolo2#buildsrc: OK
 cosmosR#nebbiolo2#checksrc: OK
 COSNet#nebbiolo2#install: OK
 COSNet#nebbiolo2#buildsrc: OK
-COSNet#nebbiolo2#checksrc: ERROR
+COSNet#nebbiolo2#checksrc: WARNINGS
 COTAN#nebbiolo2#install: OK
 COTAN#nebbiolo2#buildsrc: OK
 COTAN#nebbiolo2#checksrc: OK
@@ -1661,8 +1661,8 @@ DAssemble#nebbiolo2#install: OK
 DAssemble#nebbiolo2#buildsrc: OK
 DAssemble#nebbiolo2#checksrc: OK
 daVis#nebbiolo2#install: OK
-daVis#nebbiolo2#buildsrc: OK
-daVis#nebbiolo2#checksrc: OK
+daVis#nebbiolo2#buildsrc: ERROR
+daVis#nebbiolo2#checksrc: skipped
 dbSequence#nebbiolo2#install: OK
 dbSequence#nebbiolo2#buildsrc: OK
 dbSequence#nebbiolo2#checksrc: OK
@@ -1682,8 +1682,8 @@ ddPCRclust#nebbiolo2#install: OK
 ddPCRclust#nebbiolo2#buildsrc: OK
 ddPCRclust#nebbiolo2#checksrc: OK
 dearseq#nebbiolo2#install: OK
-dearseq#nebbiolo2#buildsrc: OK
-dearseq#nebbiolo2#checksrc: OK
+dearseq#nebbiolo2#buildsrc: ERROR
+dearseq#nebbiolo2#checksrc: skipped
 debrowser#nebbiolo2#install: OK
 debrowser#nebbiolo2#buildsrc: OK
 debrowser#nebbiolo2#checksrc: OK
@@ -1982,8 +1982,8 @@ dreamlet#nebbiolo2#install: OK
 dreamlet#nebbiolo2#buildsrc: OK
 dreamlet#nebbiolo2#checksrc: OK
 DRIMSeq#nebbiolo2#install: OK
-DRIMSeq#nebbiolo2#buildsrc: OK
-DRIMSeq#nebbiolo2#checksrc: OK
+DRIMSeq#nebbiolo2#buildsrc: ERROR
+DRIMSeq#nebbiolo2#checksrc: skipped
 DriverNet#nebbiolo2#install: OK
 DriverNet#nebbiolo2#buildsrc: OK
 DriverNet#nebbiolo2#checksrc: OK
@@ -2013,7 +2013,7 @@ DTA#nebbiolo2#buildsrc: OK
 DTA#nebbiolo2#checksrc: OK
 DuckDBArray#nebbiolo2#install: OK
 DuckDBArray#nebbiolo2#buildsrc: OK
-DuckDBArray#nebbiolo2#checksrc: OK
+DuckDBArray#nebbiolo2#checksrc: ERROR
 DuckDBDataFrame#nebbiolo2#install: OK
 DuckDBDataFrame#nebbiolo2#buildsrc: OK
 DuckDBDataFrame#nebbiolo2#checksrc: OK
@@ -2745,7 +2745,7 @@ GeoDiff#nebbiolo2#buildsrc: OK
 GeoDiff#nebbiolo2#checksrc: OK
 GEOfastq#nebbiolo2#install: OK
 GEOfastq#nebbiolo2#buildsrc: OK
-GEOfastq#nebbiolo2#checksrc: ERROR
+GEOfastq#nebbiolo2#checksrc: OK
 GEOmetadb#nebbiolo2#install: OK
 GEOmetadb#nebbiolo2#buildsrc: OK
 GEOmetadb#nebbiolo2#checksrc: WARNINGS
@@ -2754,7 +2754,7 @@ geomeTriD#nebbiolo2#buildsrc: OK
 geomeTriD#nebbiolo2#checksrc: OK
 GeomxTools#nebbiolo2#install: OK
 GeomxTools#nebbiolo2#buildsrc: OK
-GeomxTools#nebbiolo2#checksrc: OK
+GeomxTools#nebbiolo2#checksrc: ERROR
 GEOquery#nebbiolo2#install: OK
 GEOquery#nebbiolo2#buildsrc: OK
 GEOquery#nebbiolo2#checksrc: OK
@@ -4119,7 +4119,7 @@ miaDash#nebbiolo2#buildsrc: OK
 miaDash#nebbiolo2#checksrc: OK
 miaSim#nebbiolo2#install: OK
 miaSim#nebbiolo2#buildsrc: OK
-miaSim#nebbiolo2#checksrc: OK
+miaSim#nebbiolo2#checksrc: TIMEOUT
 miaTime#nebbiolo2#install: OK
 miaTime#nebbiolo2#buildsrc: OK
 miaTime#nebbiolo2#checksrc: OK
@@ -4221,7 +4221,7 @@ mirTarRnaSeq#nebbiolo2#buildsrc: OK
 mirTarRnaSeq#nebbiolo2#checksrc: OK
 missMethyl#nebbiolo2#install: OK
 missMethyl#nebbiolo2#buildsrc: OK
-missMethyl#nebbiolo2#checksrc: ERROR
+missMethyl#nebbiolo2#checksrc: WARNINGS
 missRows#nebbiolo2#install: OK
 missRows#nebbiolo2#buildsrc: OK
 missRows#nebbiolo2#checksrc: OK
@@ -4341,7 +4341,7 @@ motifTestR#nebbiolo2#buildsrc: OK
 motifTestR#nebbiolo2#checksrc: OK
 MouseFM#nebbiolo2#install: OK
 MouseFM#nebbiolo2#buildsrc: OK
-MouseFM#nebbiolo2#checksrc: OK
+MouseFM#nebbiolo2#checksrc: ERROR
 MPAC#nebbiolo2#install: OK
 MPAC#nebbiolo2#buildsrc: OK
 MPAC#nebbiolo2#checksrc: WARNINGS
@@ -4370,14 +4370,14 @@ MsBackendMassbank#nebbiolo2#install: OK
 MsBackendMassbank#nebbiolo2#buildsrc: OK
 MsBackendMassbank#nebbiolo2#checksrc: OK
 MsBackendMassIVE#nebbiolo2#install: OK
-MsBackendMassIVE#nebbiolo2#buildsrc: ERROR
-MsBackendMassIVE#nebbiolo2#checksrc: skipped
+MsBackendMassIVE#nebbiolo2#buildsrc: OK
+MsBackendMassIVE#nebbiolo2#checksrc: ERROR
 MsBackendMetaboLights#nebbiolo2#install: OK
 MsBackendMetaboLights#nebbiolo2#buildsrc: ERROR
 MsBackendMetaboLights#nebbiolo2#checksrc: skipped
 MsBackendMetabolomicsWorkbench#nebbiolo2#install: OK
 MsBackendMetabolomicsWorkbench#nebbiolo2#buildsrc: OK
-MsBackendMetabolomicsWorkbench#nebbiolo2#checksrc: OK
+MsBackendMetabolomicsWorkbench#nebbiolo2#checksrc: ERROR
 MsBackendMgf#nebbiolo2#install: OK
 MsBackendMgf#nebbiolo2#buildsrc: OK
 MsBackendMgf#nebbiolo2#checksrc: OK
@@ -4403,8 +4403,8 @@ MsExperiment#nebbiolo2#install: OK
 MsExperiment#nebbiolo2#buildsrc: OK
 MsExperiment#nebbiolo2#checksrc: OK
 MsExperimentStash#nebbiolo2#install: OK
-MsExperimentStash#nebbiolo2#buildsrc: OK
-MsExperimentStash#nebbiolo2#checksrc: ERROR
+MsExperimentStash#nebbiolo2#buildsrc: ERROR
+MsExperimentStash#nebbiolo2#checksrc: skipped
 MsFeatures#nebbiolo2#install: OK
 MsFeatures#nebbiolo2#buildsrc: OK
 MsFeatures#nebbiolo2#checksrc: OK
@@ -4664,8 +4664,8 @@ ngsReports#nebbiolo2#install: OK
 ngsReports#nebbiolo2#buildsrc: OK
 ngsReports#nebbiolo2#checksrc: OK
 nipalsMCIA#nebbiolo2#install: OK
-nipalsMCIA#nebbiolo2#buildsrc: ERROR
-nipalsMCIA#nebbiolo2#checksrc: skipped
+nipalsMCIA#nebbiolo2#buildsrc: OK
+nipalsMCIA#nebbiolo2#checksrc: OK
 nnNorm#nebbiolo2#install: OK
 nnNorm#nebbiolo2#buildsrc: OK
 nnNorm#nebbiolo2#checksrc: OK
@@ -4782,7 +4782,7 @@ omicsGMF#nebbiolo2#buildsrc: OK
 omicsGMF#nebbiolo2#checksrc: WARNINGS
 OmicsMLRepoR#nebbiolo2#install: OK
 OmicsMLRepoR#nebbiolo2#buildsrc: OK
-OmicsMLRepoR#nebbiolo2#checksrc: OK
+OmicsMLRepoR#nebbiolo2#checksrc: ERROR
 OMICsPCA#nebbiolo2#install: OK
 OMICsPCA#nebbiolo2#buildsrc: ERROR
 OMICsPCA#nebbiolo2#checksrc: skipped
@@ -4824,7 +4824,7 @@ onlineFDR#nebbiolo2#buildsrc: OK
 onlineFDR#nebbiolo2#checksrc: OK
 ontoProc#nebbiolo2#install: OK
 ontoProc#nebbiolo2#buildsrc: OK
-ontoProc#nebbiolo2#checksrc: ERROR
+ontoProc#nebbiolo2#checksrc: OK
 ontoProc2#nebbiolo2#install: OK
 ontoProc2#nebbiolo2#buildsrc: OK
 ontoProc2#nebbiolo2#checksrc: WARNINGS
@@ -4869,7 +4869,7 @@ orthoRibbon#nebbiolo2#buildsrc: OK
 orthoRibbon#nebbiolo2#checksrc: OK
 orthos#nebbiolo2#install: OK
 orthos#nebbiolo2#buildsrc: OK
-orthos#nebbiolo2#checksrc: OK
+orthos#nebbiolo2#checksrc: TIMEOUT
 OSAT#nebbiolo2#install: OK
 OSAT#nebbiolo2#buildsrc: OK
 OSAT#nebbiolo2#checksrc: OK
@@ -5088,7 +5088,7 @@ PhosR#nebbiolo2#buildsrc: OK
 PhosR#nebbiolo2#checksrc: OK
 phylobar#nebbiolo2#install: OK
 phylobar#nebbiolo2#buildsrc: OK
-phylobar#nebbiolo2#checksrc: ERROR
+phylobar#nebbiolo2#checksrc: OK
 PhyloProfile#nebbiolo2#install: OK
 PhyloProfile#nebbiolo2#buildsrc: OK
 PhyloProfile#nebbiolo2#checksrc: OK
@@ -5677,8 +5677,8 @@ ReUseData#nebbiolo2#checksrc: OK
 rexposome#nebbiolo2#install: OK
 rexposome#nebbiolo2#buildsrc: OK
 rexposome#nebbiolo2#checksrc: WARNINGS
-rfaRm#nebbiolo2#install: ERROR
-rfaRm#nebbiolo2#buildsrc: ERROR
+rfaRm#nebbiolo2#install: OK
+rfaRm#nebbiolo2#buildsrc: TIMEOUT
 rfaRm#nebbiolo2#checksrc: skipped
 Rfastp#nebbiolo2#install: OK
 Rfastp#nebbiolo2#buildsrc: OK
@@ -6663,7 +6663,7 @@ SpatialExperimentIO#nebbiolo2#buildsrc: OK
 SpatialExperimentIO#nebbiolo2#checksrc: OK
 spatialFDA#nebbiolo2#install: OK
 spatialFDA#nebbiolo2#buildsrc: OK
-spatialFDA#nebbiolo2#checksrc: OK
+spatialFDA#nebbiolo2#checksrc: TIMEOUT
 SpatialFeatureExperiment#nebbiolo2#install: OK
 SpatialFeatureExperiment#nebbiolo2#buildsrc: OK
 SpatialFeatureExperiment#nebbiolo2#checksrc: ERROR
@@ -7158,7 +7158,7 @@ topGO#nebbiolo2#buildsrc: OK
 topGO#nebbiolo2#checksrc: WARNINGS
 toppgene#nebbiolo2#install: OK
 toppgene#nebbiolo2#buildsrc: OK
-toppgene#nebbiolo2#checksrc: ERROR
+toppgene#nebbiolo2#checksrc: OK
 ToxicoGx#nebbiolo2#install: OK
 ToxicoGx#nebbiolo2#buildsrc: OK
 ToxicoGx#nebbiolo2#checksrc: OK
@@ -7430,8 +7430,8 @@ Voyager#nebbiolo2#install: OK
 Voyager#nebbiolo2#buildsrc: OK
 Voyager#nebbiolo2#checksrc: OK
 VplotR#nebbiolo2#install: OK
-VplotR#nebbiolo2#buildsrc: OK
-VplotR#nebbiolo2#checksrc: OK
+VplotR#nebbiolo2#buildsrc: ERROR
+VplotR#nebbiolo2#checksrc: skipped
 vsclust#nebbiolo2#install: OK
 vsclust#nebbiolo2#buildsrc: OK
 vsclust#nebbiolo2#checksrc: WARNINGS

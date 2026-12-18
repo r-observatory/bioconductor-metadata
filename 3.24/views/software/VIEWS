@@ -4097,11 +4097,11 @@ git_last_commit: 66315e1
 git_last_commit_date: 2026-12-14
 Date/Publication: 2026-12-15
 source.ver: src/contrib/AnnotationHub_4.4.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/AnnotationHub_4.4.0.zip
+win.binary.ver: bin/windows/contrib/4.6/AnnotationHub_4.4.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationHub_4.4.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationHub_4.4.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/AnnotationHub_4.4.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/AnnotationHub_4.4.1.tgz
 vignettes: vignettes/AnnotationHub/inst/doc/AnnotationHub-HOWTO.html,
         vignettes/AnnotationHub/inst/doc/AnnotationHub.html,
         vignettes/AnnotationHub/inst/doc/TroubleshootingTheHubs.html
@@ -8774,7 +8774,7 @@ hasNEWS: TRUE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/benchdamic/inst/doc/intro.R
-dependencyCount: 356
+dependencyCount: 348
 
 Package: BenchHub
 Version: 1.0.0
@@ -9170,11 +9170,11 @@ git_last_commit: 850aa9f
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/BgeeDB_2.40.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/BgeeDB_2.39.6.zip
+win.binary.ver: bin/windows/contrib/4.6/BgeeDB_2.40.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BgeeDB_2.39.6.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BgeeDB_2.40.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/BgeeDB_2.39.6.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/BgeeDB_2.40.1.tgz
 vignettes: vignettes/BgeeDB/inst/doc/BgeeDB_Manual.html
 vignetteTitles: BgeeDB,, an R package for retrieval of curated
         expression datasets and for gene list enrichment tests
@@ -10034,7 +10034,7 @@ suggestsMe: ExpoRiskR, GEOfastq, packFinder, preciseTAD,
 dependencyCount: 77
 
 Package: BiocDuckDB
-Version: 1.0.11
+Version: 1.0.13
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, DuckDBArray,
         DuckDBGRanges
 Imports: BiocGenerics, BiocParallel, Matrix, S4Vectors, IRanges,
@@ -10048,7 +10048,7 @@ Suggests: knitr, rmarkdown, BiocStyle, testthat, jsonvalidate,
         S4Arrays, SpatialExperiment, DuckDBSpatial, ExperimentHub,
         HDF5Array, ZarrArray, irlba, scater, airway, scRNAseq
 License: MIT + file LICENSE
-MD5sum: 549ce12d52fe083044c9535eb02cea29
+MD5sum: 85d20cfb0c1198725d71e2e821c7e9fa
 NeedsCompilation: no
 Title: Bioconductor DuckDB Integration and High-Level I/O
 Description: Integration package providing high-level Parquet I/O
@@ -10071,10 +10071,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/BiocDuckDB/issues
 git_url: https://git.bioconductor.org/packages/BiocDuckDB
 git_branch: RELEASE_3_24
-git_last_commit: 9efeaf6
-git_last_commit_date: 2026-12-14
-Date/Publication: 2026-12-14
-source.ver: src/contrib/BiocDuckDB_1.0.11.tar.gz
+git_last_commit: 25deb9a
+git_last_commit_date: 2026-12-16
+Date/Publication: 2026-12-16
+source.ver: src/contrib/BiocDuckDB_1.0.13.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocDuckDB_0.99.34.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.8.tgz
@@ -10827,9 +10827,9 @@ git_last_commit: 77c151e
 git_last_commit_date: 2026-12-14
 Date/Publication: 2026-12-15
 source.ver: src/contrib/BiocParallel_1.48.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/BiocParallel_1.48.0.zip
+win.binary.ver: bin/windows/contrib/4.6/BiocParallel_1.48.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BiocParallel_1.48.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BiocParallel_1.48.1.tgz
 mac.binary.sonoma-arm64.ver:
         bin/macosx/sonoma-arm64/contrib/4.6/BiocParallel_1.47.0.tgz
 vignettes:
@@ -11624,11 +11624,11 @@ git_last_commit: 936baf3
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/biocthis_1.24.25.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/biocthis_1.24.0.zip
+win.binary.ver: bin/windows/contrib/4.6/biocthis_1.24.25.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/biocthis_1.24.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/biocthis_1.24.25.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/biocthis_1.24.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/biocthis_1.24.25.tgz
 vignettes: vignettes/biocthis/inst/doc/biocthis_dev_notes.html,
         vignettes/biocthis/inst/doc/biocthis_dev_scripts_es.html,
         vignettes/biocthis/inst/doc/biocthis_dev_scripts.html,
@@ -13124,11 +13124,11 @@ git_last_commit: 8e707c1
 git_last_commit_date: 2026-12-14
 Date/Publication: 2026-12-15
 source.ver: src/contrib/bluster_1.24.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/bluster_1.24.0.zip
+win.binary.ver: bin/windows/contrib/4.6/bluster_1.24.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/bluster_1.24.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/bluster_1.24.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/bluster_1.24.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/bluster_1.24.1.tgz
 vignettes: vignettes/bluster/inst/doc/clusterRows.html,
         vignettes/bluster/inst/doc/diagnostics.html
 vignetteTitles: 1. Clustering algorithms, 2. Clustering diagnostics
@@ -30179,11 +30179,11 @@ git_last_commit: d27e441
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/derfinder_1.48.4.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/derfinder_1.48.0.zip
+win.binary.ver: bin/windows/contrib/4.6/derfinder_1.48.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/derfinder_1.48.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/derfinder_1.48.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/derfinder_1.48.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/derfinder_1.48.4.tgz
 vignettes: vignettes/derfinder/inst/doc/derfinder-quickstart.html,
         vignettes/derfinder/inst/doc/derfinder-users-guide.html
 vignetteTitles: derfinder quick start guide, derfinder users guide
@@ -30234,11 +30234,11 @@ git_last_commit: a962288
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/derfinderHelper_1.48.3.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/derfinderHelper_1.48.0.zip
+win.binary.ver: bin/windows/contrib/4.6/derfinderHelper_1.48.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/derfinderHelper_1.48.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/derfinderHelper_1.48.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/derfinderHelper_1.48.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/derfinderHelper_1.48.3.tgz
 vignettes: vignettes/derfinderHelper/inst/doc/derfinderHelper.html
 vignetteTitles: Introduction to derfinderHelper
 hasREADME: FALSE
@@ -30289,11 +30289,11 @@ git_last_commit: a956481
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/derfinderPlot_1.48.4.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/derfinderPlot_1.47.0.zip
+win.binary.ver: bin/windows/contrib/4.6/derfinderPlot_1.48.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/derfinderPlot_1.47.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/derfinderPlot_1.48.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/derfinderPlot_1.47.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/derfinderPlot_1.48.4.tgz
 vignettes: vignettes/derfinderPlot/inst/doc/derfinderPlot.html
 vignetteTitles: Introduction to derfinderPlot
 hasREADME: FALSE
@@ -33892,7 +33892,7 @@ Rfiles: vignettes/DuckDBArray/inst/doc/DuckDBArray-backend.R,
         vignettes/DuckDBArray/inst/doc/DuckDBArray.R
 
 Package: DuckDBDataFrame
-Version: 1.0.13
+Version: 1.0.15
 Depends: R (>= 4.6.0), methods, stats, S4Vectors, IRanges
 Imports: tools, bit64, BiocGenerics, S4Arrays, SparseArray,
         DelayedArray, Matrix, DBI, rlang, dplyr, dbplyr, duckdb, arrow,
@@ -33900,7 +33900,7 @@ Imports: tools, bit64, BiocGenerics, S4Arrays, SparseArray,
 Suggests: knitr, rmarkdown, BiocStyle, testthat, nanoarrow, nanoparquet
 License: MIT + file LICENSE
 Archs: x64
-MD5sum: eeb78e37eaa00d0e80cfdffb532d2496
+MD5sum: 79a56b6d8a1ae149d6fd4fa1e8c89214
 NeedsCompilation: no
 Title: DuckDB-Backed DataFrame and Table Structures
 Description: Provides DuckDB-backed implementations of core tabular
@@ -33919,10 +33919,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBDataFrame/issues
 git_url: https://git.bioconductor.org/packages/DuckDBDataFrame
 git_branch: RELEASE_3_24
-git_last_commit: c514125
-git_last_commit_date: 2026-12-12
-Date/Publication: 2026-12-13
-source.ver: src/contrib/DuckDBDataFrame_1.0.13.tar.gz
+git_last_commit: 1a12edc
+git_last_commit_date: 2026-12-16
+Date/Publication: 2026-12-16
+source.ver: src/contrib/DuckDBDataFrame_1.0.15.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBDataFrame_0.99.35.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBDataFrame_1.0.11.tgz
@@ -33941,14 +33941,14 @@ Rfiles: vignettes/DuckDBDataFrame/inst/doc/DuckDBDataFrame-design.R,
         vignettes/DuckDBDataFrame/inst/doc/DuckDBDataFrame.R
 
 Package: DuckDBGRanges
-Version: 1.0.4
+Version: 1.0.5
 Depends: R (>= 4.6.0), methods, stats, DuckDBDataFrame, GenomicRanges
 Imports: bit64, BiocGenerics, S4Vectors, IRanges, Seqinfo,
         DelayedArray, DBI, dplyr, dbplyr
 Suggests: knitr, rmarkdown, BiocStyle, testthat, microbenchmark, arrow,
         TxDb.Hsapiens.UCSC.hg38.knownGene
 License: MIT + file LICENSE
-MD5sum: 0f0aee034f83a6fe85af313611797c67
+MD5sum: 3f24e8bbc5662c1dd7bd3353d203f752
 NeedsCompilation: no
 Title: DuckDB-Backed GenomicRanges Implementation
 Description: Provides DuckDB-backed implementations of GenomicRanges
@@ -33969,10 +33969,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBGRanges/issues
 git_url: https://git.bioconductor.org/packages/DuckDBGRanges
 git_branch: RELEASE_3_24
-git_last_commit: 7bada3f
+git_last_commit: 5e78262
 git_last_commit_date: 2026-12-15
-Date/Publication: 2026-12-15
-source.ver: src/contrib/DuckDBGRanges_1.0.4.tar.gz
+Date/Publication: 2026-12-16
+source.ver: src/contrib/DuckDBGRanges_1.0.5.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBGRanges_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBGRanges_1.0.1.tgz
@@ -33993,13 +33993,13 @@ Rfiles: vignettes/DuckDBGRanges/inst/doc/DuckDBGRanges-benchmark.R,
         vignettes/DuckDBGRanges/inst/doc/DuckDBGRanges.R
 
 Package: DuckDBSpatial
-Version: 1.0.3
+Version: 1.0.4
 Depends: R (>= 4.6.0), methods, DuckDBDataFrame, sf
 Imports: BiocGenerics, S4Vectors, DBI, dbplyr, dplyr, wk
 Suggests: knitr, rmarkdown, BiocStyle, testthat, jsonlite, lwgeom,
         nanoparquet, blob
 License: MIT + file LICENSE
-MD5sum: 53b07125c7ded46b9e8ee47cbf221f5f
+MD5sum: 4b10f5a55a272b6f0695914309bdb805
 NeedsCompilation: no
 Title: DuckDB-Backed Spatial Data Structures
 Description: Provides DuckDB-backed implementations of spatial data
@@ -34019,10 +34019,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Genentech/DuckDBSpatial/issues
 git_url: https://git.bioconductor.org/packages/DuckDBSpatial
 git_branch: RELEASE_3_24
-git_last_commit: 300af5f
-git_last_commit_date: 2026-12-13
-Date/Publication: 2026-12-14
-source.ver: src/contrib/DuckDBSpatial_1.0.3.tar.gz
+git_last_commit: d4c4b20
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-16
+source.ver: src/contrib/DuckDBSpatial_1.0.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DuckDBSpatial_1.0.2.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBSpatial_1.0.2.tgz
@@ -56337,14 +56337,14 @@ suggestsMe: SCpubr
 dependencyCount: 153
 
 Package: inferRecom
-Version: 1.0.0
+Version: 1.0.1
 Depends: R (>= 4.6.0), VariantAnnotation, GenomicRanges, S4Vectors
 Imports: methods, utils, Biostrings, IRanges, snpStats, BiocParallel,
         dplyr, stats, tools
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown, BiocStyle,
         rtracklayer, trackViewer
 License: GPL (>= 3)
-MD5sum: 782b6f4604ace264d898a03a4ec9346b
+MD5sum: 6723b9646600eb540f85ff5ec249c772
 NeedsCompilation: no
 Title: Homologous Recombination Detection in Nuclear Families
 Description: This package implements a nuclear family-based algorithm
@@ -56374,10 +56374,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/catherinefayemahoney/inferRecom/issues
 git_url: https://git.bioconductor.org/packages/inferRecom
 git_branch: RELEASE_3_24
-git_last_commit: dd81292
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/inferRecom_1.0.0.tar.gz
+git_last_commit: cffa370
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-16
+source.ver: src/contrib/inferRecom_1.0.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/inferRecom_1.0.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/inferRecom_1.0.0.tgz
@@ -65112,11 +65112,11 @@ git_last_commit: fe51d2e
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/megadepth_1.24.10.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/megadepth_1.23.0.zip
+win.binary.ver: bin/windows/contrib/4.6/megadepth_1.24.10.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/megadepth_1.23.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/megadepth_1.24.10.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/megadepth_1.23.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/megadepth_1.24.10.tgz
 vignettes: vignettes/megadepth/inst/doc/megadepth.html
 vignetteTitles: megadepth quick start guide
 hasREADME: FALSE
@@ -67623,7 +67623,7 @@ hasINSTALL: FALSE
 hasLICENSE: FALSE
 Rfiles: vignettes/MethylSeekR/inst/doc/MethylSeekR.R
 suggestsMe: methylPipe, RnBeads
-dependencyCount: 82
+dependencyCount: 83
 
 Package: methylSig
 Version: 1.26.0
@@ -74565,17 +74565,17 @@ suggestsMe: BatchQC, BiocGenerics, CNVRanger, funOmics, maftools,
 dependencyCount: 51
 
 Package: MultiAssaySpatialExperiment
-Version: 1.0.2
+Version: 1.0.3
 Depends: R (>= 4.6.0), methods, MultiAssayExperiment
 Imports: tools, BiocGenerics, BiocParallel, S4Vectors, MatrixGenerics,
         SummarizedExperiment, SingleCellExperiment, SpatialExperiment,
         sf
 Suggests: knitr, rmarkdown, BiocStyle, testthat, arrow, DropletUtils,
-        jsonlite, sfarrow, terra, ggplot2, Matrix, RBioFormats,
-        SpatialFeatureExperiment, spatialdataR, duckspatial, DBI,
-        spdep, zellkonverter
+        jsonlite, sfarrow, terra, ggplot2, Matrix, DelayedArray,
+        RBioFormats, SpatialFeatureExperiment, spatialdataR,
+        duckspatial, DBI, spdep, zellkonverter
 License: MIT + file LICENSE
-MD5sum: 1121074e061d21d0125ec5d947322c97
+MD5sum: 876bb5bea09ee830f579f7fd67c145ac
 NeedsCompilation: no
 Title: Multi-Assay Experiment with Spatial Context
 Description: Extends MultiAssayExperiment with spatial context elements
@@ -74596,10 +74596,10 @@ BugReports:
 git_url:
         https://git.bioconductor.org/packages/MultiAssaySpatialExperiment
 git_branch: RELEASE_3_24
-git_last_commit: 1b88a26
-git_last_commit_date: 2026-12-02
-Date/Publication: 2026-12-03
-source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.2.tar.gz
+git_last_commit: e3b150a
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-16
+source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.3.tar.gz
 win.binary.ver:
         bin/windows/contrib/4.6/MultiAssaySpatialExperiment_1.0.2.zip
 mac.binary.big-sur-x86_64.ver:
@@ -89428,11 +89428,11 @@ git_last_commit: b7a4016
 git_last_commit_date: 2026-12-13
 Date/Publication: 2026-12-14
 source.ver: src/contrib/qsvaR_1.18.2.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/qsvaR_1.18.0.zip
+win.binary.ver: bin/windows/contrib/4.6/qsvaR_1.18.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/qsvaR_1.18.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/qsvaR_1.18.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/qsvaR_1.18.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/qsvaR_1.18.2.tgz
 vignettes: vignettes/qsvaR/inst/doc/Intro_qsvaR.html
 vignetteTitles: Introduction to qsvaR
 hasREADME: FALSE
@@ -92832,10 +92832,11 @@ git_last_commit: 7c3b4a8
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/recount_1.40.4.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/recount_1.40.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/recount_1.40.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/recount_1.40.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/recount_1.40.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/recount_1.40.4.tgz
 vignettes: vignettes/recount/inst/doc/recount-quickstart.html,
         vignettes/recount/inst/doc/SRP009615-results.html
 vignetteTitles: recount quick start guide, Basic DESeq2 results
@@ -93491,6 +93492,7 @@ Suggests: BiocManager, biovizBase, bumphunter (>= 1.7.6), derfinderPlot
         ggplot2, grid, gridExtra, IRanges, mgcv, pasilla, pheatmap,
         RColorBrewer, TxDb.Hsapiens.UCSC.hg19.knownGene, whisker
 License: Artistic-2.0
+Archs: x64
 MD5sum: 291f683c7a0b3d370392e6b3817dd4dc
 NeedsCompilation: no
 Title: Generate HTML or PDF reports for a set of genomic regions or
@@ -93521,11 +93523,11 @@ git_last_commit: 7437cf1
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/regionReport_1.48.2.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/regionReport_1.47.0.zip
+win.binary.ver: bin/windows/contrib/4.6/regionReport_1.48.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/regionReport_1.47.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/regionReport_1.48.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/regionReport_1.47.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/regionReport_1.48.2.tgz
 vignettes: vignettes/regionReport/inst/doc/bumphunterExample.html,
         vignettes/regionReport/inst/doc/regionReport.html
 vignetteTitles: Example report using bumphunter results, Introduction
@@ -93549,7 +93551,6 @@ Imports: SingleCellExperiment, SummarizedExperiment, htmlwidgets,
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown, markdown, BiocStyle,
         SpatialExperiment, SeuratObject, anndataR, crosstalk, DT
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 4f36c90d6e580ba70b5ff8ebec3e0c73
 NeedsCompilation: no
 Title: Interactive WebGL Scatterplots for Biological Data Exploration
@@ -93765,6 +93766,7 @@ Imports: Biobase,hwriter,Category,GOstats,limma(>=
 Suggests: RUnit, ALL, hgu95av2.db, org.Mm.eg.db, shiny, pasilla,
         org.Sc.sgd.db, rmarkdown, markdown
 License: Artistic-2.0
+Archs: x64
 MD5sum: 3e5f065e0d1a1cb70a7f7b93df07bcf0
 NeedsCompilation: no
 Title: Tools for making reports in various formats
@@ -93826,7 +93828,6 @@ Depends: R (>= 3.5.1), GenomicRanges (>= 1.30.0), Rsamtools (>=
         (>= 0.18.0), graphics, grDevices, utils
 Suggests: rmarkdown, knitr, testthat
 License: GPL-3
-Archs: x64
 MD5sum: 8c3dd19e58e3d6c81b9559b71a1a823b
 NeedsCompilation: no
 Title: Replicate oriented Visualization of a genomic region
@@ -98518,11 +98519,11 @@ git_last_commit: f8c903d
 git_last_commit_date: 2026-12-14
 Date/Publication: 2026-12-15
 source.ver: src/contrib/rtracklayer_1.74.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/rtracklayer_1.74.0.zip
+win.binary.ver: bin/windows/contrib/4.6/rtracklayer_1.74.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/rtracklayer_1.74.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/rtracklayer_1.74.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/rtracklayer_1.74.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/rtracklayer_1.74.1.tgz
 vignettes: vignettes/rtracklayer/inst/doc/rtracklayer.pdf
 vignetteTitles: rtracklayer
 hasREADME: FALSE
@@ -98981,7 +98982,7 @@ suggestsMe: TRONCO
 dependencyCount: 54
 
 Package: S4Arrays
-Version: 1.14.2
+Version: 1.14.3
 Depends: R (>= 4.3.0), methods, Matrix, abind, BiocGenerics (>=
         0.45.2), S4Vectors (>= 0.47.6), IRanges
 Imports: stats
@@ -98989,7 +98990,7 @@ LinkingTo: S4Vectors
 Suggests: BiocParallel, SparseArray (>= 0.0.4), DelayedArray,
         HDF5Array, testthat, knitr, rmarkdown, BiocStyle
 License: Artistic-2.0
-MD5sum: 66e23f533aef143e1e4cf01569e31d38
+MD5sum: b22d4711281527afca091cb350966332
 NeedsCompilation: yes
 Title: Foundation of array-like containers in Bioconductor
 Description: The S4Arrays package defines the Array virtual class to be
@@ -99009,10 +99010,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/S4Arrays/issues
 git_url: https://git.bioconductor.org/packages/S4Arrays
 git_branch: RELEASE_3_24
-git_last_commit: 152b56c
-git_last_commit_date: 2026-12-14
-Date/Publication: 2026-12-15
-source.ver: src/contrib/S4Arrays_1.14.2.tar.gz
+git_last_commit: fc5aad7
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-16
+source.ver: src/contrib/S4Arrays_1.14.3.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/S4Arrays_1.14.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/S4Arrays_1.14.0.tgz
@@ -108012,11 +108013,11 @@ git_last_commit: e866860
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/singleCellTK_2.24.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/singleCellTK_2.24.0.zip
+win.binary.ver: bin/windows/contrib/4.6/singleCellTK_2.24.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/singleCellTK_2.24.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/singleCellTK_2.24.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/singleCellTK_2.24.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/singleCellTK_2.24.1.tgz
 vignettes: vignettes/singleCellTK/inst/doc/singleCellTK.html
 vignetteTitles: 1. Introduction to singleCellTK
 hasREADME: FALSE
@@ -108599,14 +108600,14 @@ Rfiles: vignettes/SLqPCR/inst/doc/SLqPCR.R
 dependencyCount: 1
 
 Package: SMAD
-Version: 1.30.0
+Version: 1.30.1
 Depends: R (>= 4.5.0)
 Imports: data.table, dplyr, magrittr (>= 1.5), Rcpp (>= 1.0.0),
         RcppAlgos, stats, tidyr, utils
 LinkingTo: Rcpp
 Suggests: BiocStyle, knitr, rmarkdown, testthat
 License: MIT + file LICENSE
-MD5sum: 403c0a8a905840cb69fd3d3c3ee000ed
+MD5sum: f00a629246753536ab861b6f02cfd560
 NeedsCompilation: yes
 Title: Statistical Modelling of AP-MS Data (SMAD)
 Description: Assigning probability scores to protein interactions
@@ -108614,7 +108615,7 @@ Description: Assigning probability scores to protein interactions
         expriments to infer protein-protein interactions. The output
         would facilitate non-specific background removal as
         contaminants are commonly found in AP-MS data.
-biocViews: MassSpectrometry, Proteomics, Software
+biocViews: MassSpectrometry, Proteomics, Software, Network
 Author: Qingzhou Zhang [aut, cre] (ORCID:
         <https://orcid.org/0000-0001-9540-2624>)
 Maintainer: Qingzhou Zhang <zqzneptune@hotmail.com>
@@ -108623,10 +108624,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/zqzneptune/SMAD/issues
 git_url: https://git.bioconductor.org/packages/SMAD
 git_branch: RELEASE_3_24
-git_last_commit: 96404eb
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/SMAD_1.30.0.tar.gz
+git_last_commit: 2329c21
+git_last_commit_date: 2026-12-15
+Date/Publication: 2026-12-16
+source.ver: src/contrib/SMAD_1.30.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/SMAD_1.30.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/SMAD_1.30.0.tgz
@@ -120118,11 +120119,11 @@ git_last_commit: 9438d3a
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-15
 source.ver: src/contrib/TREG_1.18.2.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/TREG_1.18.0.zip
+win.binary.ver: bin/windows/contrib/4.6/TREG_1.18.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/TREG_1.18.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/TREG_1.18.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/TREG_1.18.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/TREG_1.18.2.tgz
 vignettes:
         vignettes/TREG/inst/doc/finding_Total_RNA_Expression_Genes.html
 vignetteTitles: How to find Total RNA Expression Genes (TREGs)
@@ -123284,11 +123285,11 @@ git_last_commit: 059a3d1
 git_last_commit_date: 2026-12-13
 Date/Publication: 2026-12-14
 source.ver: src/contrib/visiumStitched_1.6.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/visiumStitched_1.6.0.zip
+win.binary.ver: bin/windows/contrib/4.6/visiumStitched_1.6.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/visiumStitched_1.6.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/visiumStitched_1.6.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/visiumStitched_1.6.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/visiumStitched_1.6.1.tgz
 vignettes: vignettes/visiumStitched/inst/doc/misc.html,
         vignettes/visiumStitched/inst/doc/visiumStitched.html
 vignetteTitles: Miscellaneous notes, Introduction to visiumStitched
