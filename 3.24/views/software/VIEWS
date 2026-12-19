@@ -4165,7 +4165,7 @@ suggestsMe: AHMassBank, AlphaMissenseR, autonomics, BgeeCall, Chicago,
 dependencyCount: 67
 
 Package: AnnotationHubData
-Version: 1.43.1
+Version: 1.44.1
 Depends: R (>= 3.2.2), methods, utils, S4Vectors (>= 0.7.21), IRanges
         (>= 2.3.23), GenomicRanges, AnnotationHub (>= 2.15.15)
 Imports: GenomicFeatures, Rsamtools, rtracklayer, BiocGenerics,
@@ -4176,7 +4176,7 @@ Imports: GenomicFeatures, Rsamtools, rtracklayer, BiocGenerics,
 Suggests: RUnit, knitr, BiocStyle, grasp2db, GenomeInfoDbData,
         rmarkdown, HubPub
 License: Artistic-2.0
-MD5sum: b22884a06a6476b9d0d20a705c5cbebc
+MD5sum: 8e65fd5fa3f0271f2a42967c614eab84
 NeedsCompilation: no
 Title: Transform public data resources into Bioconductor Data
         Structures
@@ -4191,11 +4191,11 @@ Maintainer: Bioconductor Package Maintainer
         <maintainer@bioconductor.org>
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/AnnotationHubData
-git_branch: devel
-git_last_commit: 5b7bbbd
-git_last_commit_date: 2026-10-26
-Date/Publication: 2026-10-26
-source.ver: src/contrib/AnnotationHubData_1.43.1.tar.gz
+git_branch: RELEASE_3_24
+git_last_commit: 82d40a2
+git_last_commit_date: 2026-12-17
+Date/Publication: 2026-12-17
+source.ver: src/contrib/AnnotationHubData_1.44.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/AnnotationHubData_1.43.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationHubData_1.43.1.tgz
@@ -10077,9 +10077,9 @@ Date/Publication: 2026-12-16
 source.ver: src/contrib/BiocDuckDB_1.0.13.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocDuckDB_0.99.34.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.8.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/BiocDuckDB_1.0.13.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/BiocDuckDB_1.0.8.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/BiocDuckDB_1.0.13.tgz
 vignettes: vignettes/BiocDuckDB/inst/doc/BiocDuckDB-benchmark.html,
         vignettes/BiocDuckDB/inst/doc/BiocDuckDB.html
 vignetteTitles: 2. Benchmarking BiocDuckDB, 1. Introduction to
@@ -10378,10 +10378,10 @@ importsMe: a4Preproc, affycoretools, affylmGUI, alabaster.bumpy,
         locuszoomr, oncoPredict, revert, RNAseqQC, Signac, TaxaNorm,
         TmCalculator, toxpiR, treediff, TSdeeplearning, vennDiagramLab
 suggestsMe: acde, adverSCarial, aggregateBioVar, AIMS, AlphaMissenseR,
-        ASSET, ASURAT, BaalChIP, baySeq, bigmelon, BiocStyle,
-        biocViews, biosigner, BLMA, BloodGen3Module, bnem, borealis,
-        BUScorrect, BUSseq, CAFE, CAMERA, CausalR, ccrepe, CDI,
-        cellmigRation, CexoR, chihaya, ChIPanalyser, ChIPXpress,
+        ASSET, ASURAT, BaalChIP, baySeq, bigmelon, BiocParallel,
+        BiocStyle, biocViews, biosigner, BLMA, BloodGen3Module, bnem,
+        borealis, BUScorrect, BUSseq, CAFE, CAMERA, CausalR, ccrepe,
+        CDI, cellmigRation, CexoR, chihaya, ChIPanalyser, ChIPXpress,
         CHRONOS, cleanUpdTSeq, clipper, ClustAll, clustComp,
         CNORfeeder, CNORfuzzy, consensus, cosmiq, COSNet, cpvSNP,
         crumblr, cypress, DEsubs, DExMA, DMRcaller, DMRcate, DNAcycP2,
@@ -10418,7 +10418,7 @@ suggestsMe: acde, adverSCarial, aggregateBioVar, AIMS, AlphaMissenseR,
         healthyControlsPresenceChecker, microRNAome, RegParallel,
         scMultiome, sesameData, xcoredata, ExpHunterSuite, adjclust,
         aroma.affymetrix, ggpicrust2, gkmSVM, GSEMA, inDAGO, MarZIC,
-        pagoda2, polyRAD, BiocParallel
+        pagoda2, polyRAD
 dependencyCount: 5
 
 Package: biocGraph
@@ -10930,8 +10930,8 @@ suggestsMe: alabaster.mae, beachmat, BiocNeighbors, cliqueMS,
         TFutils, TileDBArray, TrajectoryUtils, TSCAN, universalmotif,
         xcore, MethylAidData, Single.mTEC.Transcriptomes,
         TENxBrainData, TENxPBMCData, CAGEWorkflow, bioLeak, clustermq,
-        conos, easybio, easyEWAS, futurize, IOBR, pagoda2, phase1RMD,
-        RaMS, robin, survBootOutliers, SVG, wrTopDownFrag
+        conos, easybio, easyEWAS, easyLSEA, futurize, IOBR, pagoda2,
+        phase1RMD, RaMS, robin, survBootOutliers, SVG, wrTopDownFrag
 dependencyCount: 12
 
 Package: BiocPkgDash
@@ -11296,44 +11296,45 @@ suggestsMe: ACE, ADAM, ADAMgui, ADImpute, AffiXcan, affycoretools,
         bioCancer, BioCartaImage, BiocAzul, BiocBaseUtils, BiocBook,
         BiocBuildReporter, BiocCheck, BiocFHIR, BiocFileCache,
         BiocHail, BiocHubsShiny, BiocIO, BiocMaintainerApp, biocmake,
-        BiocNeighbors, BioCor, BiocPkgDash, BiocPkgTools, biocroxytest,
-        BiocSet, BiocSingular, BiocSklearn, biocthis, biocViews, biodb,
-        biomaRt, biomformat, BioNAR, BioNERO, biosigner, Biostrings,
-        biotmle, biscuiteer, blacksheepr, blase, blima, bluster, bnbc,
-        bnem, BOBaFIT, borealis, branchpointer, breakpointR,
-        BreastSubtypeR, brendaDb, BREW3R.r, BridgeDbR, BrowserViz,
-        BSgenomeForge, bsseq, bugsigdbr, BUMHMM, BumpyMatrix,
-        BUScorrect, BUSpaRse, BUSseq, CAFE, CAGEfightR, cageminer,
-        CAGEr, CalibraCurve, CaMutQC, canceR, cardelino, Cardinal,
-        CardinalIO, CARDspa, carnation, CARNIVAL, CATALYST, CatsCradle,
-        cbaf, cBioPortalData, CBN2Path, CBNplot, cbpManager, CCAFE,
-        ccfindR, ccImpute, CCPlotR, ccrepe, CDI, celda, CellBarcode,
-        cellbaseR, CellBench, CelliD, cellity, CellMapper, CellMentor,
-        cellmig, CellMixS, cellxgenedp, censcyt, Cepo, CexoR, cfdnakit,
-        cfDNAPro, cfTools, ChemmineOB, ChemmineR, chevreulPlot,
-        chevreulProcess, chevreulShiny, Chicago, chihaya, chipenrich,
-        ChIPexoQual, ChIPpeakAnno, ChIPQC, chipseq, Chromatograms,
-        ChromSCape, cigarillo, CIMICE, CircSeqAlignTk, CiteFuse,
-        ClassifyR, cleanUpdTSeq, CleanUpRNAseq, cleaver, clevRvis,
-        clipper, cliProfiler, ClonalSim, ClustAll, clusterExperiment,
-        ClusterFoldSimilarity, clusterSeq, ClusterSignificance,
-        clustifyr, ClustIRR, clustSIGNAL, cmapR, CNEr, CNVfilteR,
-        CNVMetrics, CNVRanger, COCOA, CoGAPS, cogeqc, Cogito, comapr,
-        coMethDMR, compcodeR, CompensAID, CompoundDb, compSPOT,
-        concordexR, CONFESS, consensusOV, consensusSeekeR, consICA,
-        CONSTANd, conumee, CopyNumberPlots, Coralysis, coRdon, CoreGx,
-        corral, coseq, CoSIA, cosmiq, covRNA, CPSM, cpvSNP,
-        CrcBiomeScreen, CRISPRball, crisprBase, crisprBowtie,
-        crisprBwa, crisprDesign, crisprScore, CRISPRseek, crisprShiny,
-        CrispRVariants, crisprVerse, crisprViz, crumblr, crupR, csaw,
-        csdR, CSOA, CSSQ, CTdata, CTDquerier, CTexploreR, ctsGE, CTSV,
-        customCMPdb, cydar, cypress, CyTOFpower, CytoGLMM, cytoKernel,
-        cytomapper, CytoMDS, CytoPipeline, CytoPipelineGUI, cytoviewer,
-        dada2, dagLogo, DAMEfinder, damidBind, DaMiRseq, Damsel,
-        dandelionR, DAPAR, dcanr, DCATS, ddPCRclust, decemedip,
-        decompTumor2Sig, decontam, decontX, DeconvoBuddies, deconvR,
-        decoupleR, DeeDeeExperiment, DeepTarget, DEFormats, DegCre,
-        DEGreport, DelayedArray, DelayedDataFrame, DelayedMatrixStats,
+        BiocNeighbors, BioCor, BiocParallel, BiocPkgDash, BiocPkgTools,
+        biocroxytest, BiocSet, BiocSingular, BiocSklearn, biocthis,
+        biocViews, biodb, biomaRt, biomformat, BioNAR, BioNERO,
+        biosigner, Biostrings, biotmle, biscuiteer, blacksheepr, blase,
+        blima, bluster, bnbc, bnem, BOBaFIT, borealis, branchpointer,
+        breakpointR, BreastSubtypeR, brendaDb, BREW3R.r, BridgeDbR,
+        BrowserViz, BSgenomeForge, bsseq, bugsigdbr, BUMHMM,
+        BumpyMatrix, BUScorrect, BUSpaRse, BUSseq, CAFE, CAGEfightR,
+        cageminer, CAGEr, CalibraCurve, CaMutQC, canceR, cardelino,
+        Cardinal, CardinalIO, CARDspa, carnation, CARNIVAL, CATALYST,
+        CatsCradle, cbaf, cBioPortalData, CBN2Path, CBNplot,
+        cbpManager, CCAFE, ccfindR, ccImpute, CCPlotR, ccrepe, CDI,
+        celda, CellBarcode, cellbaseR, CellBench, CelliD, cellity,
+        CellMapper, CellMentor, cellmig, CellMixS, cellxgenedp,
+        censcyt, Cepo, CexoR, cfdnakit, cfDNAPro, cfTools, ChemmineOB,
+        ChemmineR, chevreulPlot, chevreulProcess, chevreulShiny,
+        Chicago, chihaya, chipenrich, ChIPexoQual, ChIPpeakAnno,
+        ChIPQC, chipseq, Chromatograms, ChromSCape, cigarillo, CIMICE,
+        CircSeqAlignTk, CiteFuse, ClassifyR, cleanUpdTSeq,
+        CleanUpRNAseq, cleaver, clevRvis, clipper, cliProfiler,
+        ClonalSim, ClustAll, clusterExperiment, ClusterFoldSimilarity,
+        clusterSeq, ClusterSignificance, clustifyr, ClustIRR,
+        clustSIGNAL, cmapR, CNEr, CNVfilteR, CNVMetrics, CNVRanger,
+        COCOA, CoGAPS, cogeqc, Cogito, comapr, coMethDMR, compcodeR,
+        CompensAID, CompoundDb, compSPOT, concordexR, CONFESS,
+        consensusOV, consensusSeekeR, consICA, CONSTANd, conumee,
+        CopyNumberPlots, Coralysis, coRdon, CoreGx, corral, coseq,
+        CoSIA, cosmiq, covRNA, CPSM, cpvSNP, CrcBiomeScreen,
+        CRISPRball, crisprBase, crisprBowtie, crisprBwa, crisprDesign,
+        crisprScore, CRISPRseek, crisprShiny, CrispRVariants,
+        crisprVerse, crisprViz, crumblr, crupR, csaw, csdR, CSOA, CSSQ,
+        CTdata, CTDquerier, CTexploreR, ctsGE, CTSV, customCMPdb,
+        cydar, cypress, CyTOFpower, CytoGLMM, cytoKernel, cytomapper,
+        CytoMDS, CytoPipeline, CytoPipelineGUI, cytoviewer, dada2,
+        dagLogo, DAMEfinder, damidBind, DaMiRseq, Damsel, dandelionR,
+        DAPAR, dcanr, DCATS, ddPCRclust, decemedip, decompTumor2Sig,
+        decontam, decontX, DeconvoBuddies, deconvR, decoupleR,
+        DeeDeeExperiment, DeepTarget, DEFormats, DegCre, DEGreport,
+        DelayedArray, DelayedDataFrame, DelayedMatrixStats,
         DelayedRandomArray, DelayedTensor, DELocal, DeMixT, demuxmix,
         demuxSNP, DenoIST, densvis, DepecheR, DepInfeR, derfinder,
         derfinderHelper, derfinderPlot, DEScan2, DESpace, DEWSeq,
@@ -11592,7 +11593,7 @@ suggestsMe: ACE, ADAM, ADAMgui, ADImpute, AffiXcan, affycoretools,
         ggBubbles, GSEMA, ipd, ipsRdbs, magmaR, MariNET, MarZIC,
         multiclassPairs, nemoR, net4pg, nfcore.utils, openSkies,
         presto, Rediscover, rjsoncons, rworkflows, SCIntRuler, SRscore,
-        StepReg, StepRegShiny, survrec, TFactSR, tidyGenR, BiocParallel
+        StepReg, StepRegShiny, survrec, TFactSR, tidyGenR
 dependencyCount: 32
 
 Package: biocthis
@@ -30349,7 +30350,7 @@ Rfiles: vignettes/DEScan2/inst/doc/DEScan2.R
 dependencyCount: 132
 
 Package: DESeq2
-Version: 1.54.1
+Version: 1.54.2
 Depends: S4Vectors (>= 0.23.18), IRanges, GenomicRanges,
         SummarizedExperiment (>= 1.1.6)
 Imports: BiocGenerics (>= 0.7.5), Biobase, BiocParallel, matrixStats,
@@ -30360,7 +30361,7 @@ Suggests: testthat, knitr, rmarkdown, vsn, pheatmap, RColorBrewer,
         apeglm, ashr, tximport, tximeta, tximportData, readr, pbapply,
         airway, glmGamPoi, BiocManager
 License: LGPL (>= 3)
-MD5sum: 1923d134813552d925c7e479fd9100ad
+MD5sum: e682118d3a3a2c1b5b94cf941662e63e
 NeedsCompilation: yes
 Title: Differential gene expression analysis based on the negative
         binomial distribution
@@ -30380,10 +30381,10 @@ URL: https://github.com/thelovelab/DESeq2
 VignetteBuilder: knitr, rmarkdown
 git_url: https://git.bioconductor.org/packages/DESeq2
 git_branch: RELEASE_3_24
-git_last_commit: fdea375
-git_last_commit_date: 2026-12-02
-Date/Publication: 2026-12-02
-source.ver: src/contrib/DESeq2_1.54.1.tar.gz
+git_last_commit: 8f41cd4
+git_last_commit_date: 2026-12-17
+Date/Publication: 2026-12-17
+source.ver: src/contrib/DESeq2_1.54.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/DESeq2_1.54.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/DESeq2_1.54.1.tgz
@@ -33973,11 +33974,11 @@ git_last_commit: 5e78262
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-16
 source.ver: src/contrib/DuckDBGRanges_1.0.5.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/DuckDBGRanges_1.0.1.zip
+win.binary.ver: bin/windows/contrib/4.6/DuckDBGRanges_1.0.5.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBGRanges_1.0.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBGRanges_1.0.5.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBGRanges_1.0.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBGRanges_1.0.5.tgz
 vignettes:
         vignettes/DuckDBGRanges/inst/doc/DuckDBGRanges-benchmark.html,
         vignettes/DuckDBGRanges/inst/doc/DuckDBGRanges-design.html,
@@ -34023,11 +34024,11 @@ git_last_commit: d4c4b20
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-16
 source.ver: src/contrib/DuckDBSpatial_1.0.4.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/DuckDBSpatial_1.0.2.zip
+win.binary.ver: bin/windows/contrib/4.6/DuckDBSpatial_1.0.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBSpatial_1.0.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/DuckDBSpatial_1.0.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBSpatial_1.0.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/DuckDBSpatial_1.0.4.tgz
 vignettes: vignettes/DuckDBSpatial/inst/doc/DuckDBSpatial-design.html,
         vignettes/DuckDBSpatial/inst/doc/DuckDBSpatial.html
 vignetteTitles: 2. Design and extension of DuckDBSpatial, 1.
@@ -34514,8 +34515,8 @@ importsMe: alabaster.sfe, bnbc, CatsCradle, cytoviewer, flowCHIC,
         heatmaps, imcRtools, MoleculeExperiment, RBioFormats,
         simpleSeg, sosta, SpatialFeatureExperiment,
         SpatialOmicsOverlay, synapsis, xenLite, yamss, BioImageDbs,
-        OSTA, AiES, bioimagetools, BioThermR, FastSegmentation, LFApp,
-        LOMAR, ProxReg, RockFab, SAFARI, spatialGE
+        OSTA, AiES, bioimagetools, BioThermR, FastSegmentation,
+        LeafInjuryR, LFApp, LOMAR, ProxReg, RockFab, SAFARI, spatialGE
 suggestsMe: HilbertVis, Voyager, aroma.core, cooltools, crownsegmentr,
         glow, ijtiff, juicr, lidR, metagear, pliman
 dependencyCount: 44
@@ -35928,7 +35929,7 @@ hasLICENSE: TRUE
 Rfiles: vignettes/enrichmet/inst/doc/Tutorial.R
 
 Package: enrichplot
-Version: 2.0.0
+Version: 2.0.1
 Depends: R (>= 4.2.0)
 Imports: aplot (>= 0.2.1), DOSE, dplyr, enrichit (>= 0.1.6), ggfun (>=
         0.1.7), ggnewscale, ggplot2 (>= 3.5.0), ggrepel (>= 0.9.0),
@@ -35942,7 +35943,7 @@ Suggests: AnnotationDbi, clusterProfiler, cowplot, enrichR, europepmc,
         (>= 3.0.0), tibble, tidyr, WebGestaltR
 License: Artistic-2.0
 Archs: x64
-MD5sum: c7a27e0ac1d505975c4f98cec5e9e00f
+MD5sum: f18d7b3461671aa902028d8d9f10b22d
 NeedsCompilation: no
 Title: Visualization of Functional Enrichment Result
 Description: The 'enrichplot' package provides visualization methods
@@ -35960,10 +35961,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/GuangchuangYu/enrichplot/issues
 git_url: https://git.bioconductor.org/packages/enrichplot
 git_branch: RELEASE_3_24
-git_last_commit: 4856e2d
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/enrichplot_2.0.0.tar.gz
+git_last_commit: 2491b37
+git_last_commit_date: 2026-12-17
+Date/Publication: 2026-12-17
+source.ver: src/contrib/enrichplot_2.0.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/enrichplot_2.0.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/enrichplot_2.0.0.tgz
@@ -44855,13 +44856,12 @@ importsMe: APAlyzer, ASpli, ATACseqQC, ATACseqTFEA, atena, BaalChIP,
         strandCheckR, TAPseq, TCseq, trackViewer, transcriptR,
         UMI4Cats, VaSP, VplotR, ZygosityPredictor, leeBamViews,
         alakazam, PACVr, VALERIE
-suggestsMe: amplican, BindingSiteFinder, cigarillo, csaw, DEXSeq,
-        EpiCompare, ExperimentHub, extraChIPs, gage, GenomeInfoDb,
-        GenomicDataCommons, GenomicFeatures, GenomicRanges,
-        GenomicTuples, igblastr, igvShiny, IRanges, QuasR, Rsamtools,
-        similaRpeak, systemPipeR, NanoporeRNASeq,
-        RNAseqData.HNRNPC.bam.chr14, futurize, ggchord, seqmagick,
-        BiocParallel
+suggestsMe: amplican, BindingSiteFinder, BiocParallel, cigarillo, csaw,
+        DEXSeq, EpiCompare, ExperimentHub, extraChIPs, gage,
+        GenomeInfoDb, GenomicDataCommons, GenomicFeatures,
+        GenomicRanges, GenomicTuples, igblastr, igvShiny, IRanges,
+        QuasR, Rsamtools, similaRpeak, systemPipeR, NanoporeRNASeq,
+        RNAseqData.HNRNPC.bam.chr14, futurize, ggchord, seqmagick
 dependencyCount: 41
 
 Package: GenomicCoordinates
@@ -45706,20 +45706,20 @@ importsMe: ACE, alabaster.se, ALDEx2, amplican, annoLinker,
         ocrRBBR, oncoPredict, PACVr, PopPsiSeqR, RapidoPGS, revert,
         RiskyCNV, SATS, scPloidy, Signac, tepr, TmCalculator, VALERIE
 suggestsMe: AlphaMissenseR, AnnotationHub, autonomics, biobroom,
-        BiocGenerics, CCAFE, Chicago, ComplexHeatmap, DFplyr,
-        epivizrChart, GenomeInfoDb, ggmanh, Glimma, GSReg, GWASTools,
-        HDF5Array, InteractiveComplexHeatmap, IRanges, iscream, iSEE,
-        LACHESIS, maftools, MiRaGE, MIRit, omicsPrint, parglms,
-        recountmethylation, RTCGA, S4Vectors, SeqGSEA, Seqinfo,
-        shiny.gosling, splatter, TFutils, universalmotif, updateObject,
-        alternativeSplicingEvents.hg19, alternativeSplicingEvents.hg38,
-        CTCF, GenomicState, BeadArrayUseCases, GeuvadisTranscriptExpr,
-        MEDIPSData, MetaScope, nanotubes, RNAmodR.Data,
-        Single.mTEC.Transcriptomes, systemPipeRdata, xcoredata,
-        CAGEWorkflow, biocohort, chicane, DGEobj, ggchord, gkmSVM,
-        GRIN2, lstar, methFuse, MoBPS, polyRAD, Rgff, rliger,
-        seqmagick, seqout, Seurat, sigminer, smer, SNPassoc, updog,
-        valr, BiocParallel
+        BiocGenerics, BiocParallel, CCAFE, Chicago, ComplexHeatmap,
+        DFplyr, epivizrChart, GenomeInfoDb, ggmanh, Glimma, GSReg,
+        GWASTools, HDF5Array, InteractiveComplexHeatmap, IRanges,
+        iscream, iSEE, LACHESIS, maftools, MiRaGE, MIRit, omicsPrint,
+        parglms, recountmethylation, RTCGA, S4Vectors, SeqGSEA,
+        Seqinfo, shiny.gosling, splatter, TFutils, universalmotif,
+        updateObject, alternativeSplicingEvents.hg19,
+        alternativeSplicingEvents.hg38, CTCF, GenomicState,
+        BeadArrayUseCases, GeuvadisTranscriptExpr, MEDIPSData,
+        MetaScope, nanotubes, RNAmodR.Data, Single.mTEC.Transcriptomes,
+        systemPipeRdata, xcoredata, CAGEWorkflow, biocohort, chicane,
+        DGEobj, ggchord, gkmSVM, GRIN2, lstar, methFuse, MoBPS,
+        polyRAD, Rgff, rliger, seqmagick, seqout, Seurat, sigminer,
+        smer, SNPassoc, updog, valr
 dependencyCount: 10
 
 Package: GenomicScores
@@ -50589,10 +50589,10 @@ Rfiles: vignettes/GSVA/inst/doc/GSVA_FAQ.R,
 dependsOnMe: SMDIC
 importsMe: consensusOV, EGSEA, GSABenchmark, octad, oppar, pathMED,
         plaid, scFeatures, signifinder, singleCellTK,
-        TBSignatureProfiler, autoGO, DRviaSPCN, GSEMA, IOBR,
-        psSubpathway, scMappR, SIGN, spatialGE
+        TBSignatureProfiler, autoGO, DRviaSPCN, GSEMA, psSubpathway,
+        scMappR, SIGN, spatialGE
 suggestsMe: decoupleR, escape, MCbiclust, mitology, sparrow, SPONGE,
-        clustermole, futurize, NEArender, ReporterScore
+        clustermole, futurize, IOBR, NEArender, ReporterScore
 dependencyCount: 102
 
 Package: gtrellis
@@ -56378,11 +56378,11 @@ git_last_commit: cffa370
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-16
 source.ver: src/contrib/inferRecom_1.0.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/inferRecom_1.0.0.zip
+win.binary.ver: bin/windows/contrib/4.6/inferRecom_1.0.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/inferRecom_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/inferRecom_1.0.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/inferRecom_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/inferRecom_1.0.1.tgz
 vignettes: vignettes/inferRecom/inst/doc/recombination_detection.html
 vignetteTitles: Detecting Homologous Recombination in Family Pedigrees
 hasREADME: FALSE
@@ -60667,14 +60667,14 @@ Rfiles: vignettes/Lheuristic/inst/doc/vignette.R
 dependencyCount: 139
 
 Package: limma
-Version: 4.0.0
+Version: 4.0.1
 Depends: R (>= 3.6.0)
 Imports: grDevices, graphics, stats, utils, methods, statmod
 Suggests: BiasedUrn, ellipse, gplots, knitr, locfit, MASS, splines,
         affy, AnnotationDbi, Biobase, BiocStyle, GO.db, illuminaio,
         org.Hs.eg.db, SummarizedExperiment, vsn
 License: GPL (>=2)
-MD5sum: 09367a161c6d8198638bc43b04c9961c
+MD5sum: ad3b68881b57bb3a63f16898ed25f37f
 NeedsCompilation: yes
 Title: Linear Models for Microarray and Omics Data
 Description: Data analysis, linear models and differential expression
@@ -60705,10 +60705,10 @@ URL: https://github.com/SmythLab/limma,
 VignetteBuilder: knitr
 git_url: https://git.bioconductor.org/packages/limma
 git_branch: RELEASE_3_24
-git_last_commit: 0f051e3
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/limma_4.0.0.tar.gz
+git_last_commit: f71c462
+git_last_commit_date: 2026-12-17
+Date/Publication: 2026-12-17
+source.ver: src/contrib/limma_4.0.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/limma_4.0.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/limma_4.0.0.tgz
@@ -60792,11 +60792,11 @@ suggestsMe: ABarray, ADaCGH2, Biobase, biobroom, BiocSet, BioNet,
         BloodCancerMultiOmics2017, bugphyzz, GeuvadisTranscriptExpr,
         mammaPrintData, msigdb, seventyGeneData, arrays, CAGEWorkflow,
         fluentGenomics, simpleSingleCell, AnnoProbe, aroma.affymetrix,
-        canvasXpress, corncob, DGEobj.utils, easybio, ggpicrust2,
-        ggvolc, GiANT, hexbin, inDAGO, IOBR, limorhyde, maGUI,
-        MosaiClusteR, NACHO, pctax, pmartR, protti, RepeatedHighDim,
-        seqgendiff, Seurat, SeuratExplorer, simphony, st, volcano3D,
-        wrGraph, wrMisc
+        canvasXpress, corncob, DGEobj.utils, easybio, easyLSEA,
+        ggpicrust2, ggvolc, GiANT, hexbin, inDAGO, IOBR, limorhyde,
+        maGUI, MosaiClusteR, NACHO, pctax, pmartR, protti,
+        RepeatedHighDim, seqgendiff, Seurat, SeuratExplorer, simphony,
+        st, volcano3D, wrGraph, wrMisc
 dependencyCount: 6
 
 Package: limmaGUI
@@ -74601,11 +74601,11 @@ git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-16
 source.ver: src/contrib/MultiAssaySpatialExperiment_1.0.3.tar.gz
 win.binary.ver:
-        bin/windows/contrib/4.6/MultiAssaySpatialExperiment_1.0.2.zip
+        bin/windows/contrib/4.6/MultiAssaySpatialExperiment_1.0.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MultiAssaySpatialExperiment_1.0.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MultiAssaySpatialExperiment_1.0.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/MultiAssaySpatialExperiment_1.0.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/MultiAssaySpatialExperiment_1.0.3.tgz
 vignettes:
         vignettes/MultiAssaySpatialExperiment/inst/doc/MultiAssaySpatialExperiment-cheatsheet.html,
         vignettes/MultiAssaySpatialExperiment/inst/doc/MultiAssaySpatialExperiment-design.html,
@@ -92883,11 +92883,11 @@ git_last_commit: 454e04a
 git_last_commit_date: 2026-04-28
 Date/Publication: 2026-04-28
 source.ver: src/contrib/recount3_1.23.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/recount3_1.23.0.zip
+win.binary.ver: bin/windows/contrib/4.6/recount3_1.24.21.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.23.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.24.21.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/recount3_1.23.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/recount3_1.24.21.tgz
 vignettes: vignettes/recount3/inst/doc/recount3-quickstart.html
 vignetteTitles: recount3 quick start guide
 hasREADME: FALSE
@@ -96090,11 +96090,11 @@ git_last_commit: ec953b9
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/RmzTabM_1.0.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/RmzTabM_1.0.3.zip
+win.binary.ver: bin/windows/contrib/4.6/RmzTabM_1.0.4.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/RmzTabM_1.0.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/RmzTabM_1.0.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/RmzTabM_1.0.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/RmzTabM_1.0.4.tgz
 vignettes: vignettes/RmzTabM/inst/doc/rmztabm-api.html
 vignetteTitles: rmztabm-api.html
 hasREADME: FALSE
@@ -97851,14 +97851,14 @@ importsMe: alabaster.files, alabaster.vcf, AllelicImbalance, annmap,
         PlasmaMutationDetector, revert, scPloidy, Signac, umiAnalyzer,
         VALERIE
 suggestsMe: AnnotationHub, bamsignals, BaseSpaceR, BiocGenerics,
-        biomvRCNS, BSgenomeForge, Chicago, cigarillo, ELViS,
-        epivizrChart, gage, GenomeInfoDb, GenomicDataCommons,
+        BiocParallel, biomvRCNS, BSgenomeForge, Chicago, cigarillo,
+        ELViS, epivizrChart, gage, GenomeInfoDb, GenomicDataCommons,
         GenomicFeatures, GenomicRanges, gwascat, HIBAG, igvShiny,
         IRanges, iscream, ldblock, MOSim, MungeSumstats, omicsPrint,
         RNAmodR.ML, SeqArray, similaRpeak, TENxIO,
         GeuvadisTranscriptExpr, NanoporeRNASeq, systemPipeRdata,
         chipseqDB, futurize, gaawr2, ggchord, inDAGO, karyotapR, MoBPS,
-        polyRAD, seqmagick, seqout, BiocParallel
+        polyRAD, seqmagick, seqout
 dependencyCount: 28
 
 Package: rsbml
@@ -99014,11 +99014,11 @@ git_last_commit: fc5aad7
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-16
 source.ver: src/contrib/S4Arrays_1.14.3.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/S4Arrays_1.14.0.zip
+win.binary.ver: bin/windows/contrib/4.6/S4Arrays_1.14.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/S4Arrays_1.14.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/S4Arrays_1.14.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/S4Arrays_1.14.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/S4Arrays_1.14.3.tgz
 vignettes: vignettes/S4Arrays/inst/doc/S4Arrays_quick_overview.html
 vignetteTitles: A quick overview of the S4Arrays package
 hasREADME: FALSE
@@ -106444,9 +106444,9 @@ importsMe: amplican, basecallQC, BEAT, CellBarcode, chipseq, ChIPseqR,
         FLAMES, fraq, GOTHiC, icetea, IONiseR, metabinR, nucleR,
         posDemux, QuasR, R453Plus1Toolbox, RSVSim, scruff, UMI4Cats,
         seqpac, DBTC, QsRutils, tidyGenR
-suggestsMe: CSAR, DspikeIn, GenomicAlignments, Rsamtools, S4Vectors,
-        HiCDataLymphoblast, systemPipeRdata, yeastRNASeq, demulticoder,
-        inDAGO, vectra, BiocParallel
+suggestsMe: BiocParallel, CSAR, DspikeIn, GenomicAlignments, Rsamtools,
+        S4Vectors, HiCDataLymphoblast, systemPipeRdata, yeastRNASeq,
+        demulticoder, inDAGO, vectra
 dependencyCount: 53
 
 Package: SIAMCAT
@@ -108628,11 +108628,11 @@ git_last_commit: 2329c21
 git_last_commit_date: 2026-12-15
 Date/Publication: 2026-12-16
 source.ver: src/contrib/SMAD_1.30.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/SMAD_1.30.0.zip
+win.binary.ver: bin/windows/contrib/4.6/SMAD_1.30.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SMAD_1.30.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SMAD_1.30.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/SMAD_1.30.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/SMAD_1.30.1.tgz
 vignettes: vignettes/SMAD/inst/doc/quickstart.html
 vignetteTitles: SMAD Quick Start
 hasREADME: FALSE
@@ -122439,13 +122439,13 @@ importsMe: AllelicImbalance, APAlyzer, appreci8R, BadRegionFinder,
         scoreInvHap, SEMPLR, signeR, SigsPack, SNPhood, svaRetro,
         tadar, tLOH, transmogR, TVTB, Uniquorn, UPDhmm, VCFArray,
         YAPSA, ZygosityPredictor, COSMIC.67, gpcp
-suggestsMe: alabaster.files, AnnotationHub, cellbaseR, CrispRVariants,
-        epialleleR, GenomicDataCommons, GenomicRanges, GenomicScores,
-        GWASTools, igvShiny, ldblock, omicsPrint, podkat, Rsamtools,
-        RVS, SeqArray, shiny.gosling, splatter, supersigs, systemPipeR,
-        trackViewer, trio, vtpnet, AshkenazimSonChr21,
-        GeuvadisTranscriptExpr, ggchord, ldsep, MoBPS, polyRAD,
-        SNPassoc, updog, BiocParallel
+suggestsMe: alabaster.files, AnnotationHub, BiocParallel, cellbaseR,
+        CrispRVariants, epialleleR, GenomicDataCommons, GenomicRanges,
+        GenomicScores, GWASTools, igvShiny, ldblock, omicsPrint,
+        podkat, Rsamtools, RVS, SeqArray, shiny.gosling, splatter,
+        supersigs, systemPipeR, trackViewer, trio, vtpnet,
+        AshkenazimSonChr21, GeuvadisTranscriptExpr, ggchord, ldsep,
+        MoBPS, polyRAD, SNPassoc, updog
 dependencyCount: 75
 
 Package: VariantExperiment
@@ -125751,7 +125751,6 @@ hasREADME: FALSE
 hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
-suggestsMe: IOBR
 dependencyCount: 171
 
 Package: EasyCellType
