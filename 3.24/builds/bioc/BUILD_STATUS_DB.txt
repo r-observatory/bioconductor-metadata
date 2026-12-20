@@ -60,7 +60,7 @@ adSplit#nebbiolo2#buildsrc: OK
 adSplit#nebbiolo2#checksrc: OK
 adverSCarial#nebbiolo2#install: OK
 adverSCarial#nebbiolo2#buildsrc: OK
-adverSCarial#nebbiolo2#checksrc: ERROR
+adverSCarial#nebbiolo2#checksrc: WARNINGS
 Aerith#nebbiolo2#install: OK
 Aerith#nebbiolo2#buildsrc: OK
 Aerith#nebbiolo2#checksrc: OK
@@ -261,7 +261,7 @@ antiProfiles#nebbiolo2#buildsrc: OK
 antiProfiles#nebbiolo2#checksrc: OK
 AnVIL#nebbiolo2#install: OK
 AnVIL#nebbiolo2#buildsrc: OK
-AnVIL#nebbiolo2#checksrc: ERROR
+AnVIL#nebbiolo2#checksrc: OK
 AnVILAz#nebbiolo2#install: OK
 AnVILAz#nebbiolo2#buildsrc: OK
 AnVILAz#nebbiolo2#checksrc: OK
@@ -801,7 +801,7 @@ BSgenome#nebbiolo2#buildsrc: OK
 BSgenome#nebbiolo2#checksrc: WARNINGS
 BSgenomeForge#nebbiolo2#install: OK
 BSgenomeForge#nebbiolo2#buildsrc: OK
-BSgenomeForge#nebbiolo2#checksrc: OK
+BSgenomeForge#nebbiolo2#checksrc: ERROR
 bsseq#nebbiolo2#install: OK
 bsseq#nebbiolo2#buildsrc: OK
 bsseq#nebbiolo2#checksrc: OK
@@ -1119,7 +1119,7 @@ chopsticks#nebbiolo2#buildsrc: OK
 chopsticks#nebbiolo2#checksrc: WARNINGS
 Chromatograms#nebbiolo2#install: OK
 Chromatograms#nebbiolo2#buildsrc: OK
-Chromatograms#nebbiolo2#checksrc: ERROR
+Chromatograms#nebbiolo2#checksrc: OK
 chromDraw#nebbiolo2#install: OK
 chromDraw#nebbiolo2#buildsrc: OK
 chromDraw#nebbiolo2#checksrc: WARNINGS
@@ -1518,7 +1518,7 @@ crumblr#nebbiolo2#buildsrc: OK
 crumblr#nebbiolo2#checksrc: OK
 crupR#nebbiolo2#install: OK
 crupR#nebbiolo2#buildsrc: OK
-crupR#nebbiolo2#checksrc: OK
+crupR#nebbiolo2#checksrc: ERROR
 CSAR#nebbiolo2#install: OK
 CSAR#nebbiolo2#buildsrc: OK
 CSAR#nebbiolo2#checksrc: ERROR
@@ -1793,8 +1793,8 @@ DepInfeR#nebbiolo2#install: OK
 DepInfeR#nebbiolo2#buildsrc: OK
 DepInfeR#nebbiolo2#checksrc: OK
 DEqMS#nebbiolo2#install: OK
-DEqMS#nebbiolo2#buildsrc: OK
-DEqMS#nebbiolo2#checksrc: OK
+DEqMS#nebbiolo2#buildsrc: ERROR
+DEqMS#nebbiolo2#checksrc: skipped
 derfinder#nebbiolo2#install: OK
 derfinder#nebbiolo2#buildsrc: OK
 derfinder#nebbiolo2#checksrc: OK
@@ -1977,13 +1977,13 @@ doubletrouble#nebbiolo2#buildsrc: OK
 doubletrouble#nebbiolo2#checksrc: OK
 drawProteins#nebbiolo2#install: OK
 drawProteins#nebbiolo2#buildsrc: OK
-drawProteins#nebbiolo2#checksrc: OK
+drawProteins#nebbiolo2#checksrc: ERROR
 dreamlet#nebbiolo2#install: OK
 dreamlet#nebbiolo2#buildsrc: OK
 dreamlet#nebbiolo2#checksrc: OK
 DRIMSeq#nebbiolo2#install: OK
 DRIMSeq#nebbiolo2#buildsrc: OK
-DRIMSeq#nebbiolo2#checksrc: ERROR
+DRIMSeq#nebbiolo2#checksrc: OK
 DriverNet#nebbiolo2#install: OK
 DriverNet#nebbiolo2#buildsrc: OK
 DriverNet#nebbiolo2#checksrc: OK
@@ -1995,7 +1995,7 @@ drugfindR#nebbiolo2#buildsrc: OK
 drugfindR#nebbiolo2#checksrc: OK
 drugTargetInteractions#nebbiolo2#install: OK
 drugTargetInteractions#nebbiolo2#buildsrc: OK
-drugTargetInteractions#nebbiolo2#checksrc: OK
+drugTargetInteractions#nebbiolo2#checksrc: ERROR
 DrugVsDisease#nebbiolo2#install: OK
 DrugVsDisease#nebbiolo2#buildsrc: OK
 DrugVsDisease#nebbiolo2#checksrc: OK
@@ -2013,7 +2013,7 @@ DTA#nebbiolo2#buildsrc: OK
 DTA#nebbiolo2#checksrc: OK
 DuckDBArray#nebbiolo2#install: OK
 DuckDBArray#nebbiolo2#buildsrc: OK
-DuckDBArray#nebbiolo2#checksrc: ERROR
+DuckDBArray#nebbiolo2#checksrc: OK
 DuckDBDataFrame#nebbiolo2#install: OK
 DuckDBDataFrame#nebbiolo2#buildsrc: OK
 DuckDBDataFrame#nebbiolo2#checksrc: OK
@@ -2213,8 +2213,8 @@ epivizrData#nebbiolo2#install: OK
 epivizrData#nebbiolo2#buildsrc: OK
 epivizrData#nebbiolo2#checksrc: OK
 epivizrServer#nebbiolo2#install: OK
-epivizrServer#nebbiolo2#buildsrc: OK
-epivizrServer#nebbiolo2#checksrc: WARNINGS
+epivizrServer#nebbiolo2#buildsrc: ERROR
+epivizrServer#nebbiolo2#checksrc: skipped
 epivizrStandalone#nebbiolo2#install: OK
 epivizrStandalone#nebbiolo2#buildsrc: OK
 epivizrStandalone#nebbiolo2#checksrc: WARNINGS
@@ -2349,7 +2349,7 @@ FGNet#nebbiolo2#buildsrc: OK
 FGNet#nebbiolo2#checksrc: WARNINGS
 fgsea#nebbiolo2#install: OK
 fgsea#nebbiolo2#buildsrc: OK
-fgsea#nebbiolo2#checksrc: WARNINGS
+fgsea#nebbiolo2#checksrc: ERROR
 FilterFFPE#nebbiolo2#install: OK
 FilterFFPE#nebbiolo2#buildsrc: OK
 FilterFFPE#nebbiolo2#checksrc: OK
@@ -2682,7 +2682,7 @@ GenomAutomorphism#nebbiolo2#buildsrc: OK
 GenomAutomorphism#nebbiolo2#checksrc: OK
 GenomeInfoDb#nebbiolo2#install: OK
 GenomeInfoDb#nebbiolo2#buildsrc: OK
-GenomeInfoDb#nebbiolo2#checksrc: OK
+GenomeInfoDb#nebbiolo2#checksrc: ERROR
 genomeIntervals#nebbiolo2#install: OK
 genomeIntervals#nebbiolo2#buildsrc: OK
 genomeIntervals#nebbiolo2#checksrc: WARNINGS
@@ -2697,7 +2697,7 @@ GenomicCoordinates#nebbiolo2#buildsrc: OK
 GenomicCoordinates#nebbiolo2#checksrc: OK
 GenomicDataCommons#nebbiolo2#install: OK
 GenomicDataCommons#nebbiolo2#buildsrc: OK
-GenomicDataCommons#nebbiolo2#checksrc: OK
+GenomicDataCommons#nebbiolo2#checksrc: ERROR
 GenomicDistributions#nebbiolo2#install: OK
 GenomicDistributions#nebbiolo2#buildsrc: OK
 GenomicDistributions#nebbiolo2#checksrc: OK
@@ -2955,7 +2955,7 @@ GraphExperiment#nebbiolo2#buildsrc: OK
 GraphExperiment#nebbiolo2#checksrc: OK
 graphite#nebbiolo2#install: OK
 graphite#nebbiolo2#buildsrc: OK
-graphite#nebbiolo2#checksrc: OK
+graphite#nebbiolo2#checksrc: ERROR
 grayleafspotr#nebbiolo2#install: OK
 grayleafspotr#nebbiolo2#buildsrc: OK
 grayleafspotr#nebbiolo2#checksrc: OK
@@ -4221,7 +4221,7 @@ mirTarRnaSeq#nebbiolo2#buildsrc: OK
 mirTarRnaSeq#nebbiolo2#checksrc: OK
 missMethyl#nebbiolo2#install: OK
 missMethyl#nebbiolo2#buildsrc: OK
-missMethyl#nebbiolo2#checksrc: WARNINGS
+missMethyl#nebbiolo2#checksrc: ERROR
 missRows#nebbiolo2#install: OK
 missRows#nebbiolo2#buildsrc: OK
 missRows#nebbiolo2#checksrc: OK
@@ -4284,7 +4284,7 @@ MOGAMUN#nebbiolo2#buildsrc: OK
 MOGAMUN#nebbiolo2#checksrc: OK
 mogsa#nebbiolo2#install: OK
 mogsa#nebbiolo2#buildsrc: OK
-mogsa#nebbiolo2#checksrc: OK
+mogsa#nebbiolo2#checksrc: ERROR
 MoleculeExperiment#nebbiolo2#install: OK
 MoleculeExperiment#nebbiolo2#buildsrc: OK
 MoleculeExperiment#nebbiolo2#checksrc: OK
@@ -4298,8 +4298,8 @@ monocle#nebbiolo2#install: OK
 monocle#nebbiolo2#buildsrc: OK
 monocle#nebbiolo2#checksrc: OK
 Moonlight2R#nebbiolo2#install: OK
-Moonlight2R#nebbiolo2#buildsrc: ERROR
-Moonlight2R#nebbiolo2#checksrc: skipped
+Moonlight2R#nebbiolo2#buildsrc: OK
+Moonlight2R#nebbiolo2#checksrc: OK
 MoonlightR#nebbiolo2#install: ERROR
 MoonlightR#nebbiolo2#buildsrc: ERROR
 MoonlightR#nebbiolo2#checksrc: skipped
@@ -4311,7 +4311,7 @@ mosbi#nebbiolo2#buildsrc: ERROR
 mosbi#nebbiolo2#checksrc: skipped
 MOSClip#nebbiolo2#install: OK
 MOSClip#nebbiolo2#buildsrc: OK
-MOSClip#nebbiolo2#checksrc: OK
+MOSClip#nebbiolo2#checksrc: ERROR
 mosdef#nebbiolo2#install: OK
 mosdef#nebbiolo2#buildsrc: OK
 mosdef#nebbiolo2#checksrc: OK
@@ -4595,8 +4595,8 @@ NADfinder#nebbiolo2#install: OK
 NADfinder#nebbiolo2#buildsrc: OK
 NADfinder#nebbiolo2#checksrc: OK
 NADIA#nebbiolo2#install: OK
-NADIA#nebbiolo2#buildsrc: ERROR
-NADIA#nebbiolo2#checksrc: skipped
+NADIA#nebbiolo2#buildsrc: OK
+NADIA#nebbiolo2#checksrc: OK
 NanoMethViz#nebbiolo2#install: OK
 NanoMethViz#nebbiolo2#buildsrc: OK
 NanoMethViz#nebbiolo2#checksrc: OK
@@ -5058,7 +5058,7 @@ phantasus#nebbiolo2#buildsrc: OK
 phantasus#nebbiolo2#checksrc: OK
 phantasusLite#nebbiolo2#install: OK
 phantasusLite#nebbiolo2#buildsrc: OK
-phantasusLite#nebbiolo2#checksrc: OK
+phantasusLite#nebbiolo2#checksrc: ERROR
 PharmacoGx#nebbiolo2#install: OK
 PharmacoGx#nebbiolo2#buildsrc: OK
 PharmacoGx#nebbiolo2#checksrc: ERROR
@@ -5169,7 +5169,7 @@ pmm#nebbiolo2#buildsrc: OK
 pmm#nebbiolo2#checksrc: OK
 pmp#nebbiolo2#install: OK
 pmp#nebbiolo2#buildsrc: OK
-pmp#nebbiolo2#checksrc: OK
+pmp#nebbiolo2#checksrc: ERROR
 PMScanR#nebbiolo2#install: OK
 PMScanR#nebbiolo2#buildsrc: OK
 PMScanR#nebbiolo2#checksrc: OK
@@ -5679,7 +5679,7 @@ rexposome#nebbiolo2#buildsrc: OK
 rexposome#nebbiolo2#checksrc: WARNINGS
 rfaRm#nebbiolo2#install: OK
 rfaRm#nebbiolo2#buildsrc: OK
-rfaRm#nebbiolo2#checksrc: TIMEOUT
+rfaRm#nebbiolo2#checksrc: WARNINGS
 Rfastp#nebbiolo2#install: OK
 Rfastp#nebbiolo2#buildsrc: OK
 Rfastp#nebbiolo2#checksrc: WARNINGS
@@ -5865,7 +5865,7 @@ RolDE#nebbiolo2#buildsrc: OK
 RolDE#nebbiolo2#checksrc: OK
 rols#nebbiolo2#install: OK
 rols#nebbiolo2#buildsrc: OK
-rols#nebbiolo2#checksrc: OK
+rols#nebbiolo2#checksrc: TIMEOUT
 ROntoTools#nebbiolo2#install: OK
 ROntoTools#nebbiolo2#buildsrc: OK
 ROntoTools#nebbiolo2#checksrc: WARNINGS
@@ -5892,7 +5892,7 @@ RProtoBufLib#nebbiolo2#buildsrc: OK
 RProtoBufLib#nebbiolo2#checksrc: WARNINGS
 rpx#nebbiolo2#install: OK
 rpx#nebbiolo2#buildsrc: OK
-rpx#nebbiolo2#checksrc: ERROR
+rpx#nebbiolo2#checksrc: OK
 Rqc#nebbiolo2#install: OK
 Rqc#nebbiolo2#buildsrc: OK
 Rqc#nebbiolo2#checksrc: OK
@@ -6698,8 +6698,8 @@ SpectraStash#nebbiolo2#install: OK
 SpectraStash#nebbiolo2#buildsrc: OK
 SpectraStash#nebbiolo2#checksrc: ERROR
 SpectriPy#nebbiolo2#install: OK
-SpectriPy#nebbiolo2#buildsrc: ERROR
-SpectriPy#nebbiolo2#checksrc: skipped
+SpectriPy#nebbiolo2#buildsrc: OK
+SpectriPy#nebbiolo2#checksrc: OK
 SPEM#nebbiolo2#install: OK
 SPEM#nebbiolo2#buildsrc: OK
 SPEM#nebbiolo2#checksrc: OK
@@ -6807,7 +6807,7 @@ ssize#nebbiolo2#buildsrc: OK
 ssize#nebbiolo2#checksrc: OK
 sSNAPPY#nebbiolo2#install: OK
 sSNAPPY#nebbiolo2#buildsrc: OK
-sSNAPPY#nebbiolo2#checksrc: OK
+sSNAPPY#nebbiolo2#checksrc: ERROR
 ssPATHS#nebbiolo2#install: OK
 ssPATHS#nebbiolo2#buildsrc: OK
 ssPATHS#nebbiolo2#checksrc: OK
@@ -7023,7 +7023,7 @@ TDbasedUFEadv#nebbiolo2#buildsrc: OK
 TDbasedUFEadv#nebbiolo2#checksrc: OK
 TEKRABber#nebbiolo2#install: OK
 TEKRABber#nebbiolo2#buildsrc: OK
-TEKRABber#nebbiolo2#checksrc: ERROR
+TEKRABber#nebbiolo2#checksrc: OK
 TENET#nebbiolo2#install: OK
 TENET#nebbiolo2#buildsrc: OK
 TENET#nebbiolo2#checksrc: OK
@@ -7073,8 +7073,8 @@ tidyCoverage#nebbiolo2#install: OK
 tidyCoverage#nebbiolo2#buildsrc: OK
 tidyCoverage#nebbiolo2#checksrc: OK
 tidyexposomics#nebbiolo2#install: OK
-tidyexposomics#nebbiolo2#buildsrc: ERROR
-tidyexposomics#nebbiolo2#checksrc: skipped
+tidyexposomics#nebbiolo2#buildsrc: OK
+tidyexposomics#nebbiolo2#checksrc: ERROR
 tidyFlowCore#nebbiolo2#install: OK
 tidyFlowCore#nebbiolo2#buildsrc: OK
 tidyFlowCore#nebbiolo2#checksrc: OK
@@ -7088,8 +7088,8 @@ tidysbml#nebbiolo2#install: OK
 tidysbml#nebbiolo2#buildsrc: OK
 tidysbml#nebbiolo2#checksrc: OK
 tidySingleCellExperiment#nebbiolo2#install: OK
-tidySingleCellExperiment#nebbiolo2#buildsrc: ERROR
-tidySingleCellExperiment#nebbiolo2#checksrc: skipped
+tidySingleCellExperiment#nebbiolo2#buildsrc: OK
+tidySingleCellExperiment#nebbiolo2#checksrc: OK
 tidySpatialExperiment#nebbiolo2#install: OK
 tidySpatialExperiment#nebbiolo2#buildsrc: ERROR
 tidySpatialExperiment#nebbiolo2#checksrc: skipped
@@ -7224,7 +7224,7 @@ treeio#nebbiolo2#buildsrc: OK
 treeio#nebbiolo2#checksrc: OK
 treekoR#nebbiolo2#install: OK
 treekoR#nebbiolo2#buildsrc: OK
-treekoR#nebbiolo2#checksrc: OK
+treekoR#nebbiolo2#checksrc: ERROR
 TreeSummarizedExperiment#nebbiolo2#install: OK
 TreeSummarizedExperiment#nebbiolo2#buildsrc: OK
 TreeSummarizedExperiment#nebbiolo2#checksrc: OK

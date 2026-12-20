@@ -5,7 +5,7 @@ a4Core#source#propagate: UNNEEDED, same version is already published
 a4Preproc#source#propagate: UNNEEDED, same version is already published
 a4Reporting#source#propagate: UNNEEDED, same version is already published
 ABarray#source#propagate: UNNEEDED, same version is already published
-abseqR#source#propagate: YES
+abseqR#source#propagate: UNNEEDED, same version is already published
 ABSSeq#source#propagate: UNNEEDED, same version is already published
 acde#source#propagate: UNNEEDED, same version is already published
 ACE#source#propagate: UNNEEDED, same version is already published
@@ -89,7 +89,6 @@ AssessORF#source#propagate: UNNEEDED, same version is already published
 ASSET#source#propagate: UNNEEDED, same version is already published
 ASSIGN#source#propagate: UNNEEDED, same version is already published
 assorthead#source#propagate: UNNEEDED, same version is already published
-ASURAT#source#propagate: UNNEEDED, same version is already published
 asuri#source#propagate: UNNEEDED, same version is already published
 ATACseqQC#source#propagate: NO, package depends on 'ChIPpeakAnno' which is not available
 atena#source#propagate: UNNEEDED, same version is already published
@@ -107,6 +106,7 @@ bambu#source#propagate: UNNEEDED, same version is already published
 BamScaleR#source#propagate: UNNEEDED, same version is already published
 bamsignals#source#propagate: UNNEEDED, same version is already published
 BANDITS#source#propagate: UNNEEDED, same version is already published
+bandle#source#propagate: NO, package depends on 'MSnbase' which is not available
 barbieQ#source#propagate: UNNEEDED, same version is already published
 barmixR#source#propagate: UNNEEDED, same version is already published
 Basic4Cseq#source#propagate: UNNEEDED, same version is already published
@@ -148,7 +148,7 @@ BioCartaImage#source#propagate: UNNEEDED, same version is already published
 BiocAzul#source#propagate: UNNEEDED, same version is already published
 BiocBaseUtils#source#propagate: UNNEEDED, same version is already published
 BiocBook#source#propagate: UNNEEDED, same version is already published
-BiocCheck#source#propagate: YES
+BiocCheck#source#propagate: UNNEEDED, same version is already published
 BiocDuckDB#source#propagate: NO, package depends on 'MultiAssaySpatialExperiment' which is not available
 BiocFHIR#source#propagate: UNNEEDED, same version is already published
 BiocGenerics#source#propagate: UNNEEDED, same version is already published
@@ -166,7 +166,7 @@ biocroxytest#source#propagate: UNNEEDED, same version is already published
 BiocSet#source#propagate: UNNEEDED, same version is already published
 BiocSingular#source#propagate: UNNEEDED, same version is already published
 BiocSklearn#source#propagate: UNNEEDED, same version is already published
-BiocStyle#source#propagate: YES
+BiocStyle#source#propagate: UNNEEDED, same version is already published
 biocthis#source#propagate: UNNEEDED, same version is already published
 BiocVersion#source#propagate: UNNEEDED, same version is already published
 biocViews#source#propagate: UNNEEDED, same version is already published
@@ -196,7 +196,7 @@ BloodGen3Module#source#propagate: UNNEEDED, same version is already published
 bnbc#source#propagate: UNNEEDED, same version is already published
 bnem#source#propagate: UNNEEDED, same version is already published
 BOBaFIT#source#propagate: NO, package depends on 'ggbio' which is not available
-bppg#source#propagate: YES
+bppg#source#propagate: UNNEEDED, same version is already published
 BRAIN#source#propagate: UNNEEDED, same version is already published
 breakpointR#source#propagate: UNNEEDED, same version is already published
 BreedingExperiment#source#propagate: UNNEEDED, same version is already published
@@ -209,7 +209,6 @@ BSgenome#source#propagate: UNNEEDED, same version is already published
 BSgenomeForge#source#propagate: UNNEEDED, same version is already published
 BufferedMatrix#source#propagate: UNNEEDED, same version is already published
 BufferedMatrixMethods#source#propagate: UNNEEDED, same version is already published
-bugsigdbr#source#propagate: UNNEEDED, same version is already published
 BulkSignalR#source#propagate: UNNEEDED, same version is already published
 BUMHMM#source#propagate: UNNEEDED, same version is already published
 bumphunter#source#propagate: UNNEEDED, same version is already published
@@ -262,7 +261,6 @@ CellMapper#source#propagate: UNNEEDED, same version is already published
 cellmig#source#propagate: UNNEEDED, same version is already published
 cellmigRation#source#propagate: UNNEEDED, same version is already published
 CellMixS#source#propagate: UNNEEDED, same version is already published
-cellNexus#source#propagate: UNNEEDED, same version is already published
 CellNOptR#source#propagate: UNNEEDED, same version is already published
 cellscape#source#propagate: UNNEEDED, same version is already published
 CellTrails#source#propagate: UNNEEDED, same version is already published
@@ -412,7 +410,6 @@ CRISPRseek#source#propagate: UNNEEDED, same version is already published
 crisprShiny#source#propagate: NO, package depends on 'crisprDesign' which is not available
 crisprVerse#source#propagate: NO, package depends on 'crisprDesign' which is not available
 crisprViz#source#propagate: NO, package depends on 'crisprDesign' which is not available
-crupR#source#propagate: UNNEEDED, same version is already published
 csaw#source#propagate: UNNEEDED, same version is already published
 csdR#source#propagate: UNNEEDED, same version is already published
 CSSQ#source#propagate: UNNEEDED, same version is already published
@@ -438,7 +435,7 @@ cytoMEM#source#propagate: NO, package depends on 'flowCore' which is not availab
 CytoPipeline#source#propagate: NO, package depends on 'ggcyto' which is not available
 CytoPipelineGUI#source#propagate: NO, package depends on 'CytoPipeline' which is not available
 cytoviewer#source#propagate: NO, package depends on 'cytomapper' which is not available
-dada2#source#propagate: YES
+dada2#source#propagate: UNNEEDED, same version is already published
 dagLogo#source#propagate: UNNEEDED, same version is already published
 daMA#source#propagate: UNNEEDED, same version is already published
 DAMEfinder#source#propagate: UNNEEDED, same version is already published
@@ -483,7 +480,6 @@ densvis#source#propagate: UNNEEDED, same version is already published
 DEP#source#propagate: NO, package depends on 'MSnbase' which is not available
 DepecheR#source#propagate: UNNEEDED, same version is already published
 DepInfeR#source#propagate: UNNEEDED, same version is already published
-DEqMS#source#propagate: UNNEEDED, same version is already published
 derfinder#source#propagate: UNNEEDED, same version is already published
 derfinderHelper#source#propagate: UNNEEDED, same version is already published
 derfinderPlot#source#propagate: NO, package depends on 'ggbio' which is not available
@@ -531,7 +527,6 @@ DOSE#source#propagate: UNNEEDED, same version is already published
 doseR#source#propagate: UNNEEDED, same version is already published
 DOTSeq#source#propagate: NO, package depends on 'txdbmaker' which is not available
 doubletrouble#source#propagate: UNNEEDED, same version is already published
-drawProteins#source#propagate: UNNEEDED, same version is already published
 DRIMSeq#source#propagate: UNNEEDED, same version is already published
 DriverNet#source#propagate: UNNEEDED, same version is already published
 drugfindR#source#propagate: UNNEEDED, same version is already published
@@ -625,7 +620,7 @@ fcScan#source#propagate: UNNEEDED, same version is already published
 fdrame#source#propagate: UNNEEDED, same version is already published
 FEAST#source#propagate: UNNEEDED, same version is already published
 FeatSeekR#source#propagate: UNNEEDED, same version is already published
-FELLA#source#propagate: YES
+FELLA#source#propagate: UNNEEDED, same version is already published
 fenr#source#propagate: UNNEEDED, same version is already published
 fgga#source#propagate: UNNEEDED, same version is already published
 FGNet#source#propagate: UNNEEDED, same version is already published
@@ -684,7 +679,7 @@ gCrisprTools#source#propagate: UNNEEDED, same version is already published
 gcrma#source#propagate: UNNEEDED, same version is already published
 GDCRNATools#source#propagate: UNNEEDED, same version is already published
 gDNAx#source#propagate: UNNEEDED, same version is already published
-gDR#source#propagate: UNNEEDED, same version is already published
+gDR#source#propagate: YES
 gDRcore#source#propagate: YES
 gDRimport#source#propagate: UNNEEDED, same version is already published
 gDRplots#source#propagate: YES
@@ -715,7 +710,7 @@ geneRecommender#source#propagate: UNNEEDED, same version is already published
 GeneRegionScan#source#propagate: UNNEEDED, same version is already published
 geneRxCluster#source#propagate: UNNEEDED, same version is already published
 GeneSelectMMD#source#propagate: UNNEEDED, same version is already published
-geneSetSimplifyR#source#propagate: YES
+geneSetSimplifyR#source#propagate: UNNEEDED, same version is already published
 GENESIS#source#propagate: UNNEEDED, same version is already published
 GeneStructureTools#source#propagate: UNNEEDED, same version is already published
 geNetClassifier#source#propagate: UNNEEDED, same version is already published
@@ -802,7 +797,6 @@ graph#source#propagate: UNNEEDED, same version is already published
 GraphAlignment#source#propagate: UNNEEDED, same version is already published
 GraphAT#source#propagate: UNNEEDED, same version is already published
 GraphExperiment#source#propagate: UNNEEDED, same version is already published
-graphite#source#propagate: UNNEEDED, same version is already published
 grayleafspotr#source#propagate: UNNEEDED, same version is already published
 GRENITS#source#propagate: UNNEEDED, same version is already published
 GreyListChIP#source#propagate: UNNEEDED, same version is already published
@@ -831,7 +825,7 @@ GWASTools#source#propagate: UNNEEDED, same version is already published
 gwasurvivr#source#propagate: UNNEEDED, same version is already published
 GWENA#source#propagate: UNNEEDED, same version is already published
 gypsum#source#propagate: UNNEEDED, same version is already published
-h5mread#source#propagate: YES
+h5mread#source#propagate: UNNEEDED, same version is already published
 h5vc#source#propagate: UNNEEDED, same version is already published
 hapFabia#source#propagate: UNNEEDED, same version is already published
 HarmonizR#source#propagate: UNNEEDED, same version is already published
@@ -902,8 +896,8 @@ idr2d#source#propagate: UNNEEDED, same version is already published
 IFAA#source#propagate: UNNEEDED, same version is already published
 igblastr#source#propagate: UNNEEDED, same version is already published
 iGC#source#propagate: UNNEEDED, same version is already published
-igvR#source#propagate: UNNEEDED, same version is already published
-igvShiny#source#propagate: UNNEEDED, same version is already published
+igvR#source#propagate: YES
+igvShiny#source#propagate: YES
 IHW#source#propagate: UNNEEDED, same version is already published
 illuminaio#source#propagate: UNNEEDED, same version is already published
 ILoReg#source#propagate: UNNEEDED, same version is already published
@@ -985,7 +979,7 @@ les#source#propagate: UNNEEDED, same version is already published
 levi#source#propagate: UNNEEDED, same version is already published
 lfa#source#propagate: UNNEEDED, same version is already published
 Lheuristic#source#propagate: UNNEEDED, same version is already published
-limma#source#propagate: YES
+limma#source#propagate: UNNEEDED, same version is already published
 limmaGUI#source#propagate: UNNEEDED, same version is already published
 limpa#source#propagate: UNNEEDED, same version is already published
 limpca#source#propagate: UNNEEDED, same version is already published
@@ -1111,7 +1105,9 @@ methyLImp2#source#propagate: UNNEEDED, same version is already published
 methylInheritance#source#propagate: UNNEEDED, same version is already published
 methylKit#source#propagate: UNNEEDED, same version is already published
 methylMnM#source#propagate: UNNEEDED, same version is already published
+methylPipe#source#propagate: UNNEEDED, same version is already published
 methylscaper#source#propagate: UNNEEDED, same version is already published
+MethylSeekR#source#propagate: UNNEEDED, same version is already published
 MetID#source#propagate: UNNEEDED, same version is already published
 MetMashR#source#propagate: UNNEEDED, same version is already published
 MetNet#source#propagate: UNNEEDED, same version is already published
@@ -1145,6 +1141,7 @@ miRspongeR#source#propagate: UNNEEDED, same version is already published
 mirTarRnaSeq#source#propagate: UNNEEDED, same version is already published
 missRows#source#propagate: UNNEEDED, same version is already published
 mist#source#propagate: UNNEEDED, same version is already published
+mistyR#source#propagate: UNNEEDED, same version is already published
 mitoClone2#source#propagate: UNNEEDED, same version is already published
 mixOmics#source#propagate: UNNEEDED, same version is already published
 MLInterfaces#source#propagate: UNNEEDED, same version is already published
@@ -1157,13 +1154,11 @@ MODA#source#propagate: UNNEEDED, same version is already published
 ModCon#source#propagate: UNNEEDED, same version is already published
 Modstrings#source#propagate: UNNEEDED, same version is already published
 MOGAMUN#source#propagate: UNNEEDED, same version is already published
-mogsa#source#propagate: UNNEEDED, same version is already published
 MoleculeExperiment#source#propagate: UNNEEDED, same version is already published
 MOMA#source#propagate: UNNEEDED, same version is already published
 monaLisa#source#propagate: UNNEEDED, same version is already published
 monocle#source#propagate: UNNEEDED, same version is already published
 mosaics#source#propagate: UNNEEDED, same version is already published
-MOSClip#source#propagate: UNNEEDED, same version is already published
 mosdef#source#propagate: UNNEEDED, same version is already published
 MOSim#source#propagate: NO, package depends on 'scran' which is not available
 Motif2Site#source#propagate: UNNEEDED, same version is already published
@@ -1173,6 +1168,7 @@ motifmatchr#source#propagate: UNNEEDED, same version is already published
 MotifPeeker#source#propagate: UNNEEDED, same version is already published
 motifStack#source#propagate: UNNEEDED, same version is already published
 motifTestR#source#propagate: UNNEEDED, same version is already published
+MouseFM#source#propagate: UNNEEDED, same version is already published
 MPAC#source#propagate: NO, package depends on 'scran' which is not available
 MPFE#source#propagate: UNNEEDED, same version is already published
 mpra#source#propagate: UNNEEDED, same version is already published
@@ -1201,7 +1197,7 @@ MsQuality#source#propagate: UNNEEDED, same version is already published
 MsStash#source#propagate: UNNEEDED, same version is already published
 MSstats#source#propagate: UNNEEDED, same version is already published
 MSstatsBig#source#propagate: UNNEEDED, same version is already published
-MSstatsBioNet#source#propagate: UNNEEDED, same version is already published
+MSstatsBioNet#source#propagate: YES
 MSstatsConvert#source#propagate: UNNEEDED, same version is already published
 MSstatsLiP#source#propagate: UNNEEDED, same version is already published
 MSstatsLOBD#source#propagate: UNNEEDED, same version is already published
@@ -1209,7 +1205,7 @@ MSstatsPTM#source#propagate: UNNEEDED, same version is already published
 MSstatsQC#source#propagate: NO, package depends on 'MSnbase' which is not available
 MSstatsQCgui#source#propagate: NO, package depends on 'MSstatsQC' which is not available
 MSstatsResponse#source#propagate: UNNEEDED, same version is already published
-MSstatsShiny#source#propagate: UNNEEDED, same version is already published
+MSstatsShiny#source#propagate: YES
 MSstatsTMT#source#propagate: UNNEEDED, same version is already published
 MSTree#source#propagate: UNNEEDED, same version is already published
 MuData#source#propagate: UNNEEDED, same version is already published
@@ -1217,7 +1213,6 @@ Mulcom#source#propagate: UNNEEDED, same version is already published
 MultiAssayExperiment#source#propagate: UNNEEDED, same version is already published
 MultiBaC#source#propagate: UNNEEDED, same version is already published
 multiClust#source#propagate: UNNEEDED, same version is already published
-multiGSEA#source#propagate: UNNEEDED, same version is already published
 multiHiCcompare#source#propagate: NO, package depends on 'HiCcompare' which is not available
 MultiMed#source#propagate: UNNEEDED, same version is already published
 multiMiR#source#propagate: UNNEEDED, same version is already published
@@ -1241,6 +1236,7 @@ myvariant#source#propagate: UNNEEDED, same version is already published
 mzID#source#propagate: UNNEEDED, same version is already published
 mzR#source#propagate: UNNEEDED, same version is already published
 NADfinder#source#propagate: NO, package depends on 'trackViewer' which is not available
+NADIA#source#propagate: UNNEEDED, same version is already published
 NanoStringDiff#source#propagate: UNNEEDED, same version is already published
 NanoStringNCTools#source#propagate: UNNEEDED, same version is already published
 NanoTube#source#propagate: UNNEEDED, same version is already published
@@ -1308,7 +1304,7 @@ OncoScore#source#propagate: UNNEEDED, same version is already published
 OncoSimulR#source#propagate: UNNEEDED, same version is already published
 onlineFDR#source#propagate: UNNEEDED, same version is already published
 ontoProc2#source#propagate: UNNEEDED, same version is already published
-openPrimeR#source#propagate: YES
+openPrimeR#source#propagate: UNNEEDED, same version is already published
 OpenStats#source#propagate: UNNEEDED, same version is already published
 oposSOM#source#propagate: UNNEEDED, same version is already published
 optimalFlow#source#propagate: NO, package depends on 'flowMeans' which is not available
@@ -1425,7 +1421,7 @@ PROcess#source#propagate: UNNEEDED, same version is already published
 procoil#source#propagate: UNNEEDED, same version is already published
 proDA#source#propagate: UNNEEDED, same version is already published
 profileplyr#source#propagate: NO, package depends on 'txdbmaker' which is not available
-profileScoreDist#source#propagate: YES
+profileScoreDist#source#propagate: UNNEEDED, same version is already published
 progeny#source#propagate: NO, package depends on 'decoupleR' which is not available
 projectR#source#propagate: UNNEEDED, same version is already published
 prolfqua#source#propagate: UNNEEDED, same version is already published
@@ -1491,7 +1487,7 @@ RankMap#source#propagate: UNNEEDED, same version is already published
 RankProd#source#propagate: UNNEEDED, same version is already published
 RAREsim#source#propagate: UNNEEDED, same version is already published
 RareVariantVis#source#propagate: UNNEEDED, same version is already published
-Rarr#source#propagate: UNNEEDED, same version is already published
+Rarr#source#propagate: YES
 rawDiag#source#propagate: UNNEEDED, same version is already published
 RbcBook1#source#propagate: UNNEEDED, same version is already published
 Rbec#source#propagate: UNNEEDED, same version is already published
@@ -1555,7 +1551,7 @@ RGraph2js#source#propagate: UNNEEDED, same version is already published
 Rgraphviz#source#propagate: UNNEEDED, same version is already published
 rGREAT#source#propagate: UNNEEDED, same version is already published
 RGSEA#source#propagate: UNNEEDED, same version is already published
-rgsepd#source#propagate: UNNEEDED, same version is already published
+rgsepd#source#propagate: YES
 rhdf5#source#propagate: UNNEEDED, same version is already published
 rhdf5client#source#propagate: UNNEEDED, same version is already published
 rhdf5filters#source#propagate: UNNEEDED, same version is already published
@@ -1603,7 +1599,7 @@ rols#source#propagate: UNNEEDED, same version is already published
 ROntoTools#source#propagate: UNNEEDED, same version is already published
 ropls#source#propagate: UNNEEDED, same version is already published
 ROSeq#source#propagate: UNNEEDED, same version is already published
-ROTS#source#propagate: YES
+ROTS#source#propagate: UNNEEDED, same version is already published
 RPA#source#propagate: NO, package depends on 'phyloseq' which is not available
 RPBC#source#propagate: UNNEEDED, same version is already published
 rprimer#source#propagate: UNNEEDED, same version is already published
@@ -1704,7 +1700,7 @@ scQTLtools#source#propagate: UNNEEDED, same version is already published
 scReClassify#source#propagate: UNNEEDED, same version is already published
 screenCounter#source#propagate: UNNEEDED, same version is already published
 ScreenR#source#propagate: UNNEEDED, same version is already published
-scRNAseqApp#source#propagate: YES
+scRNAseqApp#source#propagate: UNNEEDED, same version is already published
 scruff#source#propagate: NO, package depends on 'txdbmaker' which is not available
 scry#source#propagate: UNNEEDED, same version is already published
 scShapes#source#propagate: UNNEEDED, same version is already published
@@ -1725,7 +1721,7 @@ semisup#source#propagate: UNNEEDED, same version is already published
 seq.hotSPOT#source#propagate: UNNEEDED, same version is already published
 SeqArray#source#propagate: UNNEEDED, same version is already published
 seqCAT#source#propagate: UNNEEDED, same version is already published
-seqcombo#source#propagate: YES
+seqcombo#source#propagate: UNNEEDED, same version is already published
 SeqGate#source#propagate: UNNEEDED, same version is already published
 SeqGSEA#source#propagate: UNNEEDED, same version is already published
 Seqinfo#source#propagate: UNNEEDED, same version is already published
@@ -1743,9 +1739,10 @@ sevenC#source#propagate: NO, package depends on 'InteractionSet' which is not av
 sfi#source#propagate: UNNEEDED, same version is already published
 SGSeq#source#propagate: UNNEEDED, same version is already published
 SharedObject#source#propagate: UNNEEDED, same version is already published
+shiny.gosling#source#propagate: UNNEEDED, same version is already published
 shinybiocloader#source#propagate: UNNEEDED, same version is already published
 shinyDSP#source#propagate: UNNEEDED, same version is already published
-ShortRead#source#propagate: UNNEEDED, same version is already published
+ShortRead#source#propagate: YES
 SIAMCAT#source#propagate: NO, package depends on 'phyloseq' which is not available
 SICtools#source#propagate: UNNEEDED, same version is already published
 SigCheck#source#propagate: UNNEEDED, same version is already published
@@ -1843,11 +1840,9 @@ spqn#source#propagate: UNNEEDED, same version is already published
 SPsimSeq#source#propagate: NO, package depends on 'phyloseq' which is not available
 sRACIPE#source#propagate: UNNEEDED, same version is already published
 SRAdb#source#propagate: UNNEEDED, same version is already published
-srnadiff#source#propagate: UNNEEDED, same version is already published
 sscu#source#propagate: UNNEEDED, same version is already published
 sSeq#source#propagate: UNNEEDED, same version is already published
 ssize#source#propagate: UNNEEDED, same version is already published
-sSNAPPY#source#propagate: UNNEEDED, same version is already published
 ssrch#source#propagate: UNNEEDED, same version is already published
 ssviz#source#propagate: UNNEEDED, same version is already published
 StabMap#source#propagate: UNNEEDED, same version is already published
@@ -1879,7 +1874,7 @@ sva#source#propagate: UNNEEDED, same version is already published
 svaNUMT#source#propagate: UNNEEDED, same version is already published
 svaRetro#source#propagate: UNNEEDED, same version is already published
 SwarnSeq#source#propagate: UNNEEDED, same version is already published
-swfdr#source#propagate: YES
+swfdr#source#propagate: UNNEEDED, same version is already published
 switchBox#source#propagate: UNNEEDED, same version is already published
 switchde#source#propagate: UNNEEDED, same version is already published
 synapsis#source#propagate: UNNEEDED, same version is already published
@@ -1902,7 +1897,7 @@ TCseq#source#propagate: UNNEEDED, same version is already published
 TDbasedUFE#source#propagate: UNNEEDED, same version is already published
 TDbasedUFEadv#source#propagate: UNNEEDED, same version is already published
 TENET#source#propagate: UNNEEDED, same version is already published
-TENxIO#source#propagate: YES
+TENxIO#source#propagate: UNNEEDED, same version is already published
 tenXplore#source#propagate: UNNEEDED, same version is already published
 TEQC#source#propagate: UNNEEDED, same version is already published
 terapadog#source#propagate: UNNEEDED, same version is already published
@@ -1914,9 +1909,10 @@ TFEA.ChIP#source#propagate: UNNEEDED, same version is already published
 TFutils#source#propagate: UNNEEDED, same version is already published
 thyroidBRS#source#propagate: UNNEEDED, same version is already published
 tidyCoverage#source#propagate: UNNEEDED, same version is already published
+tidyexposomics#source#propagate: UNNEEDED, same version is already published
 tidyFlowCore#source#propagate: NO, package depends on 'flowCore' which is not available
 tidyomics#source#propagate: UNNEEDED, same version is already published
-tidyprint#source#propagate: UNNEEDED, same version is already published
+tidyprint#source#propagate: YES
 tidysbml#source#propagate: UNNEEDED, same version is already published
 tigre#source#propagate: UNNEEDED, same version is already published
 tilingArray#source#propagate: UNNEEDED, same version is already published
