@@ -1160,7 +1160,7 @@ assorthead#kunpeng2#buildsrc: OK
 assorthead#kunpeng2#checksrc: OK
 ASURAT#nebbiolo1#install: OK
 ASURAT#nebbiolo1#buildsrc: OK
-ASURAT#nebbiolo1#checksrc: ERROR
+ASURAT#nebbiolo1#checksrc: OK
 ASURAT#kjohnson3#install: OK
 ASURAT#kjohnson3#buildsrc: ERROR
 ASURAT#kjohnson3#checksrc: skipped
@@ -2056,7 +2056,7 @@ BiocFHIR#kunpeng2#buildsrc: OK
 BiocFHIR#kunpeng2#checksrc: OK
 BiocFileCache#nebbiolo1#install: OK
 BiocFileCache#nebbiolo1#buildsrc: OK
-BiocFileCache#nebbiolo1#checksrc: ERROR
+BiocFileCache#nebbiolo1#checksrc: OK
 BiocFileCache#kjohnson3#install: OK
 BiocFileCache#kjohnson3#buildsrc: OK
 BiocFileCache#kjohnson3#checksrc: OK
@@ -2671,8 +2671,8 @@ BSgenome#kunpeng2#install: OK
 BSgenome#kunpeng2#buildsrc: OK
 BSgenome#kunpeng2#checksrc: ERROR
 BSgenomeForge#nebbiolo1#install: OK
-BSgenomeForge#nebbiolo1#buildsrc: OK
-BSgenomeForge#nebbiolo1#checksrc: OK
+BSgenomeForge#nebbiolo1#buildsrc: ERROR
+BSgenomeForge#nebbiolo1#checksrc: skipped
 BSgenomeForge#kjohnson3#install: OK
 BSgenomeForge#kjohnson3#buildsrc: ERROR
 BSgenomeForge#kjohnson3#checksrc: skipped
@@ -2715,7 +2715,7 @@ bugsigdbr#nebbiolo1#buildsrc: OK
 bugsigdbr#nebbiolo1#checksrc: ERROR
 bugsigdbr#kjohnson3#install: OK
 bugsigdbr#kjohnson3#buildsrc: OK
-bugsigdbr#kjohnson3#checksrc: OK
+bugsigdbr#kjohnson3#checksrc: ERROR
 bugsigdbr#kjohnson3#buildbin: OK
 bugsigdbr#kunpeng2#install: OK
 bugsigdbr#kunpeng2#buildsrc: ERROR
@@ -3302,7 +3302,7 @@ CellMixS#kunpeng2#buildsrc: OK
 CellMixS#kunpeng2#checksrc: WARNINGS
 cellNexus#nebbiolo1#install: OK
 cellNexus#nebbiolo1#buildsrc: OK
-cellNexus#nebbiolo1#checksrc: ERROR
+cellNexus#nebbiolo1#checksrc: OK
 cellNexus#kjohnson3#install: OK
 cellNexus#kjohnson3#buildsrc: OK
 cellNexus#kjohnson3#checksrc: ERROR
@@ -4842,7 +4842,7 @@ COSNet#kunpeng2#buildsrc: OK
 COSNet#kunpeng2#checksrc: WARNINGS
 COTAN#nebbiolo1#install: OK
 COTAN#nebbiolo1#buildsrc: OK
-COTAN#nebbiolo1#checksrc: OK
+COTAN#nebbiolo1#checksrc: ERROR
 COTAN#kjohnson3#install: ERROR
 COTAN#kjohnson3#buildsrc: ERROR
 COTAN#kjohnson3#checksrc: skipped
@@ -4900,6 +4900,16 @@ CPSM#kjohnson3#buildbin: skipped
 CPSM#kunpeng2#install: OK
 CPSM#kunpeng2#buildsrc: OK
 CPSM#kunpeng2#checksrc: OK
+CPTACdata#nebbiolo1#install: OK
+CPTACdata#nebbiolo1#buildsrc: ERROR
+CPTACdata#nebbiolo1#checksrc: skipped
+CPTACdata#kjohnson3#install: OK
+CPTACdata#kjohnson3#buildsrc: ERROR
+CPTACdata#kjohnson3#checksrc: skipped
+CPTACdata#kjohnson3#buildbin: skipped
+CPTACdata#kunpeng2#install: NA
+CPTACdata#kunpeng2#buildsrc: NA
+CPTACdata#kunpeng2#checksrc: NA
 cpvSNP#nebbiolo1#install: OK
 cpvSNP#nebbiolo1#buildsrc: OK
 cpvSNP#nebbiolo1#checksrc: OK
@@ -5081,8 +5091,8 @@ crumblr#kunpeng2#install: OK
 crumblr#kunpeng2#buildsrc: ERROR
 crumblr#kunpeng2#checksrc: skipped
 crupR#nebbiolo1#install: OK
-crupR#nebbiolo1#buildsrc: ERROR
-crupR#nebbiolo1#checksrc: skipped
+crupR#nebbiolo1#buildsrc: OK
+crupR#nebbiolo1#checksrc: ERROR
 crupR#kjohnson3#install: ERROR
 crupR#kjohnson3#buildsrc: ERROR
 crupR#kjohnson3#checksrc: skipped
@@ -6048,7 +6058,7 @@ DEScan2#kunpeng2#buildsrc: OK
 DEScan2#kunpeng2#checksrc: OK
 DESeq2#nebbiolo1#install: OK
 DESeq2#nebbiolo1#buildsrc: OK
-DESeq2#nebbiolo1#checksrc: ERROR
+DESeq2#nebbiolo1#checksrc: OK
 DESeq2#kjohnson3#install: ERROR
 DESeq2#kjohnson3#buildsrc: ERROR
 DESeq2#kjohnson3#checksrc: skipped
@@ -6607,8 +6617,8 @@ doubletrouble#kunpeng2#install: OK
 doubletrouble#kunpeng2#buildsrc: OK
 doubletrouble#kunpeng2#checksrc: WARNINGS
 drawProteins#nebbiolo1#install: OK
-drawProteins#nebbiolo1#buildsrc: ERROR
-drawProteins#nebbiolo1#checksrc: skipped
+drawProteins#nebbiolo1#buildsrc: OK
+drawProteins#nebbiolo1#checksrc: OK
 drawProteins#kjohnson3#install: OK
 drawProteins#kjohnson3#buildsrc: OK
 drawProteins#kjohnson3#checksrc: OK
@@ -6668,7 +6678,7 @@ drugfindR#kunpeng2#buildsrc: OK
 drugfindR#kunpeng2#checksrc: OK
 drugTargetInteractions#nebbiolo1#install: OK
 drugTargetInteractions#nebbiolo1#buildsrc: OK
-drugTargetInteractions#nebbiolo1#checksrc: ERROR
+drugTargetInteractions#nebbiolo1#checksrc: OK
 drugTargetInteractions#kjohnson3#install: OK
 drugTargetInteractions#kjohnson3#buildsrc: OK
 drugTargetInteractions#kjohnson3#checksrc: OK
@@ -7197,8 +7207,8 @@ ensembldb#kunpeng2#install: OK
 ensembldb#kunpeng2#buildsrc: ERROR
 ensembldb#kunpeng2#checksrc: skipped
 epialleleR#nebbiolo1#install: OK
-epialleleR#nebbiolo1#buildsrc: ERROR
-epialleleR#nebbiolo1#checksrc: skipped
+epialleleR#nebbiolo1#buildsrc: OK
+epialleleR#nebbiolo1#checksrc: OK
 epialleleR#kjohnson3#install: ERROR
 epialleleR#kjohnson3#buildsrc: ERROR
 epialleleR#kjohnson3#checksrc: skipped
@@ -7597,8 +7607,8 @@ exposomeSC#kunpeng2#install: OK
 exposomeSC#kunpeng2#buildsrc: ERROR
 exposomeSC#kunpeng2#checksrc: skipped
 ExpressionAtlas#nebbiolo1#install: OK
-ExpressionAtlas#nebbiolo1#buildsrc: ERROR
-ExpressionAtlas#nebbiolo1#checksrc: skipped
+ExpressionAtlas#nebbiolo1#buildsrc: OK
+ExpressionAtlas#nebbiolo1#checksrc: ERROR
 ExpressionAtlas#kjohnson3#install: ERROR
 ExpressionAtlas#kjohnson3#buildsrc: ERROR
 ExpressionAtlas#kjohnson3#checksrc: skipped
@@ -9728,7 +9738,7 @@ goProfiles#kunpeng2#buildsrc: OK
 goProfiles#kunpeng2#checksrc: OK
 GOSemSim#nebbiolo1#install: OK
 GOSemSim#nebbiolo1#buildsrc: OK
-GOSemSim#nebbiolo1#checksrc: OK
+GOSemSim#nebbiolo1#checksrc: ERROR
 GOSemSim#kjohnson3#install: OK
 GOSemSim#kjohnson3#buildsrc: OK
 GOSemSim#kjohnson3#checksrc: ERROR
@@ -9898,7 +9908,7 @@ GraphExperiment#kunpeng2#buildsrc: OK
 GraphExperiment#kunpeng2#checksrc: OK
 graphite#nebbiolo1#install: OK
 graphite#nebbiolo1#buildsrc: OK
-graphite#nebbiolo1#checksrc: ERROR
+graphite#nebbiolo1#checksrc: OK
 graphite#kjohnson3#install: OK
 graphite#kjohnson3#buildsrc: ERROR
 graphite#kjohnson3#checksrc: skipped
@@ -10138,7 +10148,7 @@ Guitar#kunpeng2#buildsrc: OK
 Guitar#kunpeng2#checksrc: OK
 gVenn#nebbiolo1#install: OK
 gVenn#nebbiolo1#buildsrc: OK
-gVenn#nebbiolo1#checksrc: ERROR
+gVenn#nebbiolo1#checksrc: OK
 gVenn#kjohnson3#install: ERROR
 gVenn#kjohnson3#buildsrc: ERROR
 gVenn#kjohnson3#checksrc: skipped
@@ -13157,7 +13167,7 @@ MeSHDbi#kunpeng2#buildsrc: OK
 MeSHDbi#kunpeng2#checksrc: OK
 meshes#nebbiolo1#install: OK
 meshes#nebbiolo1#buildsrc: OK
-meshes#nebbiolo1#checksrc: OK
+meshes#nebbiolo1#checksrc: ERROR
 meshes#kjohnson3#install: ERROR
 meshes#kjohnson3#buildsrc: ERROR
 meshes#kjohnson3#checksrc: skipped
@@ -14327,7 +14337,7 @@ MOGAMUN#kunpeng2#buildsrc: OK
 MOGAMUN#kunpeng2#checksrc: OK
 mogsa#nebbiolo1#install: OK
 mogsa#nebbiolo1#buildsrc: OK
-mogsa#nebbiolo1#checksrc: ERROR
+mogsa#nebbiolo1#checksrc: OK
 mogsa#kjohnson3#install: ERROR
 mogsa#kjohnson3#buildsrc: ERROR
 mogsa#kjohnson3#checksrc: skipped
@@ -14407,7 +14417,7 @@ mosbi#kunpeng2#buildsrc: ERROR
 mosbi#kunpeng2#checksrc: skipped
 MOSClip#nebbiolo1#install: OK
 MOSClip#nebbiolo1#buildsrc: OK
-MOSClip#nebbiolo1#checksrc: ERROR
+MOSClip#nebbiolo1#checksrc: OK
 MOSClip#kjohnson3#install: ERROR
 MOSClip#kjohnson3#buildsrc: ERROR
 MOSClip#kjohnson3#checksrc: skipped
@@ -14606,8 +14616,8 @@ MsBackendMassbank#kunpeng2#install: OK
 MsBackendMassbank#kunpeng2#buildsrc: OK
 MsBackendMassbank#kunpeng2#checksrc: OK
 MsBackendMassIVE#nebbiolo1#install: OK
-MsBackendMassIVE#nebbiolo1#buildsrc: ERROR
-MsBackendMassIVE#nebbiolo1#checksrc: skipped
+MsBackendMassIVE#nebbiolo1#buildsrc: OK
+MsBackendMassIVE#nebbiolo1#checksrc: ERROR
 MsBackendMassIVE#kjohnson3#install: ERROR
 MsBackendMassIVE#kjohnson3#buildsrc: ERROR
 MsBackendMassIVE#kjohnson3#checksrc: skipped
@@ -15067,7 +15077,7 @@ MultiDataSet#kunpeng2#buildsrc: ERROR
 MultiDataSet#kunpeng2#checksrc: skipped
 multiGSEA#nebbiolo1#install: OK
 multiGSEA#nebbiolo1#buildsrc: OK
-multiGSEA#nebbiolo1#checksrc: ERROR
+multiGSEA#nebbiolo1#checksrc: OK
 multiGSEA#kjohnson3#install: ERROR
 multiGSEA#kjohnson3#buildsrc: ERROR
 multiGSEA#kjohnson3#checksrc: skipped
@@ -18515,7 +18525,7 @@ RCM#kunpeng2#buildsrc: OK
 RCM#kunpeng2#checksrc: OK
 Rcollectl#nebbiolo1#install: OK
 Rcollectl#nebbiolo1#buildsrc: OK
-Rcollectl#nebbiolo1#checksrc: OK
+Rcollectl#nebbiolo1#checksrc: ERROR
 Rcollectl#kunpeng2#install: OK
 Rcollectl#kunpeng2#buildsrc: ERROR
 Rcollectl#kunpeng2#checksrc: skipped
@@ -18930,8 +18940,8 @@ rexposome#kunpeng2#install: OK
 rexposome#kunpeng2#buildsrc: OK
 rexposome#kunpeng2#checksrc: WARNINGS
 rfaRm#nebbiolo1#install: OK
-rfaRm#nebbiolo1#buildsrc: ERROR
-rfaRm#nebbiolo1#checksrc: skipped
+rfaRm#nebbiolo1#buildsrc: OK
+rfaRm#nebbiolo1#checksrc: ERROR
 rfaRm#kjohnson3#install: ERROR
 rfaRm#kjohnson3#buildsrc: ERROR
 rfaRm#kjohnson3#checksrc: skipped
@@ -19031,7 +19041,7 @@ rGREAT#kunpeng2#buildsrc: OK
 rGREAT#kunpeng2#checksrc: OK
 RGSEA#nebbiolo1#install: OK
 RGSEA#nebbiolo1#buildsrc: OK
-RGSEA#nebbiolo1#checksrc: OK
+RGSEA#nebbiolo1#checksrc: ERROR
 RGSEA#kjohnson3#install: OK
 RGSEA#kjohnson3#buildsrc: ERROR
 RGSEA#kjohnson3#checksrc: skipped
@@ -19041,7 +19051,7 @@ RGSEA#kunpeng2#buildsrc: OK
 RGSEA#kunpeng2#checksrc: OK
 rgsepd#nebbiolo1#install: OK
 rgsepd#nebbiolo1#buildsrc: OK
-rgsepd#nebbiolo1#checksrc: OK
+rgsepd#nebbiolo1#checksrc: WARNINGS
 rgsepd#kjohnson3#install: ERROR
 rgsepd#kjohnson3#buildsrc: ERROR
 rgsepd#kjohnson3#checksrc: skipped
@@ -21373,7 +21383,7 @@ ShortRead#kunpeng2#buildsrc: OK
 ShortRead#kunpeng2#checksrc: ERROR
 SIAMCAT#nebbiolo1#install: OK
 SIAMCAT#nebbiolo1#buildsrc: OK
-SIAMCAT#nebbiolo1#checksrc: OK
+SIAMCAT#nebbiolo1#checksrc: ERROR
 SIAMCAT#kjohnson3#install: ERROR
 SIAMCAT#kjohnson3#buildsrc: ERROR
 SIAMCAT#kjohnson3#checksrc: skipped
@@ -22603,7 +22613,7 @@ SpotClean#kunpeng2#buildsrc: OK
 SpotClean#kunpeng2#checksrc: OK
 SPOTlight#nebbiolo1#install: OK
 SPOTlight#nebbiolo1#buildsrc: OK
-SPOTlight#nebbiolo1#checksrc: ERROR
+SPOTlight#nebbiolo1#checksrc: OK
 SPOTlight#kjohnson3#install: ERROR
 SPOTlight#kjohnson3#buildsrc: ERROR
 SPOTlight#kjohnson3#checksrc: skipped
@@ -22713,7 +22723,7 @@ ssize#kunpeng2#buildsrc: OK
 ssize#kunpeng2#checksrc: OK
 sSNAPPY#nebbiolo1#install: OK
 sSNAPPY#nebbiolo1#buildsrc: OK
-sSNAPPY#nebbiolo1#checksrc: ERROR
+sSNAPPY#nebbiolo1#checksrc: OK
 sSNAPPY#kjohnson3#install: ERROR
 sSNAPPY#kjohnson3#buildsrc: ERROR
 sSNAPPY#kjohnson3#checksrc: skipped
@@ -23413,7 +23423,7 @@ TDbasedUFEadv#kunpeng2#buildsrc: OK
 TDbasedUFEadv#kunpeng2#checksrc: OK
 TEKRABber#nebbiolo1#install: OK
 TEKRABber#nebbiolo1#buildsrc: OK
-TEKRABber#nebbiolo1#checksrc: ERROR
+TEKRABber#nebbiolo1#checksrc: OK
 TEKRABber#kjohnson3#install: ERROR
 TEKRABber#kjohnson3#buildsrc: ERROR
 TEKRABber#kjohnson3#checksrc: skipped
@@ -23653,7 +23663,7 @@ tidySpatialExperiment#kunpeng2#buildsrc: ERROR
 tidySpatialExperiment#kunpeng2#checksrc: skipped
 tidySummarizedExperiment#nebbiolo1#install: OK
 tidySummarizedExperiment#nebbiolo1#buildsrc: OK
-tidySummarizedExperiment#nebbiolo1#checksrc: ERROR
+tidySummarizedExperiment#nebbiolo1#checksrc: OK
 tidySummarizedExperiment#kjohnson3#install: ERROR
 tidySummarizedExperiment#kjohnson3#buildsrc: ERROR
 tidySummarizedExperiment#kjohnson3#checksrc: skipped
