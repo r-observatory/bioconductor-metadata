@@ -6,17 +6,16 @@ csawUsersGuide#source#propagate: UNNEEDED, same version is already published
 cytofWorkflow#source#propagate: NO, package depends on 'CATALYST' which is not available
 ExpHunterSuite#source#propagate: NO, package depends on 'annotatr' which is not available
 ExpressionNormalizationWorkflow#source#propagate: UNNEEDED, same version is already published
-fluentGenomics#source#propagate: YES
-generegulation#source#propagate: YES
+fluentGenomics#source#propagate: UNNEEDED, same version is already published
+generegulation#source#propagate: UNNEEDED, same version is already published
 GeoMxWorkflows#source#propagate: UNNEEDED, same version is already published
-liftOver#source#propagate: YES
+liftOver#source#propagate: UNNEEDED, same version is already published
 maEndToEnd#source#propagate: UNNEEDED, same version is already published
 recountWorkflow#source#propagate: NO, package depends on 'derfinderPlot' which is not available
 RNAseq123#source#propagate: UNNEEDED, same version is already published
 rnaseqDTU#source#propagate: NO, package depends on 'stageR' which is not available
 rnaseqGene#source#propagate: NO, package depends on 'tximeta' which is not available
-RnaSeqGeneEdgeRQL#source#propagate: UNNEEDED, same version is already published
-seqpac#source#propagate: YES
-sequencing#source#propagate: YES
+seqpac#source#propagate: UNNEEDED, same version is already published
+sequencing#source#propagate: UNNEEDED, same version is already published
 simpleSingleCell#source#propagate: UNNEEDED, same version is already published
-variants#source#propagate: YES
+variants#source#propagate: UNNEEDED, same version is already published

@@ -27,7 +27,7 @@ AmpAffyExample#nebbiolo1#buildsrc: OK
 AmpAffyExample#nebbiolo1#checksrc: WARNINGS
 AnnotatedBCGEData#nebbiolo1#install: OK
 AnnotatedBCGEData#nebbiolo1#buildsrc: OK
-AnnotatedBCGEData#nebbiolo1#checksrc: ERROR
+AnnotatedBCGEData#nebbiolo1#checksrc: OK
 antiProfilesData#nebbiolo1#install: OK
 antiProfilesData#nebbiolo1#buildsrc: OK
 antiProfilesData#nebbiolo1#checksrc: OK
@@ -899,8 +899,8 @@ prostateCancerVarambally#nebbiolo1#install: OK
 prostateCancerVarambally#nebbiolo1#buildsrc: OK
 prostateCancerVarambally#nebbiolo1#checksrc: WARNINGS
 ProteinGymR#nebbiolo1#install: OK
-ProteinGymR#nebbiolo1#buildsrc: OK
-ProteinGymR#nebbiolo1#checksrc: OK
+ProteinGymR#nebbiolo1#buildsrc: ERROR
+ProteinGymR#nebbiolo1#checksrc: skipped
 PscanRBackgrounds#nebbiolo1#install: OK
 PscanRBackgrounds#nebbiolo1#buildsrc: OK
 PscanRBackgrounds#nebbiolo1#checksrc: OK
@@ -1145,8 +1145,8 @@ TENxBUSData#nebbiolo1#install: OK
 TENxBUSData#nebbiolo1#buildsrc: OK
 TENxBUSData#nebbiolo1#checksrc: OK
 TENxPBMCData#nebbiolo1#install: OK
-TENxPBMCData#nebbiolo1#buildsrc: ERROR
-TENxPBMCData#nebbiolo1#checksrc: skipped
+TENxPBMCData#nebbiolo1#buildsrc: OK
+TENxPBMCData#nebbiolo1#checksrc: OK
 TENxVisiumData#nebbiolo1#install: OK
 TENxVisiumData#nebbiolo1#buildsrc: OK
 TENxVisiumData#nebbiolo1#checksrc: OK

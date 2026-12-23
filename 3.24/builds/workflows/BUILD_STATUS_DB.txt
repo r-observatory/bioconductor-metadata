@@ -11,9 +11,9 @@ chipseqDB#nebbiolo2#buildsrc: OK
 csawUsersGuide#nebbiolo2#install: OK
 csawUsersGuide#nebbiolo2#buildsrc: OK
 cytofWorkflow#nebbiolo2#install: OK
-cytofWorkflow#nebbiolo2#buildsrc: ERROR
+cytofWorkflow#nebbiolo2#buildsrc: OK
 EGSEA123#nebbiolo2#install: OK
-EGSEA123#nebbiolo2#buildsrc: OK
+EGSEA123#nebbiolo2#buildsrc: ERROR
 ExpHunterSuite#nebbiolo2#install: OK
 ExpHunterSuite#nebbiolo2#buildsrc: OK
 ExpressionNormalizationWorkflow#nebbiolo2#install: OK
@@ -29,7 +29,7 @@ highthroughputassays#nebbiolo2#buildsrc: OK
 liftOver#nebbiolo2#install: OK
 liftOver#nebbiolo2#buildsrc: OK
 maEndToEnd#nebbiolo2#install: OK
-maEndToEnd#nebbiolo2#buildsrc: ERROR
+maEndToEnd#nebbiolo2#buildsrc: OK
 methylationArrayAnalysis#nebbiolo2#install: OK
 methylationArrayAnalysis#nebbiolo2#buildsrc: ERROR
 recountWorkflow#nebbiolo2#install: OK
@@ -41,7 +41,7 @@ rnaseqDTU#nebbiolo2#buildsrc: OK
 rnaseqGene#nebbiolo2#install: OK
 rnaseqGene#nebbiolo2#buildsrc: OK
 RnaSeqGeneEdgeRQL#nebbiolo2#install: OK
-RnaSeqGeneEdgeRQL#nebbiolo2#buildsrc: OK
+RnaSeqGeneEdgeRQL#nebbiolo2#buildsrc: ERROR
 savingBiocObjects#nebbiolo2#install: OK
 savingBiocObjects#nebbiolo2#buildsrc: OK
 seqpac#nebbiolo2#install: OK
@@ -50,7 +50,7 @@ sequencing#nebbiolo2#install: OK
 sequencing#nebbiolo2#buildsrc: OK
 simpleSingleCell#nebbiolo2#install: OK
 simpleSingleCell#nebbiolo2#buildsrc: OK
-SingscoreAMLMutations#nebbiolo2#install: OK
+SingscoreAMLMutations#nebbiolo2#install: ERROR
 SingscoreAMLMutations#nebbiolo2#buildsrc: ERROR
 TCGAWorkflow#nebbiolo2#install: ERROR
 TCGAWorkflow#nebbiolo2#buildsrc: ERROR

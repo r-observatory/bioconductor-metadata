@@ -41,7 +41,7 @@ rnaseqDTU#nebbiolo1#buildsrc: OK
 rnaseqGene#nebbiolo1#install: OK
 rnaseqGene#nebbiolo1#buildsrc: OK
 RnaSeqGeneEdgeRQL#nebbiolo1#install: OK
-RnaSeqGeneEdgeRQL#nebbiolo1#buildsrc: OK
+RnaSeqGeneEdgeRQL#nebbiolo1#buildsrc: ERROR
 savingBiocObjects#nebbiolo1#install: OK
 savingBiocObjects#nebbiolo1#buildsrc: ERROR
 seqpac#nebbiolo1#install: OK

@@ -7,6 +7,7 @@ airway#source#propagate: UNNEEDED, same version is already published
 ALL#source#propagate: UNNEEDED, same version is already published
 ALLMLL#source#propagate: UNNEEDED, same version is already published
 AmpAffyExample#source#propagate: UNNEEDED, same version is already published
+AnnotatedBCGEData#source#propagate: UNNEEDED, same version is already published
 antiProfilesData#source#propagate: UNNEEDED, same version is already published
 aracne.networks#source#propagate: UNNEEDED, same version is already published
 ARRmData#source#propagate: UNNEEDED, same version is already published
@@ -42,7 +43,7 @@ cfToolsData#source#propagate: UNNEEDED, same version is already published
 ChAMPdata#source#propagate: UNNEEDED, same version is already published
 ChimpHumanBrainData#source#propagate: UNNEEDED, same version is already published
 ChIPDBData#source#propagate: UNNEEDED, same version is already published
-chipenrich.data#source#propagate: YES
+chipenrich.data#source#propagate: UNNEEDED, same version is already published
 ChIPexoQualExample#source#propagate: UNNEEDED, same version is already published
 chipseqDBData#source#propagate: UNNEEDED, same version is already published
 CLAMPData#source#propagate: UNNEEDED, same version is already published
@@ -58,7 +59,7 @@ CONFESSdata#source#propagate: UNNEEDED, same version is already published
 COPDSexualDimorphism.data#source#propagate: UNNEEDED, same version is already published
 CopyhelpeR#source#propagate: UNNEEDED, same version is already published
 CoSIAdata#source#propagate: UNNEEDED, same version is already published
-COSMIC.67#source#propagate: YES
+COSMIC.67#source#propagate: UNNEEDED, same version is already published
 CRCL18#source#propagate: UNNEEDED, same version is already published
 crisprScoreData#source#propagate: UNNEEDED, same version is already published
 curatedAdipoArray#source#propagate: UNNEEDED, same version is already published
@@ -91,7 +92,7 @@ DuoClustering2018#source#propagate: UNNEEDED, same version is already published
 DvDdata#source#propagate: UNNEEDED, same version is already published
 dyebiasexamples#source#propagate: UNNEEDED, same version is already published
 easierData#source#propagate: UNNEEDED, same version is already published
-EatonEtAlChIPseq#source#propagate: YES
+EatonEtAlChIPseq#source#propagate: UNNEEDED, same version is already published
 ecoliLeucine#source#propagate: UNNEEDED, same version is already published
 EGSEAdata#source#propagate: UNNEEDED, same version is already published
 ELMER.data#source#propagate: UNNEEDED, same version is already published
@@ -121,7 +122,7 @@ gDNAinRNAseqData#source#propagate: UNNEEDED, same version is already published
 gDRtestData#source#propagate: UNNEEDED, same version is already published
 geneLenDataBase#source#propagate: NO, package depends on 'txdbmaker' which is not available
 genomationData#source#propagate: UNNEEDED, same version is already published
-GenomicDistributionsData#source#propagate: YES
+GenomicDistributionsData#source#propagate: UNNEEDED, same version is already published
 GIGSEAdata#source#propagate: UNNEEDED, same version is already published
 golubEsets#source#propagate: UNNEEDED, same version is already published
 gpaExample#source#propagate: UNNEEDED, same version is already published
@@ -182,7 +183,7 @@ KEGGandMetacoreDzPathwaysGEO#source#propagate: UNNEEDED, same version is already
 KEGGdzPathwaysGEO#source#propagate: UNNEEDED, same version is already published
 kidpack#source#propagate: UNNEEDED, same version is already published
 KOdata#source#propagate: UNNEEDED, same version is already published
-leeBamViews#source#propagate: YES
+leeBamViews#source#propagate: UNNEEDED, same version is already published
 LegATo#source#propagate: UNNEEDED, same version is already published
 leukemiasEset#source#propagate: UNNEEDED, same version is already published
 LiebermanAidenHiC2009#source#propagate: UNNEEDED, same version is already published
@@ -240,7 +241,7 @@ Neve2006#source#propagate: UNNEEDED, same version is already published
 NGScopyData#source#propagate: UNNEEDED, same version is already published
 nmrdata#source#propagate: UNNEEDED, same version is already published
 nullrangesData#source#propagate: NO, package depends on 'InteractionSet' which is not available
-NxtIRFdata#source#propagate: YES
+NxtIRFdata#source#propagate: UNNEEDED, same version is already published
 ObMiTi#source#propagate: UNNEEDED, same version is already published
 oct4#source#propagate: UNNEEDED, same version is already published
 octad.db#source#propagate: UNNEEDED, same version is already published
@@ -266,7 +267,6 @@ prostateCancerGrasso#source#propagate: UNNEEDED, same version is already publish
 prostateCancerStockholm#source#propagate: UNNEEDED, same version is already published
 prostateCancerTaylor#source#propagate: UNNEEDED, same version is already published
 prostateCancerVarambally#source#propagate: UNNEEDED, same version is already published
-ProteinGymR#source#propagate: UNNEEDED, same version is already published
 PscanRBackgrounds#source#propagate: UNNEEDED, same version is already published
 ptairData#source#propagate: UNNEEDED, same version is already published
 PtH2O2lipids#source#propagate: NO, package depends on 'xcms' which is not available
@@ -278,7 +278,7 @@ QDNAseq.hg19#source#propagate: UNNEEDED, same version is already published
 QDNAseq.mm10#source#propagate: UNNEEDED, same version is already published
 qPLEXdata#source#propagate: NO, package depends on 'qPLEXanalyzer' which is not available
 QUBICdata#source#propagate: UNNEEDED, same version is already published
-raerdata#source#propagate: YES
+raerdata#source#propagate: UNNEEDED, same version is already published
 rcellminerData#source#propagate: UNNEEDED, same version is already published
 ReactomeGSA.data#source#propagate: UNNEEDED, same version is already published
 rheumaticConditionWOLLBOLD#source#propagate: UNNEEDED, same version is already published
@@ -291,7 +291,7 @@ RnBeads.hg38#source#propagate: UNNEEDED, same version is already published
 RnBeads.mm10#source#propagate: UNNEEDED, same version is already published
 RnBeads.mm9#source#propagate: UNNEEDED, same version is already published
 RnBeads.rn5#source#propagate: UNNEEDED, same version is already published
-RRBSdata#source#propagate: YES
+RRBSdata#source#propagate: UNNEEDED, same version is already published
 RUVnormalizeData#source#propagate: UNNEEDED, same version is already published
 sampleClassifierData#source#propagate: UNNEEDED, same version is already published
 SBGNview.data#source#propagate: UNNEEDED, same version is already published
@@ -341,6 +341,7 @@ TCGAWorkflowData#source#propagate: UNNEEDED, same version is already published
 TENET.ExperimentHub#source#propagate: UNNEEDED, same version is already published
 TENxBrainData#source#propagate: UNNEEDED, same version is already published
 TENxBUSData#source#propagate: UNNEEDED, same version is already published
+TENxPBMCData#source#propagate: UNNEEDED, same version is already published
 TENxVisiumData#source#propagate: UNNEEDED, same version is already published
 timecoursedata#source#propagate: UNNEEDED, same version is already published
 tinesath1cdf#source#propagate: UNNEEDED, same version is already published
@@ -352,7 +353,7 @@ tuberculosis#source#propagate: UNNEEDED, same version is already published
 TumourMethData#source#propagate: NO, package depends on 'ExperimentHubData' which is not available
 tweeDEseqCountData#source#propagate: UNNEEDED, same version is already published
 tximportData#source#propagate: UNNEEDED, same version is already published
-VariantToolsData#source#propagate: YES
+VariantToolsData#source#propagate: UNNEEDED, same version is already published
 VectraPolarisData#source#propagate: UNNEEDED, same version is already published
 vulcandata#source#propagate: UNNEEDED, same version is already published
 WeberDivechaLCdata#source#propagate: UNNEEDED, same version is already published

@@ -701,8 +701,8 @@ MACSdata#nebbiolo2#install: OK
 MACSdata#nebbiolo2#buildsrc: OK
 MACSdata#nebbiolo2#checksrc: OK
 mammaPrintData#nebbiolo2#install: OK
-mammaPrintData#nebbiolo2#buildsrc: OK
-mammaPrintData#nebbiolo2#checksrc: WARNINGS
+mammaPrintData#nebbiolo2#buildsrc: ERROR
+mammaPrintData#nebbiolo2#checksrc: skipped
 maqcExpression4plex#nebbiolo2#install: OK
 maqcExpression4plex#nebbiolo2#buildsrc: OK
 maqcExpression4plex#nebbiolo2#checksrc: OK
@@ -752,8 +752,8 @@ MethylSeqData#nebbiolo2#install: OK
 MethylSeqData#nebbiolo2#buildsrc: OK
 MethylSeqData#nebbiolo2#checksrc: OK
 MicrobiomeBenchmarkData#nebbiolo2#install: OK
-MicrobiomeBenchmarkData#nebbiolo2#buildsrc: ERROR
-MicrobiomeBenchmarkData#nebbiolo2#checksrc: skipped
+MicrobiomeBenchmarkData#nebbiolo2#buildsrc: OK
+MicrobiomeBenchmarkData#nebbiolo2#checksrc: OK
 microbiomeDataSets#nebbiolo2#install: OK
 microbiomeDataSets#nebbiolo2#buildsrc: OK
 microbiomeDataSets#nebbiolo2#checksrc: OK
@@ -1162,9 +1162,9 @@ SpatialDatasets#nebbiolo2#checksrc: WARNINGS
 spatialDmelxsim#nebbiolo2#install: OK
 spatialDmelxsim#nebbiolo2#buildsrc: OK
 spatialDmelxsim#nebbiolo2#checksrc: OK
-spatialLIBD#nebbiolo2#install: ERROR
-spatialLIBD#nebbiolo2#buildsrc: ERROR
-spatialLIBD#nebbiolo2#checksrc: skipped
+spatialLIBD#nebbiolo2#install: OK
+spatialLIBD#nebbiolo2#buildsrc: OK
+spatialLIBD#nebbiolo2#checksrc: ERROR
 SpikeIn#nebbiolo2#install: OK
 SpikeIn#nebbiolo2#buildsrc: OK
 SpikeIn#nebbiolo2#checksrc: OK
@@ -1266,7 +1266,7 @@ topdownrdata#nebbiolo2#buildsrc: OK
 topdownrdata#nebbiolo2#checksrc: OK
 TransOmicsData#nebbiolo2#install: OK
 TransOmicsData#nebbiolo2#buildsrc: OK
-TransOmicsData#nebbiolo2#checksrc: ERROR
+TransOmicsData#nebbiolo2#checksrc: OK
 tuberculosis#nebbiolo2#install: OK
 tuberculosis#nebbiolo2#buildsrc: OK
 tuberculosis#nebbiolo2#checksrc: OK
