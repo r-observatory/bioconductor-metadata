@@ -1,11 +1,106 @@
 # bioconductor-metadata
 
-This pipeline collects and publishes metadata for Bioconductor packages across
-the software, annotation, experiment, and workflows repositories. It fetches
-package-level fields from the VIEWS files and release-date information from the
-Bioconductor config.yaml, then writes the aggregated data to the
-`r-observatory/bioconductor-metadata` GitHub repository for downstream
-consumers.
+Metadata for Bioconductor packages, software, annotation, experiment and workflow
+packages alike: title, authors, license, dependencies, the releases each package has
+been in, vignettes, checksums, and the results of Bioconductor's daily builds. It is
+read from bioconductor.org (the VIEWS files, `config.yaml`, the build reports and
+the `PACKAGES` files) and from the release branches on `github.com/bioc`. The result
+is one SQLite database, `bioconductor-metadata.db` (about 60 MB, not compressed), updated daily.
+
+## Get the data
+
+```sh
+gh release download current --repo r-observatory/bioconductor-metadata --pattern bioconductor-metadata.db
+```
+
+```r
+options(timeout = 600)  # R stops a download after 60 seconds otherwise
+download.file(
+  "https://github.com/r-observatory/bioconductor-metadata/releases/download/current/bioconductor-metadata.db",
+  "bioconductor-metadata.db", mode = "wb"
+)
+library(DBI)
+con <- dbConnect(RSQLite::SQLite(), "bioconductor-metadata.db")
+
+# The software packages in the current release
+dbGetQuery(con, "
+  SELECT name, version, title, first_release
+  FROM bioc_packages
+  WHERE in_current = 1 AND category = 'software'
+  ORDER BY name
+")
+
+# Errors in the current release's builds and checks now
+dbGetQuery(con, "
+  SELECT h.package, h.node, h.stage, h.status, h.first_seen
+  FROM bioc_build_status_history h
+  WHERE h.ended_on IS NULL AND h.status = 'ERROR'
+    AND h.bioc_version = (SELECT version FROM bioc_releases ORDER BY seq DESC LIMIT 1)
+  ORDER BY h.package
+")
+dbDisconnect(con)
+```
+
+```python
+import sqlite3
+import urllib.request
+
+urllib.request.urlretrieve(
+    "https://github.com/r-observatory/bioconductor-metadata/releases/download/current/bioconductor-metadata.db",
+    "bioconductor-metadata.db",
+)
+con = sqlite3.connect("bioconductor-metadata.db")
+print(con.execute(
+    "SELECT category, COUNT(*) FROM bioc_packages WHERE in_current = 1 GROUP BY category"
+).fetchall())
+con.close()
+```
+
+For Bioconductor's data together with the other R Observatory sources, use
+[r-observatory/data](https://github.com/r-observatory/data) or the site,
+[observe.rstats.dev](https://observe.rstats.dev).
+
+## Tables
+
+| Table | One row per | Key |
+|---|---|---|
+| `bioc_packages` | package, past ones included, with the first and last release it was in | `name` |
+| `bioc_authors` | person credited by a package | none |
+| `bioc_releases` | Bioconductor release, with its date and R version | `version` |
+| `bioc_vignettes` | vignette of a package in the current release | `package`, `seq` |
+| `bioc_view_edges` | parent and child term of biocViews in a release | none |
+| `bioc_names_all` | package name ever seen, `live` or `archived` | `name_lower` |
+| `bioc_build_reports` | build report read | `bioc_version`, `repo`, `report_at` |
+| `bioc_build_status_history` | time a status held, per package, node and stage | `package`, `bioc_version`, `repo`, `node`, `stage`, `episode_seq` |
+| `bioc_views_history` | time a value held, per package and VIEWS field | `package`, `field`, `episode_seq` |
+| `bioc_package_checksums` | package in a release, with its version and MD5 | `release`, `repository`, `package` |
+
+## What to know before you use it
+
+- For the packages in Bioconductor now, use `in_current = 1`. `in_devel = 1` only says
+  that the repository has a branch called `devel` or `master`, which is also true of
+  about 790 packages that left Bioconductor years ago. Those have an empty `category`.
+- `first_release` and `last_release` come from the release branches on
+  `github.com/bioc`. Annotation packages have no repository there, so most of them have
+  neither, and the same goes for a few experiment packages.
+- Releases are text, and as text `3.10` sorts before `3.9`. Use `seq` in
+  `bioc_releases` for their order.
+- Bioconductor keeps only its latest build reports, so the build history begins on
+  2026-09-29, and `bioc_views_history` on 2026-09-30.
+- `bioc_vignettes` covers the current release only, `bioc_package_checksums` releases
+  from 2.10 on, and `bioc_view_edges` releases from 1.8 on.
+- `bioc_authors` has only packages whose DESCRIPTION has an `Authors@R` field: 1,881 of
+  the 3,922 packages in the current release have no row (2026-12-24). For those, use the
+  plain `author_text` in `bioc_packages`.
+
+## Updates
+
+A run starts every day at 06:00 UTC and replaces the files on the rolling `current`
+release about ten minutes later. A second one at 11:00 UTC steps in only when the day
+has no successful run yet. There are no dated copies. To see how fresh the data is,
+read `generated_at` in
+[manifest.json](https://github.com/r-observatory/bioconductor-metadata/releases/download/current/manifest.json),
+which also lists the build reports read, the rows per table and the size and sha256 of the database.
 
 ## Build reports and VIEWS history
 
@@ -32,6 +127,10 @@ A run that publishes replaces the database and the manifest on the `current` rel
 Every release in `bioc_releases` is read, and devel under its version number. A release that is neither current nor devel no longer changes, so each of its repositories is read once and kept; the current release and devel are read on every run and their rows replaced. A repository a release does not have (HTTP 404) is skipped and listed under `checksums.missing` in the manifest, which also counts the releases and repositories read and the rows.
 
 The checksums never stop or hold up the catalog. A failed read keeps that repository's earlier rows, and after three failures in a row or ten minutes of reading the rest waits for the next run.
+
+## License
+
+The data comes from [Bioconductor](https://bioconductor.org/). This repository is proprietary. Copyright (c) 2026 HJJB, LLC. All rights reserved; see [LICENSE](LICENSE).
 
 ## Feedback
 
