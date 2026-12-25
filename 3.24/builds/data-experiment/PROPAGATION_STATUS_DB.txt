@@ -54,6 +54,7 @@ ChimpHumanBrainData#source#propagate: UNNEEDED, same version is already publishe
 ChIPDBData#source#propagate: UNNEEDED, same version is already published
 chipenrich.data#source#propagate: UNNEEDED, same version is already published
 ChIPexoQualExample#source#propagate: UNNEEDED, same version is already published
+chipseqDBData#source#propagate: YES
 ChIPXpressData#source#propagate: UNNEEDED, same version is already published
 CLAMPData#source#propagate: UNNEEDED, same version is already published
 CLL#source#propagate: UNNEEDED, same version is already published
@@ -103,6 +104,7 @@ DoReMiTra#source#propagate: UNNEEDED, same version is already published
 dressCheck#source#propagate: UNNEEDED, same version is already published
 DropletTestFiles#source#propagate: UNNEEDED, same version is already published
 DrugVsDiseasedata#source#propagate: UNNEEDED, same version is already published
+DuoClustering2018#source#propagate: YES
 DvDdata#source#propagate: UNNEEDED, same version is already published
 dyebiasexamples#source#propagate: UNNEEDED, same version is already published
 easierData#source#propagate: UNNEEDED, same version is already published
@@ -197,7 +199,6 @@ HuMMANet#source#propagate: UNNEEDED, same version is already published
 IHWpaper#source#propagate: UNNEEDED, same version is already published
 Illumina450ProbeVariants.db#source#propagate: UNNEEDED, same version is already published
 IlluminaDataTestFiles#source#propagate: UNNEEDED, same version is already published
-imcdatasets#source#propagate: UNNEEDED, same version is already published
 iModMixData#source#propagate: UNNEEDED, same version is already published
 ITALICSData#source#propagate: UNNEEDED, same version is already published
 Iyer517#source#propagate: UNNEEDED, same version is already published
@@ -312,7 +313,6 @@ PWMEnrich.Hsapiens.background#source#propagate: UNNEEDED, same version is alread
 PWMEnrich.Mmusculus.background#source#propagate: UNNEEDED, same version is already published
 QDNAseq.hg19#source#propagate: UNNEEDED, same version is already published
 QDNAseq.mm10#source#propagate: UNNEEDED, same version is already published
-qPLEXdata#source#propagate: UNNEEDED, same version is already published
 QUBICdata#source#propagate: UNNEEDED, same version is already published
 raerdata#source#propagate: UNNEEDED, same version is already published
 rcellminerData#source#propagate: UNNEEDED, same version is already published
@@ -363,6 +363,7 @@ SomaticCancerAlterations#source#propagate: UNNEEDED, same version is already pub
 SpaMTPData#source#propagate: UNNEEDED, same version is already published
 SpatialDatasets#source#propagate: UNNEEDED, same version is already published
 spatialDmelxsim#source#propagate: UNNEEDED, same version is already published
+spatialLIBD#source#propagate: YES
 SpikeIn#source#propagate: UNNEEDED, same version is already published
 SpikeInSubset#source#propagate: UNNEEDED, same version is already published
 spqnData#source#propagate: UNNEEDED, same version is already published

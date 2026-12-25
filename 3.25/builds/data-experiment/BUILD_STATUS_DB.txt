@@ -240,7 +240,7 @@ curatedOvarianData#nebbiolo1#buildsrc: OK
 curatedOvarianData#nebbiolo1#checksrc: OK
 curatedPCaData#nebbiolo1#install: OK
 curatedPCaData#nebbiolo1#buildsrc: OK
-curatedPCaData#nebbiolo1#checksrc: OK
+curatedPCaData#nebbiolo1#checksrc: WARNINGS
 curatedTBData#nebbiolo1#install: OK
 curatedTBData#nebbiolo1#buildsrc: OK
 curatedTBData#nebbiolo1#checksrc: WARNINGS
@@ -509,8 +509,8 @@ HCATonsilData#nebbiolo1#install: OK
 HCATonsilData#nebbiolo1#buildsrc: OK
 HCATonsilData#nebbiolo1#checksrc: OK
 HD2013SGI#nebbiolo1#install: OK
-HD2013SGI#nebbiolo1#buildsrc: OK
-HD2013SGI#nebbiolo1#checksrc: WARNINGS
+HD2013SGI#nebbiolo1#buildsrc: ERROR
+HD2013SGI#nebbiolo1#checksrc: skipped
 HDCytoData#nebbiolo1#install: OK
 HDCytoData#nebbiolo1#buildsrc: OK
 HDCytoData#nebbiolo1#checksrc: OK
@@ -597,7 +597,7 @@ IlluminaDataTestFiles#nebbiolo1#buildsrc: OK
 IlluminaDataTestFiles#nebbiolo1#checksrc: OK
 imcdatasets#nebbiolo1#install: OK
 imcdatasets#nebbiolo1#buildsrc: OK
-imcdatasets#nebbiolo1#checksrc: OK
+imcdatasets#nebbiolo1#checksrc: TIMEOUT
 ITALICSData#nebbiolo1#install: OK
 ITALICSData#nebbiolo1#buildsrc: OK
 ITALICSData#nebbiolo1#checksrc: WARNINGS
@@ -714,7 +714,7 @@ MethylSeqData#nebbiolo1#buildsrc: OK
 MethylSeqData#nebbiolo1#checksrc: OK
 MicrobiomeBenchmarkData#nebbiolo1#install: OK
 MicrobiomeBenchmarkData#nebbiolo1#buildsrc: OK
-MicrobiomeBenchmarkData#nebbiolo1#checksrc: OK
+MicrobiomeBenchmarkData#nebbiolo1#checksrc: ERROR
 microbiomeDataSets#nebbiolo1#install: OK
 microbiomeDataSets#nebbiolo1#buildsrc: OK
 microbiomeDataSets#nebbiolo1#checksrc: OK
@@ -899,8 +899,8 @@ prostateCancerVarambally#nebbiolo1#install: OK
 prostateCancerVarambally#nebbiolo1#buildsrc: OK
 prostateCancerVarambally#nebbiolo1#checksrc: WARNINGS
 ProteinGymR#nebbiolo1#install: OK
-ProteinGymR#nebbiolo1#buildsrc: ERROR
-ProteinGymR#nebbiolo1#checksrc: skipped
+ProteinGymR#nebbiolo1#buildsrc: OK
+ProteinGymR#nebbiolo1#checksrc: OK
 PscanRBackgrounds#nebbiolo1#install: OK
 PscanRBackgrounds#nebbiolo1#buildsrc: OK
 PscanRBackgrounds#nebbiolo1#checksrc: OK
@@ -929,8 +929,8 @@ QDNAseq.mm10#nebbiolo1#install: OK
 QDNAseq.mm10#nebbiolo1#buildsrc: OK
 QDNAseq.mm10#nebbiolo1#checksrc: OK
 qPLEXdata#nebbiolo1#install: OK
-qPLEXdata#nebbiolo1#buildsrc: OK
-qPLEXdata#nebbiolo1#checksrc: WARNINGS
+qPLEXdata#nebbiolo1#buildsrc: ERROR
+qPLEXdata#nebbiolo1#checksrc: skipped
 QUBICdata#nebbiolo1#install: OK
 QUBICdata#nebbiolo1#buildsrc: OK
 QUBICdata#nebbiolo1#checksrc: OK
@@ -1009,9 +1009,9 @@ scMultiome#nebbiolo1#checksrc: skipped
 scpdata#nebbiolo1#install: OK
 scpdata#nebbiolo1#buildsrc: OK
 scpdata#nebbiolo1#checksrc: OK
-scRNAseq#nebbiolo1#install: ERROR
-scRNAseq#nebbiolo1#buildsrc: ERROR
-scRNAseq#nebbiolo1#checksrc: skipped
+scRNAseq#nebbiolo1#install: OK
+scRNAseq#nebbiolo1#buildsrc: OK
+scRNAseq#nebbiolo1#checksrc: OK
 scTHI.data#nebbiolo1#install: OK
 scTHI.data#nebbiolo1#buildsrc: OK
 scTHI.data#nebbiolo1#checksrc: OK
@@ -1078,7 +1078,7 @@ SpatialDatasets#nebbiolo1#checksrc: WARNINGS
 spatialDmelxsim#nebbiolo1#install: OK
 spatialDmelxsim#nebbiolo1#buildsrc: OK
 spatialDmelxsim#nebbiolo1#checksrc: OK
-spatialLIBD#nebbiolo1#install: ERROR
+spatialLIBD#nebbiolo1#install: OK
 spatialLIBD#nebbiolo1#buildsrc: ERROR
 spatialLIBD#nebbiolo1#checksrc: skipped
 SpikeIn#nebbiolo1#install: OK
@@ -1103,8 +1103,8 @@ systemPipeRdata#nebbiolo1#install: OK
 systemPipeRdata#nebbiolo1#buildsrc: OK
 systemPipeRdata#nebbiolo1#checksrc: OK
 TabulaMurisData#nebbiolo1#install: OK
-TabulaMurisData#nebbiolo1#buildsrc: ERROR
-TabulaMurisData#nebbiolo1#checksrc: skipped
+TabulaMurisData#nebbiolo1#buildsrc: OK
+TabulaMurisData#nebbiolo1#checksrc: OK
 TabulaMurisSenisData#nebbiolo1#install: OK
 TabulaMurisSenisData#nebbiolo1#buildsrc: OK
 TabulaMurisSenisData#nebbiolo1#checksrc: OK

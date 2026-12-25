@@ -173,8 +173,8 @@ ChIPexoQualExample#nebbiolo2#install: OK
 ChIPexoQualExample#nebbiolo2#buildsrc: OK
 ChIPexoQualExample#nebbiolo2#checksrc: OK
 chipseqDBData#nebbiolo2#install: OK
-chipseqDBData#nebbiolo2#buildsrc: ERROR
-chipseqDBData#nebbiolo2#checksrc: skipped
+chipseqDBData#nebbiolo2#buildsrc: OK
+chipseqDBData#nebbiolo2#checksrc: OK
 ChIPXpressData#nebbiolo2#install: OK
 ChIPXpressData#nebbiolo2#buildsrc: OK
 ChIPXpressData#nebbiolo2#checksrc: WARNINGS
@@ -258,7 +258,7 @@ curatedOvarianData#nebbiolo2#buildsrc: OK
 curatedOvarianData#nebbiolo2#checksrc: OK
 curatedPCaData#nebbiolo2#install: OK
 curatedPCaData#nebbiolo2#buildsrc: OK
-curatedPCaData#nebbiolo2#checksrc: OK
+curatedPCaData#nebbiolo2#checksrc: WARNINGS
 curatedTBData#nebbiolo2#install: OK
 curatedTBData#nebbiolo2#buildsrc: OK
 curatedTBData#nebbiolo2#checksrc: WARNINGS
@@ -329,8 +329,8 @@ DrugVsDiseasedata#nebbiolo2#install: OK
 DrugVsDiseasedata#nebbiolo2#buildsrc: OK
 DrugVsDiseasedata#nebbiolo2#checksrc: OK
 DuoClustering2018#nebbiolo2#install: OK
-DuoClustering2018#nebbiolo2#buildsrc: ERROR
-DuoClustering2018#nebbiolo2#checksrc: skipped
+DuoClustering2018#nebbiolo2#buildsrc: OK
+DuoClustering2018#nebbiolo2#checksrc: OK
 DvDdata#nebbiolo2#install: OK
 DvDdata#nebbiolo2#buildsrc: OK
 DvDdata#nebbiolo2#checksrc: WARNINGS
@@ -627,7 +627,7 @@ IlluminaDataTestFiles#nebbiolo2#buildsrc: OK
 IlluminaDataTestFiles#nebbiolo2#checksrc: OK
 imcdatasets#nebbiolo2#install: OK
 imcdatasets#nebbiolo2#buildsrc: OK
-imcdatasets#nebbiolo2#checksrc: OK
+imcdatasets#nebbiolo2#checksrc: TIMEOUT
 iModMixData#nebbiolo2#install: OK
 iModMixData#nebbiolo2#buildsrc: OK
 iModMixData#nebbiolo2#checksrc: OK
@@ -700,7 +700,7 @@ macrophage#nebbiolo2#checksrc: OK
 MACSdata#nebbiolo2#install: OK
 MACSdata#nebbiolo2#buildsrc: OK
 MACSdata#nebbiolo2#checksrc: OK
-mammaPrintData#nebbiolo2#install: OK
+mammaPrintData#nebbiolo2#install: TIMEOUT
 mammaPrintData#nebbiolo2#buildsrc: ERROR
 mammaPrintData#nebbiolo2#checksrc: skipped
 maqcExpression4plex#nebbiolo2#install: OK
@@ -977,8 +977,8 @@ QDNAseq.mm10#nebbiolo2#install: OK
 QDNAseq.mm10#nebbiolo2#buildsrc: OK
 QDNAseq.mm10#nebbiolo2#checksrc: OK
 qPLEXdata#nebbiolo2#install: OK
-qPLEXdata#nebbiolo2#buildsrc: OK
-qPLEXdata#nebbiolo2#checksrc: WARNINGS
+qPLEXdata#nebbiolo2#buildsrc: ERROR
+qPLEXdata#nebbiolo2#checksrc: skipped
 QUBICdata#nebbiolo2#install: OK
 QUBICdata#nebbiolo2#buildsrc: OK
 QUBICdata#nebbiolo2#checksrc: OK
@@ -1164,7 +1164,7 @@ spatialDmelxsim#nebbiolo2#buildsrc: OK
 spatialDmelxsim#nebbiolo2#checksrc: OK
 spatialLIBD#nebbiolo2#install: OK
 spatialLIBD#nebbiolo2#buildsrc: OK
-spatialLIBD#nebbiolo2#checksrc: ERROR
+spatialLIBD#nebbiolo2#checksrc: OK
 SpikeIn#nebbiolo2#install: OK
 SpikeIn#nebbiolo2#buildsrc: OK
 SpikeIn#nebbiolo2#checksrc: OK
