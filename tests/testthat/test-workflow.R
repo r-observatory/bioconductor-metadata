@@ -89,3 +89,15 @@ test_that("the final check warns about a report not published yet and never list
   expect_match(run, '.outcome != "applied" and .outcome != "unchanged" and .outcome != "not_published"',
                fixed = TRUE)
 })
+
+test_that("a missing description fails a pull request and not the daily run", {
+  daily <- step_named(wf_steps(), "Run unit tests")
+  expect_equal(daily$env$SKIP_DICTIONARY_TEST, "true")
+
+  test <- yaml::read_yaml(test_path("..", "..", ".github", "workflows", "test.yml"))
+  suite <- step_named(test$jobs$test$steps, "Run unit tests")
+  expect_equal(suite$run, daily$run)
+  expect_null(suite$env)
+  expect_null(test$jobs$test$env)
+  expect_null(test$env)
+})

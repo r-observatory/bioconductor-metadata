@@ -95,6 +95,13 @@ FIXTURE_DESC <- list(
     '', sep = "\n")
 )
 
+# Descriptions of its own, so that no fault in dictionary.csv reaches these tests.
+FIXTURE_DICTIONARY <- data.frame(
+  table_name = "bioc_packages", column_name = c("", "name"),
+  description = c("One row per package.", "Name of the package."),
+  unit = NA_character_, null_means = NA_character_, source = NA_character_,
+  stringsAsFactors = FALSE)
+
 # Branch vectors per package.
 # PkgSoft and PkgAnnot are current (have RELEASE_3_23).
 # PkgOld stopped at 3.22 -- it was removed before the current release.
@@ -115,6 +122,8 @@ make_stub_io <- function(prev_pkgs = NULL, prev_auths = NULL, prev_manifest = li
 
   list(
     config_yaml = function() FIXTURE_CONFIG_YAML,
+
+    dictionary = function() FIXTURE_DICTIONARY,
 
     fetch_views = function(cat) {
       switch(cat,
@@ -638,6 +647,7 @@ test_that("manifest$changed is FALSE on steady-state incremental run", {
     biocviews_fingerprint = .FIXTURE_BIOCVIEWS_FP_3_23,
     views_sha256          = .FIXTURE_VIEWS_SHA,
     builds_fingerprint    = "",
+    dictionary_fingerprint = dictionary_fingerprint(FIXTURE_DICTIONARY),
     schema                = BIOC_METADATA_SCHEMA
   ))
 
@@ -2184,6 +2194,7 @@ test_that("a run clears the upstream files an earlier run left in the same out d
     biocviews_fingerprint = .FIXTURE_BIOCVIEWS_FP_3_23,
     views_sha256          = .FIXTURE_VIEWS_SHA,
     builds_fingerprint    = "",
+    dictionary_fingerprint = dictionary_fingerprint(FIXTURE_DICTIONARY),
     schema                = BIOC_METADATA_SCHEMA))
 }
 
@@ -2454,4 +2465,81 @@ test_that("an unreadable prior catalog leaves no status file", {
   io$prev_catalog <- function() stop("Prior bioconductor-metadata.db download failed")
   expect_error(main(out, io = io, live_floor = 1L), "download failed")
   expect_false(file.exists(file.path(out, "status.json")))
+})
+
+# ---------------------------------------------------------------------------
+# Data dictionary
+# ---------------------------------------------------------------------------
+
+dictionary_of <- function(out) {
+  con <- RSQLite::dbConnect(RSQLite::SQLite(), file.path(out, "bioconductor-metadata.db"))
+  on.exit(RSQLite::dbDisconnect(con))
+  if (!RSQLite::dbExistsTable(con, "data_dictionary")) return(NULL)
+  RSQLite::dbReadTable(con, "data_dictionary")
+}
+
+test_that("the published database describes every table and column", {
+  # The daily job sets this: a missing description must not cost a day's data.
+  skip_if(nzchar(Sys.getenv("SKIP_DICTIONARY_TEST")), "SKIP_DICTIONARY_TEST is set")
+  out <- file.path(withr::local_tempdir(), "out")
+  io <- make_stub_io(build_files = all_build_files())
+  io$dictionary <- default_io()$dictionary
+  res <- suppressMessages(run_update(io, out, force_full = TRUE))
+  rows <- io$dictionary()
+  con <- RSQLite::dbConnect(RSQLite::SQLite(), file.path(out, "bioconductor-metadata.db"))
+  withr::defer(RSQLite::dbDisconnect(con))
+  expect_setequal(RSQLite::dbListTables(con),
+                  c("bioc_packages", "bioc_authors", "bioc_releases", "bioc_vignettes",
+                    "bioc_view_edges", "bioc_names_all", "bioc_build_reports",
+                    "bioc_build_status_history", "bioc_views_history",
+                    "bioc_package_checksums", "data_dictionary"))
+  expect_equal(dictionary_problems(con, rows), character(0))
+  expect_equal(dictionary_of(out), rows)
+  expect_equal(res$manifest$tables$data_dictionary, nrow(rows))
+})
+
+test_that("a corrected description republishes and the same ones do not", {
+  tmp <- withr::local_tempdir()
+  run <- function(rows, out) {
+    io <- make_stub_io(prev_pkgs = .bv_prev_pkgs, prev_manifest = .steady_manifest())
+    io$dictionary <- function() rows
+    suppressMessages(run_update(io, file.path(tmp, out), force_full = FALSE))
+  }
+  expect_false(run(FIXTURE_DICTIONARY, "same")$manifest$changed)
+  corrected <- FIXTURE_DICTIONARY
+  corrected$null_means[2] <- "The name is not known."
+  expect_true(run(corrected, "corrected")$manifest$changed)
+  expect_equal(dictionary_of(file.path(tmp, "corrected")), corrected)
+})
+
+test_that("a dictionary that cannot be read is a warning, and the last one stays", {
+  tmp <- withr::local_tempdir()
+  run <- function(prior, out) {
+    io <- make_stub_io(prev_pkgs = .bv_prev_pkgs, prev_manifest = .steady_manifest(),
+                       prev_state = list(dictionary = prior))
+    io$dictionary <- function() stop("dictionary.csv has no rows")
+    said <- capture.output(
+      res <- suppressMessages(run_update(io, file.path(tmp, out), force_full = FALSE)))
+    expect_true("::warning::data_dictionary not written: dictionary.csv has no rows" %in% said)
+    res
+  }
+  res <- run(FIXTURE_DICTIONARY, "prior")
+  expect_false(res$manifest$changed)
+  expect_equal(dictionary_of(file.path(tmp, "prior")), FIXTURE_DICTIONARY)
+
+  # Without an earlier one the database goes out as it is.
+  run(NULL, "none")
+  expect_null(dictionary_of(file.path(tmp, "none")))
+})
+
+test_that("the prior catalog brings its descriptions along", {
+  out <- file.path(withr::local_tempdir(), "out")
+  suppressMessages(run_update(make_stub_io(), out, force_full = TRUE))
+  db <- file.path(out, "bioconductor-metadata.db")
+  expect_equal(read_catalog_db(db)$dictionary, FIXTURE_DICTIONARY)
+
+  con <- RSQLite::dbConnect(RSQLite::SQLite(), db)
+  RSQLite::dbExecute(con, "DROP TABLE data_dictionary")
+  RSQLite::dbDisconnect(con)
+  expect_null(read_catalog_db(db)$dictionary)
 })

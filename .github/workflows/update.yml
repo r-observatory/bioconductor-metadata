@@ -117,6 +117,9 @@ jobs:
             any::withr
             any::curl
       - name: Run unit tests
+        env:
+          # A missing description must not cost a day's data; test.yml fails on it.
+          SKIP_DICTIONARY_TEST: "true"
         run: Rscript tests/testthat.R
       - name: Build catalog
         id: build

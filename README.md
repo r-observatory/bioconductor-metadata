@@ -74,6 +74,7 @@ For Bioconductor's data together with the other R Observatory sources, use
 | `bioc_build_status_history` | time a status held, per package, node and stage | `package`, `bioc_version`, `repo`, `node`, `stage`, `episode_seq` |
 | `bioc_views_history` | time a value held, per package and VIEWS field | `package`, `field`, `episode_seq` |
 | `bioc_package_checksums` | package in a release, with its version and MD5 | `release`, `repository`, `package` |
+| `data_dictionary` | table or column, with what it means | `table_name`, `column_name` |
 
 ## What to know before you use it
 

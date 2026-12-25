@@ -952,3 +952,8 @@ views_sha256 <- function(texts) {
   }, character(1))
   text_sha256(paste(body, collapse = "\n"))
 }
+
+#' Publish-gate fingerprint of the data_dictionary rows, in their order.
+dictionary_fingerprint <- function(rows) {
+  text_sha256(do.call(paste, c(as.list(rows[DICTIONARY_COLUMNS]), sep = "\t")))
+}
