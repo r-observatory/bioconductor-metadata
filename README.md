@@ -90,9 +90,11 @@ For Bioconductor's data together with the other R Observatory sources, use
   2026-09-29, and `bioc_views_history` on 2026-09-30.
 - `bioc_vignettes` covers the current release only, `bioc_package_checksums` releases
   from 2.10 on, and `bioc_view_edges` releases from 1.8 on.
-- `bioc_authors` has only packages whose DESCRIPTION has an `Authors@R` field: 1,881 of
-  the 3,922 packages in the current release have no row (2026-12-24). For those, use the
-  plain `author_text` in `bioc_packages`.
+- `bioc_authors` has only packages whose `Authors@R` field could be read: 1,881 of the
+  3,922 packages in the current release have no row (2026-12-24). Of these, 906 have no
+  repository on `github.com/bioc`, as most annotation packages, so the field was never
+  read; the others do not have it, or it could not be read. For all of them, use the plain
+  `author_text` in `bioc_packages`.
 
 ## Updates
 
