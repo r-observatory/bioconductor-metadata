@@ -39,6 +39,9 @@ if (!exists("views_state_rows", mode = "function")) {
 if (!exists("read_checksum_state", mode = "function")) {
   source(file.path(.script_dir, "checksums.R"))
 }
+if (!exists("read_dictionary", mode = "function")) {
+  source(file.path(.script_dir, "dictionary.R"))
+}
 
 iso <- function(t) format(t, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
 
@@ -582,6 +585,7 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
                  build_status_df = builds$history,
                  views_history_df = views_hist$history,
                  checksums_df = checksums$rows)
+  dictionary_fp <- add_dictionary(db_path, io, prev$dictionary)
 
   # Integrity / completeness core for the primary published db. export_catalog
   # closes its own connection before returning, so the file on disk is
@@ -617,6 +621,7 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
     (prev$manifest$source$releases_fingerprint  %||% "") != releases_fingerprint ||
     (prev$manifest$source$biocviews_fingerprint %||% "") != biocviews_fingerprint ||
     (prev$manifest$source$checksums_fingerprint %||% "") != checksums_fp ||
+    (prev$manifest$source$dictionary_fingerprint %||% "") != dictionary_fp ||
     !identical(as.integer(prev$manifest$source$schema %||% NA_integer_), BIOC_METADATA_SCHEMA)
 
   manifest <- list(
@@ -658,6 +663,7 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
       views_sha256          = views_sha,
       builds_fingerprint    = builds_fp,
       checksums_fingerprint = checksums_fp,
+      dictionary_fingerprint = dictionary_fp,
       n_view_edges          = nrow(view_edges_df),
       schema                = BIOC_METADATA_SCHEMA
     )
@@ -691,6 +697,24 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
 
   list(changed = manifest_changed, manifest = manifest, archive_files = archive_files,
        status = status)
+}
+
+# Writes data_dictionary, what each table and column means, into the new db. A
+# dictionary.csv that cannot be read is a warning, and the prior release's rows
+# go in instead. Returns the publish-gate fingerprint of the rows written, ""
+# for none.
+add_dictionary <- function(db_path, io, prior) {
+  con <- RSQLite::dbConnect(RSQLite::SQLite(), db_path)
+  on.exit(RSQLite::dbDisconnect(con), add = TRUE)
+  write <- function(rows) {
+    write_dictionary(con, rows)
+    dictionary_fingerprint(rows)
+  }
+  tryCatch(write(io$dictionary()), error = function(e) {
+    cat("::warning::data_dictionary not written: ", conditionMessage(e), "\n", sep = "")
+    if (is.null(prior)) return("")
+    tryCatch(write(prior), error = function(e) "")
+  })
 }
 
 # Files for the archive branch. Only the newest applied report is listed, read
@@ -983,7 +1007,8 @@ read_catalog_db <- function(db_path, manifest = list()) {
        checksums     = tryCatch(read("bioc_package_checksums"), error = function(e) {
          message("Prior checksum table not read: ", conditionMessage(e))
          NULL
-       }))
+       }),
+       dictionary    = tryCatch(read("data_dictionary"), error = function(e) NULL))
 }
 
 # The prior catalog from the `current` release. No release is a bootstrap; a
@@ -1031,6 +1056,8 @@ read_prev_catalog <- function(sleep = Sys.sleep) {
 
 default_io <- function(sleep = Sys.sleep, http = http_get) {
   list(
+    dictionary = function() read_dictionary(file.path(.script_dir, "..", "dictionary.csv")),
+
     config_yaml = function() {
       with_retry(
         paste(readLines(url(CONFIG_YAML_URL), warn = FALSE), collapse = "\n")

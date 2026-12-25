@@ -254,6 +254,10 @@ test_that("--bootstrap starts from scratch past an unreadable prior and says so"
   out <- file.path(tmp, "out")
   io <- list(
     config_yaml = function() "release_dates:\n  '3.23': 04/29/2026\n",
+    dictionary = function() {
+      data.frame(table_name = "bioc_packages", column_name = "", description = "Packages.",
+                 unit = NA_character_, null_means = NA_character_, source = NA_character_)
+    },
     fetch_views = function(cat) "",
     list_repos = function() character(0),
     fetch_biocviews_dot = function(branch) NULL,
