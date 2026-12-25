@@ -128,10 +128,6 @@ Every release in `bioc_releases` is read, and devel under its version number. A 
 
 The checksums never stop or hold up the catalog. A failed read keeps that repository's earlier rows, and after three failures in a row or ten minutes of reading the rest waits for the next run.
 
-## License
-
-The data comes from [Bioconductor](https://bioconductor.org/). This repository is proprietary. Copyright (c) 2026 HJJB, LLC. All rights reserved; see [LICENSE](LICENSE).
-
 ## Feedback
 
 Found a bug, a wrong number, or a missing package? Report it at [r-observatory/feedback](https://github.com/r-observatory/feedback/issues/new/choose). All feedback about R Observatory, the site, the data, and the pipelines, is tracked in one place.
