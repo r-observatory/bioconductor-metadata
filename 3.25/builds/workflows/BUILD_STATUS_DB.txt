@@ -29,7 +29,7 @@ highthroughputassays#nebbiolo1#buildsrc: ERROR
 liftOver#nebbiolo1#install: OK
 liftOver#nebbiolo1#buildsrc: OK
 maEndToEnd#nebbiolo1#install: OK
-maEndToEnd#nebbiolo1#buildsrc: OK
+maEndToEnd#nebbiolo1#buildsrc: ERROR
 methylationArrayAnalysis#nebbiolo1#install: ERROR
 methylationArrayAnalysis#nebbiolo1#buildsrc: ERROR
 recountWorkflow#nebbiolo1#install: OK
@@ -43,7 +43,7 @@ rnaseqGene#nebbiolo1#buildsrc: OK
 RnaSeqGeneEdgeRQL#nebbiolo1#install: OK
 RnaSeqGeneEdgeRQL#nebbiolo1#buildsrc: ERROR
 savingBiocObjects#nebbiolo1#install: OK
-savingBiocObjects#nebbiolo1#buildsrc: ERROR
+savingBiocObjects#nebbiolo1#buildsrc: OK
 seqpac#nebbiolo1#install: OK
 seqpac#nebbiolo1#buildsrc: OK
 sequencing#nebbiolo1#install: OK
