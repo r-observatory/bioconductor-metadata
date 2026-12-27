@@ -1,9 +1,9 @@
 #!/usr/bin/env Rscript
 # scripts/update.R: Bioconductor metadata catalog builder.
 #
-# Fetches current VIEWS for each package category, crawls git branches to
-# determine package lineage (first/last release, current, devel), and writes a
-# SQLite catalog plus a JSON manifest to out_dir.
+# Fetches VIEWS for each package category, of the current release and of devel,
+# crawls git branches to determine package lineage (first/last release), and
+# writes a SQLite catalog plus a JSON manifest to out_dir.
 #
 # run_update(io, out_dir, force_full) takes an injectable io for offline testing.
 # default_io() supplies the real network fetchers.
@@ -314,14 +314,13 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
         first_release_date = pr$first_release_date,
         last_release       = current_release,
         last_release_date  = unname(dates[current_release]) %||% NA_character_,
-        in_current         = TRUE,
-        in_devel           = as.logical(pr$in_devel)
+        in_current         = TRUE
       )
     } else {
       L <- list(
         first_release = NA_character_, first_release_date = NA_character_,
         last_release  = NA_character_, last_release_date  = NA_character_,
-        in_current    = TRUE,           in_devel           = FALSE
+        in_current    = TRUE
       )
     }
 
@@ -345,7 +344,6 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
       last_release       = L$last_release %||% NA_character_,
       last_release_date  = L$last_release_date %||% NA_character_,
       in_current         = 1L,
-      in_devel           = as.integer(isTRUE(L$in_devel)),
       updated_at         = iso(Sys.time()),
       has_news           = row$has_news,
       views_has_readme   = row$views_has_readme,
@@ -381,7 +379,6 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
         last_release       = L$last_release %||% NA_character_,
         last_release_date  = L$last_release_date %||% NA_character_,
         in_current         = 0L,
-        in_devel           = as.integer(isTRUE(L$in_devel)),
         updated_at         = iso(Sys.time()),
         has_news           = NA_integer_,
         views_has_readme   = NA_integer_,
@@ -410,7 +407,6 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
         last_release       = L$last_release %||% NA_character_,
         last_release_date  = L$last_release_date %||% NA_character_,
         in_current         = 0L,
-        in_devel           = as.integer(isTRUE(L$in_devel)),
         updated_at         = iso(Sys.time()),
         has_news           = NA_integer_,
         views_has_readme   = NA_integer_,
@@ -448,7 +444,6 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
         last_release       = pr$last_release,
         last_release_date  = pr$last_release_date,
         in_current         = 0L,
-        in_devel           = as.integer(pr$in_devel),
         updated_at         = iso(Sys.time()),
         has_news           = NA_integer_,
         views_has_readme   = NA_integer_,
@@ -481,7 +476,6 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
         last_release       = pr$last_release,
         last_release_date  = pr$last_release_date,
         in_current         = 0L,
-        in_devel           = as.integer(pr$in_devel),
         updated_at         = pr$updated_at,
         has_news           = NA_integer_,
         views_has_readme   = NA_integer_,
@@ -499,7 +493,7 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
     biocviews = character(0), git_url = character(0),
     first_release = character(0), first_release_date = character(0),
     last_release = character(0), last_release_date = character(0),
-    in_current = integer(0), in_devel = integer(0), updated_at = character(0),
+    in_current = integer(0), updated_at = character(0),
     has_news = integer(0), views_has_readme = integer(0),
     stringsAsFactors = FALSE
   )
@@ -511,6 +505,27 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
     empty_pkgs
   }
   packages_df <- attach_views_extras(packages_df, views_df)
+
+  # 6a. in_devel, from the VIEWS files of the release in development. Never
+  # fatal: when they cannot be read or are too short, every package keeps its
+  # last known value, and one without any gets that of in_current.
+  devel <- tryCatch(
+    devel_package_names(sapply(names(VIEWS_URLS), io$fetch_devel_views, simplify = FALSE),
+                        views_df),
+    error = function(e) {
+      cat("::warning::in_devel keeps its last known values: ", conditionMessage(e), "\n", sep = "")
+      NULL
+    })
+  prior_devel <- if (has_prev) {
+    prev_pkgs$in_devel[match(packages_df$name, prev_pkgs$name)]
+  } else {
+    rep(NA_integer_, nrow(packages_df))
+  }
+  packages_df$in_devel <- if (is.null(devel)) {
+    ifelse(is.na(prior_devel), packages_df$in_current, prior_devel)
+  } else {
+    as.integer(packages_df$name %in% devel)
+  }
 
   empty_auths <- empty_bioc_authors()
   authors_df <- if (length(authors_rows) > 0L) {
@@ -615,6 +630,7 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
   views_sha <- views_sha256(views_texts)
   builds_fp <- builds_fingerprint(builds$reports)
   manifest_changed <- isTRUE(force_full) || length(crawl_set) > 0L ||
+    any(packages_df$in_devel != prior_devel, na.rm = TRUE) ||
     (prev$manifest$source$views_sha256          %||% "") != views_sha ||
     (prev$manifest$source$builds_fingerprint    %||% "") != builds_fp ||
     (prev$manifest$source$views_fingerprint     %||% "") != views_fingerprint ||
@@ -630,6 +646,8 @@ run_update <- function(io, out_dir, force_full = FALSE, live_floor = BIOC_LIVE_F
     current_release = current_release,
     n_packages      = nrow(packages_df),
     n_current       = sum(packages_df$in_current == 1L),
+    n_devel         = sum(packages_df$in_devel == 1L),
+    devel_read      = !is.null(devel),
     n_authors       = nrow(authors_df),
     n_vignettes     = nrow(vignettes_df),
     n_names         = n_names,
@@ -1073,6 +1091,17 @@ default_io <- function(sleep = Sys.sleep, http = http_get) {
         }
         structure(views_body_text(r$body), last_modified = r$last_modified, raw = r$body)
       }, sleep = sleep)
+    },
+
+    # The same file of the release in development, on the item budget: without it
+    # in_devel keeps its last known values.
+    fetch_devel_views = function(cat) {
+      u <- sub("/release/", "/devel/", VIEWS_URLS[[cat]], fixed = TRUE)
+      with_retry({
+        r <- http(u)
+        if (!identical(r$status, 200L)) stop(sprintf("HTTP %s for %s", r$status, u))
+        views_body_text(r$body)
+      }, waits = ITEM_RETRY_WAITS_S, sleep = sleep)
     },
 
     # One build report file. A 404 comes back as a result; 5xx and 429 retry.

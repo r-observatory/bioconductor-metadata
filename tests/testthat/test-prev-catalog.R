@@ -259,6 +259,7 @@ test_that("--bootstrap starts from scratch past an unreadable prior and says so"
                  unit = NA_character_, null_means = NA_character_, source = NA_character_)
     },
     fetch_views = function(cat) "",
+    fetch_devel_views = function(cat) "Package: PkgNext\nVersion: 1.0.0",
     list_repos = function() character(0),
     fetch_biocviews_dot = function(branch) NULL,
     prev_catalog = function() stop("Prior catalog cannot be read: file is not a database"))
