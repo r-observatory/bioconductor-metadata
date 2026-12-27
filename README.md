@@ -82,7 +82,7 @@ For Bioconductor's data together with the other R Observatory sources, use
   packages in Bioconductor's version in development, which becomes the next release. On
   2026-12-27 it had all but 59 of the 3,922 packages in the current release. Most packages
   that are new in it have no row yet: that was so for 28 of 30.
-- In databases made in December 2026 and earlier, `in_devel = 1` can mean no more than
+- In databases published up to 27 December 2026, `in_devel = 1` can mean no more than
   that the repository has a branch called `devel` or `master`, which is also true of
   over 800 packages that left.
 - Packages that left before July 2026 have an empty `category`.
