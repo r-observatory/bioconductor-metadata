@@ -58,6 +58,17 @@ test_that("fetch_views gives up after the full outage budget", {
   expect_length(slept, length(RETRY_WAITS_S))
 })
 
+test_that("fetch_devel_views reads the devel release's VIEWS and gives up on the item budget", {
+  http <- fake_http(ok_response("Package: a\nVersion: 1\n"))
+  expect_equal(default_io(http = http)$fetch_devel_views("annotation"), "Package: a\nVersion: 1")
+  expect_equal(calls_of(http), "https://bioconductor.org/packages/devel/data/annotation/VIEWS")
+
+  gone <- fake_http(list(status = 404L, body = "", last_modified = NA_character_))
+  io <- default_io(sleep = function(s) NULL, http = gone)
+  expect_error(io$fetch_devel_views("workflows"), "HTTP 404", fixed = TRUE)
+  expect_length(calls_of(gone), length(ITEM_RETRY_WAITS_S) + 1L)
+})
+
 test_that("fetch_build_file returns a 404 at once and retries a 502 on the item budget", {
   slept <- numeric(0)
   gone <- fake_http(list(status = 404L, body = "Not Found", last_modified = NA_character_))

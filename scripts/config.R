@@ -60,6 +60,11 @@ BIOC_METADATA_SCHEMA <- 4L
 # VIEWS fetch and the run reuses the prior bioc_names_all.
 BIOC_LIVE_FLOOR <- 1500L
 
+# Share of a category's current packages the VIEWS file of the release in
+# development must list for in_devel to follow it. From release 3.6 on, the next
+# release kept at least 90% of every category.
+BIOC_DEVEL_FLOOR <- 0.8
+
 # Published bioc_authors columns, in schema order.
 BIOC_AUTHOR_COLS <- c("package", "given", "family", "email", "role", "orcid",
                       "ror_id", "comment")

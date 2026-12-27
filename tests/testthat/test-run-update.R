@@ -111,6 +111,9 @@ FIXTURE_BRANCHES <- list(
   PkgOld   = c("RELEASE_3_22")
 )
 
+# VIEWS text that lists the packages given.
+views_of <- function(...) paste0("Package: ", c(...), "\nVersion: 1.0.0\n", collapse = "\n")
+
 # ---------------------------------------------------------------------------
 # Stub io builder
 # ---------------------------------------------------------------------------
@@ -130,6 +133,14 @@ make_stub_io <- function(prev_pkgs = NULL, prev_auths = NULL, prev_manifest = li
         software   = FIXTURE_VIEWS_SOFTWARE,
         annotation = FIXTURE_VIEWS_ANNOTATION,
         "")  # experiment, workflows: empty
+    },
+
+    # Every package the tests put in the current release, and one of its own.
+    fetch_devel_views = function(cat) {
+      switch(cat,
+        software   = views_of("PkgSoft", "PkgSoftNull", "PkgNew"),
+        annotation = views_of("PkgAnnot"),
+        views_of("PkgNext"))
     },
 
     list_repos = function() all_repos,
@@ -2542,4 +2553,90 @@ test_that("the prior catalog brings its descriptions along", {
   RSQLite::dbExecute(con, "DROP TABLE data_dictionary")
   RSQLite::dbDisconnect(con)
   expect_null(read_catalog_db(db)$dictionary)
+})
+
+# ---------------------------------------------------------------------------
+# in_devel: the VIEWS files of the release in development
+# ---------------------------------------------------------------------------
+
+# The packages of the prior catalog below: five software packages and one
+# annotation package in the current release, one that left and one never in a release.
+.DEVEL_NAMES <- c(paste0("A", 1:5), "PkgAnnot", "Gone", "Next")
+
+# A run over that catalog. `software` gives the devel release's software list.
+devel_run <- function(out, in_devel, software) {
+  prev <- .bv_prev_pkgs[c(1, 1, 1, 1, 1, 2, 3, 3), ]
+  prev$name <- .DEVEL_NAMES
+  prev$name_lower <- tolower(.DEVEL_NAMES)
+  prev$version <- c(rep("1.0.0", 5), "2.0.0", "0.9.0", "0.99.0")
+  prev$last_release[8] <- NA_character_
+  prev$in_devel <- in_devel
+  io <- make_stub_io(prev_pkgs = prev)
+  io$fetch_views <- function(cat) {
+    switch(cat, software = views_of(paste0("A", 1:5)), annotation = FIXTURE_VIEWS_ANNOTATION, "")
+  }
+  usual <- io$fetch_devel_views
+  io$fetch_devel_views <- function(cat) if (cat == "software") software() else usual(cat)
+  said <- capture.output(
+    res <- suppressMessages(run_update(io, out, force_full = FALSE, live_floor = 1L)))
+  list(manifest = res$manifest, said = said, packages = packages_of(out))
+}
+
+packages_of <- function(out) {
+  con <- RSQLite::dbConnect(RSQLite::SQLite(), file.path(out, "bioconductor-metadata.db"))
+  on.exit(RSQLite::dbDisconnect(con))
+  d <- RSQLite::dbReadTable(con, "bioc_packages")
+  rownames(d) <- d$name
+  d
+}
+
+test_that("in_devel is 1 for the packages the devel VIEWS files list and 0 for the rest", {
+  # As it was when a devel branch counted: 1 for a package that left.
+  got <- devel_run(file.path(withr::local_tempdir(), "out"), c(1, 1, 1, 1, 1, 0, 1, 0),
+                   function() views_of("A1", "A2", "A3", "A4", "Next", "Unknown"))
+  expect_setequal(got$packages$name, .DEVEL_NAMES)  # Unknown gets no row
+  now <- got$packages[.DEVEL_NAMES, ]
+  expect_equal(now$in_devel,   c(1L, 1L, 1L, 1L, 0L, 1L, 0L, 1L))
+  expect_equal(now$in_current, c(1L, 1L, 1L, 1L, 1L, 1L, 0L, 0L))
+  expect_equal(now["Gone", "updated_at"], "2025-10-30T00:00:00Z")
+  expect_true(got$manifest$devel_read)
+  expect_equal(got$manifest$n_devel, 6L)
+  expect_false(any(grepl("::warning::", got$said, fixed = TRUE)))
+})
+
+test_that("in_devel keeps its last known values when a devel list cannot be read or is too short", {
+  tmp <- withr::local_tempdir()
+  before <- c(1L, 1L, 1L, 1L, 0L, 1L, 0L, 1L)
+  bad <- list(
+    down  = function() stop("HTTP 503 for the devel VIEWS"),
+    empty = function() "",
+    page  = function() "<html><body>Not a VIEWS file</body></html>",
+    short = function() views_of("A1", "A2", "A3"))
+  for (case in names(bad)) {
+    got <- devel_run(file.path(tmp, case), before, bad[[case]])
+    expect_equal(got$packages[.DEVEL_NAMES, "in_devel"], before, info = case)
+    expect_false(got$manifest$devel_read, info = case)
+    expect_equal(sum(startsWith(got$said, "::warning::in_devel keeps its last known values: ")),
+                 1L, info = case)
+  }
+})
+
+test_that("without a devel list a package not known before is in devel when it is in the current release", {
+  out <- file.path(withr::local_tempdir(), "out")
+  io <- make_stub_io()
+  io$fetch_devel_views <- function(cat) stop("HTTP 404 for the devel VIEWS")
+  capture.output(suppressMessages(run_update(io, out, force_full = TRUE)))
+  expect_equal(packages_of(out)[c("PkgSoft", "PkgAnnot", "PkgOld"), "in_devel"], c(1L, 1L, 0L))
+})
+
+test_that("a run republishes when in_devel changed and not when it is the same", {
+  tmp <- withr::local_tempdir()
+  run <- function(in_devel, out) {
+    prev <- .bv_prev_pkgs
+    prev$in_devel <- in_devel
+    io <- make_stub_io(prev_pkgs = prev, prev_manifest = .steady_manifest())
+    suppressMessages(run_update(io, file.path(tmp, out), force_full = FALSE))$manifest$changed
+  }
+  expect_false(run(c(1L, 1L, 0L), "same"))
+  expect_true(run(c(1L, 1L, 1L), "other"))
 })

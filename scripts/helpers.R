@@ -99,6 +99,24 @@ attach_views_extras <- function(packages_df, views_df) {
   packages_df
 }
 
+#' Names of the packages in the release in development, from the text of its
+#' VIEWS files (a list named by category). Stops when a file lists no package,
+#' or under BIOC_DEVEL_FLOOR of the current packages views_df has in its
+#' category: a list cut short, or one not complete yet after a release.
+devel_package_names <- function(devel_texts, views_df) {
+  listed <- lapply(names(devel_texts), function(cat) {
+    devel   <- parse_views(devel_texts[[cat]], cat)$name
+    current <- views_df$name[views_df$category == cat]
+    held    <- sum(current %in% devel)
+    if (length(devel) == 0L || held < BIOC_DEVEL_FLOOR * length(current)) {
+      stop(sprintf("the devel VIEWS file for %s lists %d packages, %d of the %d in the current release",
+                   cat, length(devel), held, length(current)))
+    }
+    devel
+  })
+  unique(unlist(listed))
+}
+
 #' Zero-row bioc_vignettes frame with the published column types.
 empty_bioc_vignettes <- function() {
   data.frame(package = character(0), release = character(0),
@@ -347,7 +365,7 @@ version_bumped_packages <- function(prev_pkgs, views_df) {
 
 #' Derive a package's Bioconductor release lineage from its git branch names.
 #' Returns a named list with first_release, first_release_date, last_release,
-#' last_release_date, in_current, and in_devel.
+#' last_release_date and in_current.
 #' @param branches  Character vector of git branch names (e.g. from git ls-remote).
 #' @param current_release  The current Bioconductor release string, e.g. "3.23".
 #' @param dates  Named character vector mapping release string -> ISO date, as
@@ -357,8 +375,7 @@ package_lineage <- function(branches, current_release, dates) {
   rels <- gsub("_", ".", rels)
   res <- list(first_release = NA_character_, first_release_date = NA_character_,
               last_release = NA_character_, last_release_date = NA_character_,
-              in_current = FALSE,
-              in_devel = any(branches %in% c("devel", "master")))
+              in_current = FALSE)
   if (length(rels) == 0) return(res)
   ord <- order(vapply(rels, release_to_numeric, numeric(1)))
   rels <- rels[ord]

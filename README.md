@@ -78,9 +78,14 @@ For Bioconductor's data together with the other R Observatory sources, use
 
 ## What to know before you use it
 
-- For the packages in Bioconductor now, use `in_current = 1`. `in_devel = 1` only says
+- For the packages in Bioconductor now, use `in_current = 1`. `in_devel = 1` marks the
+  packages in Bioconductor's version in development, which becomes the next release. On
+  2026-12-27 it had all but 59 of the 3,922 packages in the current release. Most packages
+  that are new in it have no row yet: that was so for 28 of 30.
+- In databases made in December 2026 and earlier, `in_devel = 1` can mean no more than
   that the repository has a branch called `devel` or `master`, which is also true of
-  about 790 packages that left Bioconductor years ago. Those have an empty `category`.
+  over 800 packages that left.
+- Packages that left before July 2026 have an empty `category`.
 - `first_release` and `last_release` come from the release branches on
   `github.com/bioc`. Annotation packages have no repository there, so most of them have
   neither, and the same goes for a few experiment packages.
@@ -118,6 +123,8 @@ Bioconductor keeps only the latest build report of each build and overwrites VIE
 A report that cannot be read fails the run after the catalog is published, so the catch-up run reads it again. The exception is a BioC version none of whose reports has been read yet: when its status file is missing (HTTP 404), as devel's workflows report was for two days after the 3.24 release, the run notes the report as not published yet and passes.
 
 The raw release VIEWS files and the build status and propagation files are committed to the `upstream-archive` branch of this repository whenever their bytes change. They are the files bioconductor.org publishes, maintainer email addresses included.
+
+`in_devel` follows the VIEWS files of the version in development. When one of them cannot be read, lists no package, or lists under 80% of the packages the current release has in that category, every package keeps the value it had, the run prints a warning, and `devel_read` in `manifest.json` is `false`. The next run tries again. In the days after a release this keeps the packages of the finished version at 1 until the lists of the new one are complete.
 
 The run stops when the `current` release exists but its manifest or database cannot be downloaded or read, or the database holds fewer packages than its manifest counts, so the history is never restarted by accident. The `bootstrap` input of the update workflow is the way past an unreadable prior: it crawls every repository and starts the catalog and its history over.
 
