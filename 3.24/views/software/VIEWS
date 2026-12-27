@@ -5129,7 +5129,7 @@ git_last_commit: db6f104
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-24
 source.ver: src/contrib/ArrayExpress_1.74.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/ArrayExpress_1.73.0.zip
+win.binary.ver: bin/windows/contrib/4.6/ArrayExpress_1.74.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/ArrayExpress_1.74.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -5891,9 +5891,9 @@ git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/atacInferCnv_1.2.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/atacInferCnv_1.1.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/atacInferCnv_1.2.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/atacInferCnv_1.1.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/atacInferCnv_1.2.0.tgz
 vignettes: vignettes/atacInferCnv/inst/doc/atacInferCnv.html
 vignetteTitles: atacInferCnv: CNV inference from scATAC-seq data
 hasREADME: FALSE
@@ -9664,17 +9664,17 @@ Rfiles: vignettes/biobtreeR/inst/doc/biobtreeR.R
 dependencyCount: 23
 
 Package: Bioc.gff
-Version: 1.3.0
+Version: 1.4.1
 Depends: R (>= 4.5.0)
 Imports: BiocBaseUtils, BiocGenerics, BiocIO, curl, GenomicRanges,
         IRanges, methods, Rsamtools, S4Vectors, Seqinfo, stats, utils,
         XVector
 LinkingTo: S4Vectors, XVector, IRanges
 Suggests: BiocFileCache, BiocStyle, GenomicFeatures, GenomeInfoDbData,
-        knitr, httr2, rmarkdown, rvest, tinytest, txdbmaker,
+        knitr, httr2, jsonlite, rmarkdown, tinytest, txdbmaker,
         TxDb.Hsapiens.UCSC.hg19.knownGene
 License: Artistic-2.0
-MD5sum: e61e6c3c4b9effd7eb70bbf84ce1190a
+MD5sum: a5f53c8f53b5f842485c1972c93e8630
 NeedsCompilation: yes
 Title: Read and write GFF and GTF files
 Description: Parse GFF and GTF files using C++ classes. The package
@@ -9692,16 +9692,16 @@ URL: https://github.com/Bioconductor/Bioc.gff
 VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/Bioc.gff/issues
 git_url: https://git.bioconductor.org/packages/Bioc.gff
-git_branch: devel
-git_last_commit: 8b9196c
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/Bioc.gff_1.3.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/Bioc.gff_1.3.0.zip
+git_branch: RELEASE_3_24
+git_last_commit: efcb30e
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/Bioc.gff_1.4.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/Bioc.gff_1.4.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Bioc.gff_1.4.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Bioc.gff_1.4.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/Bioc.gff_1.3.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/Bioc.gff_1.4.1.tgz
 vignettes: vignettes/Bioc.gff/inst/doc/Bioc.gff.html
 vignetteTitles: Bioc.gff: GFF3 File Format Support
 hasREADME: FALSE
@@ -11218,12 +11218,12 @@ Rfiles: vignettes/BiocSklearn/inst/doc/BiocSklearn.R
 dependencyCount: 39
 
 Package: BiocStyle
-Version: 2.42.0
+Version: 2.42.1
 Imports: bookdown, knitr (>= 1.30), rmarkdown (>= 1.2), stats, utils,
         yaml, BiocManager
 Suggests: BiocGenerics, RUnit, htmltools
 License: Artistic-2.0
-MD5sum: 0f3bb665c9af3b1419cecc342e862a99
+MD5sum: acde29d4ee7dbfe59a02276472673724
 NeedsCompilation: no
 Title: Standard styles for vignettes and other Bioconductor documents
 Description: Provides standard formatting styles for Bioconductor PDF
@@ -11242,10 +11242,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/BiocStyle/issues
 git_url: https://git.bioconductor.org/packages/BiocStyle
 git_branch: RELEASE_3_24
-git_last_commit: 63a2ee8
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/BiocStyle_2.42.0.tar.gz
+git_last_commit: d6aada6
+git_last_commit_date: 2026-12-24
+Date/Publication: 2026-12-24
+source.ver: src/contrib/BiocStyle_2.42.1.tar.gz
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocStyle_2.42.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -12706,7 +12706,7 @@ Rfiles: vignettes/biotmle/inst/doc/exposureBiomarkers.R
 dependencyCount: 92
 
 Package: biovizBase
-Version: 1.62.0
+Version: 1.62.3
 Depends: R (>= 3.5.0), methods
 Imports: grDevices, stats, scales, Hmisc, RColorBrewer, dichromat,
         BiocGenerics, S4Vectors (>= 0.23.19), IRanges (>= 1.99.28),
@@ -12720,7 +12720,7 @@ Suggests: BSgenome.Hsapiens.UCSC.hg19,
         TxDb.Hsapiens.UCSC.hg19.knownGene, BSgenome, rtracklayer,
         EnsDb.Hsapiens.v75, RUnit
 License: Artistic-2.0
-MD5sum: 2bec28a6087370f47c0e27f8c3e5c385
+MD5sum: 212f0f6fb846364241d5e7e4a036c8f4
 NeedsCompilation: yes
 Title: Basic graphic utilities for visualization of genomic data.
 Description: The biovizBase package is designed to provide a set of
@@ -12734,15 +12734,15 @@ Author: Tengfei Yin [aut], Michael Lawrence [aut, ths, cre], Dianne
 Maintainer: Michael Lawrence <lawremi@gmail.com>
 git_url: https://git.bioconductor.org/packages/biovizBase
 git_branch: RELEASE_3_24
-git_last_commit: 9e3602b
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/biovizBase_1.62.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/biovizBase_1.62.0.zip
+git_last_commit: 03b16b4
+git_last_commit_date: 2026-12-22
+Date/Publication: 2026-12-23
+source.ver: src/contrib/biovizBase_1.62.3.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/biovizBase_1.62.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/biovizBase_1.62.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/biovizBase_1.62.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/biovizBase_1.62.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/biovizBase_1.62.3.tgz
 vignettes: vignettes/biovizBase/inst/doc/intro.pdf
 vignetteTitles: An Introduction to biovizBase
 hasREADME: FALSE
@@ -17230,7 +17230,7 @@ git_last_commit: 40ec584
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/CellNOptR_1.60.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/CellNOptR_1.59.0.zip
+win.binary.ver: bin/windows/contrib/4.6/CellNOptR_1.60.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/CellNOptR_1.60.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -18382,16 +18382,17 @@ suggestsMe: adverSCarial
 dependencyCount: 112
 
 Package: chevreulPlot
-Version: 1.6.0
+Version: 1.6.1
 Depends: R (>= 4.5.0), SingleCellExperiment, chevreulProcess
 Imports: base, cluster, clustree, ComplexHeatmap (>= 2.5.4), circlize,
         dplyr, EnsDb.Hsapiens.v86, forcats, fs, ggplot2, grid, plotly,
         purrr, S4Vectors, scales, scater, scran, scuttle, stats,
         stringr, tibble, tidyr, utils, wiggleplotr (>= 1.13.1),
         tidyselect, patchwork
-Suggests: BiocStyle, knitr, RefManageR, rmarkdown, testthat (>= 3.0.0)
+Suggests: BiocStyle, EnsDb.Mmusculus.v79, ensembldb, knitr, RefManageR,
+        rmarkdown, testthat (>= 3.0.0), withr
 License: MIT + file LICENSE
-MD5sum: fce6ab111845eee36e493f7b2ebff8a4
+MD5sum: d560872a82e30d143d9e88b7974004a0
 NeedsCompilation: no
 Title: Plots used in the chevreulPlot package
 Description: Tools for plotting SingleCellExperiment objects in the
@@ -18410,15 +18411,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/cobriniklab/chevreulPlot/issues
 git_url: https://git.bioconductor.org/packages/chevreulPlot
 git_branch: RELEASE_3_24
-git_last_commit: ab0628a
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/chevreulPlot_1.6.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/chevreulPlot_1.6.0.zip
+git_last_commit: 43d79b5
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/chevreulPlot_1.6.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/chevreulPlot_1.6.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulPlot_1.6.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulPlot_1.6.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/chevreulPlot_1.6.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/chevreulPlot_1.6.1.tgz
 vignettes: vignettes/chevreulPlot/inst/doc/chevreulPlot.html,
         vignettes/chevreulPlot/inst/doc/visualization.html
 vignetteTitles: Preprocessing, Visualization
@@ -18432,15 +18433,16 @@ dependsOnMe: chevreulShiny
 dependencyCount: 235
 
 Package: chevreulProcess
-Version: 1.6.0
+Version: 1.6.1
 Depends: R (>= 4.5.0), SingleCellExperiment, scater
 Imports: batchelor, bluster, circlize, cluster, DBI, dplyr,
         EnsDb.Hsapiens.v86, ensembldb, fs, GenomicFeatures, glue,
         megadepth, methods, purrr, RSQLite, S4Vectors, scran, scuttle,
         stringr, tibble, tidyr, tidyselect, utils
-Suggests: BiocStyle, knitr, RefManageR, rmarkdown, testthat (>= 3.0.0)
+Suggests: BiocStyle, knitr, RefManageR, rmarkdown, testthat (>= 3.0.0),
+        withr
 License: MIT + file LICENSE
-MD5sum: 2d8428803875a1cf47cdab09a1083e5b
+MD5sum: 89ea6d2bf367125b6862196390a46946
 NeedsCompilation: no
 Title: Tools for managing SingleCellExperiment objects as projects
 Description: Tools for analyzing SingleCellExperiment objects as
@@ -18460,15 +18462,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/cobriniklab/chevreulProcess/issues
 git_url: https://git.bioconductor.org/packages/chevreulProcess
 git_branch: RELEASE_3_24
-git_last_commit: 483e573
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/chevreulProcess_1.6.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/chevreulProcess_1.6.0.zip
+git_last_commit: 7eef668
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/chevreulProcess_1.6.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/chevreulProcess_1.6.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulProcess_1.6.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulProcess_1.6.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/chevreulProcess_1.6.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/chevreulProcess_1.6.1.tgz
 vignettes: vignettes/chevreulProcess/inst/doc/chevreulProcess.html
 vignetteTitles: Preprocessing
 hasREADME: FALSE
@@ -18480,19 +18482,20 @@ dependsOnMe: chevreulPlot, chevreulShiny
 dependencyCount: 191
 
 Package: chevreulShiny
-Version: 1.6.0
+Version: 1.6.1
 Depends: R (>= 4.5.0), SingleCellExperiment, shiny (>= 1.6.0),
-        shinydashboard, chevreulProcess, chevreulPlot
+        shinydashboard, chevreulProcess (>= 1.6.1), chevreulPlot (>=
+        1.6.1)
 Imports: alabaster.base, clustree, ComplexHeatmap, DataEditR (>=
         0.0.9), DBI, dplyr, DT, EnhancedVolcano, fs, future, ggplot2,
         ggplotify, grDevices, methods, patchwork, plotly, purrr,
-        rappdirs, readr, RSQLite, S4Vectors, scales, shinyFiles,
-        shinyhelper, shinyjs, shinyWidgets, stats, stringr, tibble,
-        tidyr, tidyselect, utils, waiter, wiggleplotr
-Suggests: BiocStyle, knitr, RefManageR, rmarkdown, testthat (>= 3.0.0),
-        EnsDb.Mmusculus.v79, EnsDb.Hsapiens.v86
+        rappdirs, readr, RSQLite, S4Vectors, scales, scater,
+        shinyFiles, shinyhelper, shinyjs, shinyWidgets, stats, stringr,
+        tibble, tidyr, tidyselect, utils, waiter, wiggleplotr
+Suggests: BiocStyle, codetools, knitr, RefManageR, rmarkdown, testthat
+        (>= 3.0.0), withr, EnsDb.Mmusculus.v79, EnsDb.Hsapiens.v86
 License: MIT + file LICENSE
-MD5sum: be962e60c3b3a87351594bbc69c36743
+MD5sum: 04a3ee03e9173054c6b3c0cb495f2f91
 NeedsCompilation: no
 Title: Tools for managing SingleCellExperiment objects as projects
 Description: Tools for managing SingleCellExperiment objects as
@@ -18512,15 +18515,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/cobriniklab/chevreulShiny/issues
 git_url: https://git.bioconductor.org/packages/chevreulShiny
 git_branch: RELEASE_3_24
-git_last_commit: 5f80748
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/chevreulShiny_1.6.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/chevreulShiny_1.6.0.zip
+git_last_commit: 809c7ec
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/chevreulShiny_1.6.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/chevreulShiny_1.6.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulShiny_1.6.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulShiny_1.6.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/chevreulShiny_1.6.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/chevreulShiny_1.6.1.tgz
 vignettes: vignettes/chevreulShiny/inst/doc/chevreulShiny.html,
         vignettes/chevreulShiny/inst/doc/shiny_app.html
 vignetteTitles: Preprocessing, Shiny App
@@ -22401,7 +22404,7 @@ git_last_commit: fb6ad38
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/cogeqc_1.18.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/cogeqc_1.17.0.zip
+win.binary.ver: bin/windows/contrib/4.6/cogeqc_1.18.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/cogeqc_1.18.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -25169,7 +25172,7 @@ win.binary.ver: bin/windows/contrib/4.6/CRISPRseek_1.54.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/CRISPRseek_1.54.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/CRISPRseek_1.53.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/CRISPRseek_1.54.0.tgz
 vignettes: vignettes/CRISPRseek/inst/doc/CRISPRseek.html
 vignetteTitles: CRISPRseek: guide RNA design and off-target analysis
 hasREADME: FALSE
@@ -25303,11 +25306,11 @@ git_last_commit: 8c46942
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/crisprVerse_1.16.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/crisprVerse_1.15.0.zip
+win.binary.ver: bin/windows/contrib/4.6/crisprVerse_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/crisprVerse_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/crisprVerse_1.15.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/crisprVerse_1.16.0.tgz
 vignettes: vignettes/crisprVerse/inst/doc/crisprVerse.html
 vignetteTitles: crisprVerse
 hasREADME: FALSE
@@ -35862,7 +35865,7 @@ git_last_commit: 739db44
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-25
 source.ver: src/contrib/EnrichmentBrowser_2.44.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/EnrichmentBrowser_2.43.0.zip
+win.binary.ver: bin/windows/contrib/4.6/EnrichmentBrowser_2.44.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/EnrichmentBrowser_2.44.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -46773,10 +46776,10 @@ Rfiles: vignettes/gg4way/inst/doc/gg4way.R
 dependencyCount: 81
 
 Package: ggbio
-Version: 1.61.0
+Version: 1.62.3
 Depends: methods, BiocGenerics, ggplot2 (>= 1.0.0)
 Imports: grid, grDevices, graphics, stats, utils, gridExtra, scales,
-        reshape2, gtable, Hmisc, biovizBase (>= 1.29.2), Biobase,
+        reshape2, gtable, Hmisc, biovizBase (>= 1.62.3), Biobase,
         S4Vectors (>= 0.13.13), IRanges (>= 2.11.16), Seqinfo,
         GenomeInfoDb (>= 1.45.5), GenomicRanges (>= 1.61.1),
         SummarizedExperiment (>= 1.39.1), Biostrings (>= 2.77.2),
@@ -46789,7 +46792,7 @@ Suggests: vsn, BSgenome.Hsapiens.UCSC.hg19, Homo.sapiens,
         TxDb.Mmusculus.UCSC.mm9.knownGene, knitr, BiocStyle, testthat,
         EnsDb.Hsapiens.v75, tinytex
 License: Artistic-2.0
-MD5sum: 6588e2b1f49e450d69f110f04279366c
+MD5sum: aea48916315b658a63dde895fba26201
 NeedsCompilation: no
 Title: Visualization tools for genomic data
 Description: The ggbio package extends and specializes the grammar of
@@ -46810,16 +46813,16 @@ URL: https://lawremi.github.io/ggbio/
 VignetteBuilder: knitr
 BugReports: https://github.com/lawremi/ggbio/issues
 git_url: https://git.bioconductor.org/packages/ggbio
-git_branch: devel
-git_last_commit: 5d6ed36
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/ggbio_1.61.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/ggbio_1.61.0.zip
+git_branch: RELEASE_3_24
+git_last_commit: 1c9ef30
+git_last_commit_date: 2026-12-22
+Date/Publication: 2026-12-23
+source.ver: src/contrib/ggbio_1.62.3.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/ggbio_1.62.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/ggbio_1.61.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/ggbio_1.62.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/ggbio_1.61.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/ggbio_1.62.3.tgz
 vignettes: vignettes/ggbio/inst/doc/ggbio.pdf
 vignetteTitles: Part 0: Introduction and quick start
 hasREADME: FALSE
@@ -47222,7 +47225,7 @@ win.binary.ver: bin/windows/contrib/4.6/ggspavis_1.20.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/ggspavis_1.20.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/ggspavis_1.19.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/ggspavis_1.20.0.tgz
 vignettes: vignettes/ggspavis/inst/doc/ggspavis_overview.html
 vignetteTitles: ggspavis overview
 hasREADME: FALSE
@@ -50514,7 +50517,7 @@ Rfiles: vignettes/GSRI/inst/doc/gsri.R
 dependencyCount: 63
 
 Package: GSVA
-Version: 3.0.11
+Version: 3.0.14
 Depends: R (>= 4.0.0)
 Imports: methods, stats, utils, graphics, tools, parallel,
         BiocGenerics, MatrixGenerics, S4Vectors, S4Arrays, HDF5Array,
@@ -50525,13 +50528,14 @@ Imports: methods, stats, utils, graphics, tools, parallel,
         AnnotationDbi, annotate
 LinkingTo: cli
 Suggests: RUnit, BiocStyle, knitr, rmarkdown, limma, RColorBrewer,
-        arrow, duckdb, DBI, org.Hs.eg.db, genefilter, edgeR, GSVAdata,
-        sva, TENxPBMCData, TENxVisiumData, STexampleData, scrapper,
-        bluster, igraph, ggspavis, patchwork, ggplot2, shiny,
-        shinydashboard, data.table, plotly, future, promises,
-        shinybusy, shinyjs, batchtools, foreach, doParallel, parallelly
+        org.Hs.eg.db, genefilter, edgeR, GSVAdata, sva, TENxPBMCData,
+        TENxVisiumData, STexampleData, scrapper, bluster, igraph,
+        ggplot2, ggspavis, patchwork, batchtools, foreach, doParallel,
+        parallelly
+Enhances: arrow, duckdb, DBI, shiny, shinydashboard, shinybusy,
+        shinyjs, data.table, plotly, future, promises
 License: Artistic-2.0
-MD5sum: ae841224c2512e0dbfd37a42cdc55a5d
+MD5sum: 670bb9a630a86e5462b4ca8f064ff35b
 NeedsCompilation: yes
 Title: Gene Set Variation Analysis for Bulk, Single-Cell and
         Spatially-Resolved Omics Data
@@ -50560,15 +50564,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/rcastelo/GSVA/issues
 git_url: https://git.bioconductor.org/packages/GSVA
 git_branch: RELEASE_3_24
-git_last_commit: ef3d249
-git_last_commit_date: 2026-12-18
-Date/Publication: 2026-12-18
-source.ver: src/contrib/GSVA_3.0.11.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/GSVA_3.0.12.zip
+git_last_commit: 85fbae2
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/GSVA_3.0.14.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/GSVA_3.0.14.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/GSVA_3.0.11.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/GSVA_3.0.14.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/GSVA_3.0.11.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/GSVA_3.0.14.tgz
 vignettes: vignettes/GSVA/inst/doc/GSVA_FAQ.html,
         vignettes/GSVA/inst/doc/GSVA_GPU_HPC_cloud.html,
         vignettes/GSVA/inst/doc/GSVA_proteomics.html,
@@ -52461,7 +52465,7 @@ win.binary.ver: bin/windows/contrib/4.6/HiContacts_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/HiContacts_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/HiContacts_1.15.3.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/HiContacts_1.16.0.tgz
 vignettes: vignettes/HiContacts/inst/doc/HiContacts.html
 vignetteTitles: Introduction to HiContacts
 hasREADME: FALSE
@@ -52910,9 +52914,9 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/HiLDA_1.28.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/HiLDA_1.27.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/HiLDA_1.27.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/HiLDA_1.28.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/HiLDA_1.27.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/HiLDA_1.28.0.tgz
 vignettes: vignettes/HiLDA/inst/doc/HiLDA.html
 vignetteTitles: An introduction to HiLDA
 hasREADME: FALSE
@@ -54016,7 +54020,7 @@ win.binary.ver: bin/windows/contrib/4.6/hypeR_2.12.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/hypeR_2.12.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/hypeR_2.11.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/hypeR_2.12.0.tgz
 vignettes: vignettes/hypeR/inst/doc/hypeR.html
 vignetteTitles: hypeR
 hasREADME: FALSE
@@ -55213,7 +55217,7 @@ Rfiles: vignettes/igvR/inst/doc/v00.basicIntro.R,
 dependencyCount: 84
 
 Package: igvShiny
-Version: 1.10.2
+Version: 1.10.3
 Depends: R (>= 3.5.0), GenomicRanges, methods, shiny (>= 1.6.0)
 Imports: BiocGenerics, checkmate, futile.logger, GenomeInfoDb,
         GenomeInfoDbData, htmlwidgets, httr, jsonlite, randomcoloR,
@@ -55222,7 +55226,7 @@ Suggests: BiocStyle, bslib, covr, GenomicAlignments, knitr, Rhtslib,
         Rsamtools, rtracklayer, shinytest2, testthat (>= 3.2.0),
         VariantAnnotation
 License: MIT + file LICENSE
-MD5sum: 6c71f9737bdd78c4c4f6134ea78da39a
+MD5sum: 5c96cc4f9b8fb141b1230fc8879965f8
 NeedsCompilation: no
 Title: igvShiny: a wrapper of Integrative Genomics Viewer (IGV - an
         interactive tool for visualization and exploration integrated
@@ -55243,15 +55247,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/gladkia/igvShiny/issues
 git_url: https://git.bioconductor.org/packages/igvShiny
 git_branch: RELEASE_3_24
-git_last_commit: fd4f16f
+git_last_commit: 18dd431
 git_last_commit_date: 2026-12-22
-Date/Publication: 2026-12-22
-source.ver: src/contrib/igvShiny_1.10.2.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/igvShiny_1.10.1.zip
+Date/Publication: 2026-12-25
+source.ver: src/contrib/igvShiny_1.10.3.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/igvShiny_1.10.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/igvShiny_1.10.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/igvShiny_1.10.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/igvShiny_1.10.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/igvShiny_1.10.2.tgz
 vignettes: vignettes/igvShiny/inst/doc/getting-started.html,
         vignettes/igvShiny/inst/doc/track-options.html
 vignetteTitles: Getting started with igvShiny, Track options reference
@@ -57939,11 +57943,11 @@ git_last_commit: 976687f
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/iSEEhub_1.16.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/iSEEhub_1.15.0.zip
+win.binary.ver: bin/windows/contrib/4.6/iSEEhub_1.16.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/iSEEhub_1.16.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/iSEEhub_1.15.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/iSEEhub_1.16.0.tgz
 vignettes: vignettes/iSEEhub/inst/doc/contributing.html,
         vignettes/iSEEhub/inst/doc/iSEEhub.html
 vignetteTitles: Contributing to iSEEhub, Introduction to iSEEhub
@@ -64120,11 +64124,11 @@ git_last_commit: ff5ff49
 git_last_commit_date: 2026-12-22
 Date/Publication: 2026-12-22
 source.ver: src/contrib/MatrixRider_1.46.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/MatrixRider_1.46.0.zip
+win.binary.ver: bin/windows/contrib/4.6/MatrixRider_1.46.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MatrixRider_1.46.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MatrixRider_1.46.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/MatrixRider_1.46.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/MatrixRider_1.46.1.tgz
 vignettes: vignettes/MatrixRider/inst/doc/MatrixRider.pdf
 vignetteTitles: Total affinity and occupancies
 hasREADME: FALSE
@@ -72502,13 +72506,13 @@ hasLICENSE: FALSE
 Rfiles: vignettes/MsBackendMassIVE/inst/doc/MsBackendMassIVE.R
 
 Package: MsBackendMetaboLights
-Version: 1.8.2
+Version: 1.8.4
 Depends: R (>= 4.2.0), Spectra (>= 1.15.12)
 Imports: curl, ProtGenerics, BiocFileCache, S4Vectors, methods, utils,
         MsCoreUtils (>= 1.23.8)
 Suggests: testthat, rmarkdown, mzR, knitr, BiocStyle
 License: Artistic-2.0
-MD5sum: b3886548574d771b6e02cefb24224280
+MD5sum: 011cc97a10ddd1a0d2442179346aab31
 NeedsCompilation: no
 Title: Retrieve Mass Spectrometry Data from MetaboLights
 Description: MetaboLights is one of the main public repositories for
@@ -72537,15 +72541,15 @@ BugReports:
         https://github.com/RforMassSpectrometry/MsBackendMetaboLights/issues
 git_url: https://git.bioconductor.org/packages/MsBackendMetaboLights
 git_branch: RELEASE_3_24
-git_last_commit: 565179e
-git_last_commit_date: 2026-12-18
-Date/Publication: 2026-12-21
-source.ver: src/contrib/MsBackendMetaboLights_1.8.2.tar.gz
+git_last_commit: 68b8258
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-25
+source.ver: src/contrib/MsBackendMetaboLights_1.8.4.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/MsBackendMetaboLights_1.8.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MsBackendMetaboLights_1.8.2.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/MsBackendMetaboLights_1.8.4.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/MsBackendMetaboLights_1.8.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/MsBackendMetaboLights_1.8.4.tgz
 vignettes:
         vignettes/MsBackendMetaboLights/inst/doc/MsBackendMetaboLights.html
 vignetteTitles: Retrieve and Use Mass Spectrometry Data from
@@ -73055,6 +73059,65 @@ Rfiles: vignettes/MsExperiment/inst/doc/MsExperiment.R
 importsMe: lcmsPlot, MsQuality, squallms, xcms
 dependencyCount: 118
 
+Package: MsExperimentStash
+Version: 1.0.0
+Depends: R (>= 4.6.0), MsStash
+Imports: methods, alabaster.base, MsExperiment, S4Vectors, Spectra,
+        MsCoreUtils, ProtGenerics, jsonlite
+Suggests: BiocStyle, testthat, pkgload, callr, fs, alabaster.matrix,
+        alabaster.se, SummarizedExperiment, SpectraStash, MsDataHub,
+        QFeatures, mzR, knitr, MsBackendMetaboLights,
+        MsBackendMetabolomicsWorkbench
+License: GPL-3
+MD5sum: ecf75a24a5be481eb94b1017b87d687b
+NeedsCompilation: no
+Title: Save and restore MsExperiment objects in interoperable file
+        formats
+Description: The serialization mechanism of R allows to save and load R
+        data objects in a binary format, that can however not be read
+        by other programming languages or software. The
+        MsExperimentStash package implements the serialization methods
+        from the MsStash package for MsExperiment objects. Data can be
+        stashed in a variety of file formats and types, including HDF5
+        and JSON-based formats defined by the Bioconductor *alabaster*
+        package. The package provides also functionality to read a full
+        MS experiment, including MS data and experimental metadata
+        information, from the MetaboLights repository.
+biocViews: Infrastructure, MassSpectrometry, Metabolomics, DataImport,
+        Proteomics
+Author: Johannes Rainer [aut, cre] (ORCID:
+        <https://orcid.org/0000-0002-6977-7147>), Philippine Louail
+        [aut] (ORCID: <https://orcid.org/0009-0007-5429-6846>), Laurent
+        Gatto [ctb] (ORCID: <https://orcid.org/0000-0002-1520-2268>),
+        Gabriele Tomè [aut] (ORCID:
+        <https://orcid.org/0000-0002-3976-6068>, fnd:
+        MetaRbolomics4Galaxy project (CUP: D53C25001030003) co-funded
+        by the Autonomous Province of Bolzano under the Joint Projects
+        South Tyrol–Germany 2025 program.)
+Maintainer: Johannes Rainer <Johannes.Rainer@eurac.edu>
+URL: https://github.com/RforMassSpectrometry/MsExperimentStash
+VignetteBuilder: knitr
+BugReports:
+        https://github.com/RforMassSpectrometry/MsExperimentStash/issues
+git_url: https://git.bioconductor.org/packages/MsExperimentStash
+git_branch: RELEASE_3_24
+git_last_commit: 7683274
+git_last_commit_date: 2026-11-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/MsExperimentStash_1.0.0.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/MsExperimentStash_1.0.0.zip
+mac.binary.big-sur-x86_64.ver:
+        bin/macosx/big-sur-x86_64/contrib/4.6/MsExperimentStash_1.0.0.tgz
+mac.binary.sonoma-arm64.ver:
+        bin/macosx/sonoma-arm64/contrib/4.6/MsExperimentStash_1.0.0.tgz
+vignettes: vignettes/MsExperimentStash/inst/doc/MsExperimentStash.html
+vignetteTitles: Safely Store MsExperiment Objects in a Portable Stash
+hasREADME: FALSE
+hasNEWS: FALSE
+hasINSTALL: FALSE
+hasLICENSE: FALSE
+Rfiles: vignettes/MsExperimentStash/inst/doc/MsExperimentStash.R
+
 Package: MsFeatures
 Version: 1.22.0
 Depends: R (>= 4.0)
@@ -73202,6 +73265,7 @@ Imports: data.table (>= 1.13.0), doRNG, fmsb, foreach, magrittr,
 Suggests: BiocStyle, doFuture, future, knitr, rmarkdown, roxygen2,
         tinytest
 License: GPL-3
+Archs: x64
 MD5sum: abea798ac2fe52002049aac6d38eac95
 NeedsCompilation: no
 Title: Predict synthetic lethal partners of tumour mutations
@@ -73241,7 +73305,6 @@ Version: 1.52.0
 Depends: R (>= 3.0.1), MSnbase
 Imports: MASS, gplots, RColorBrewer
 License: GPL-2
-Archs: x64
 MD5sum: 42283eb6198b2163cbea9b60ea78879b
 NeedsCompilation: no
 Title: Exploratory Data Analysis of LC-MS/MS data by spectral counts
@@ -73279,6 +73342,7 @@ Depends: R (>= 3.0.1), MSnbase, msmsEDA
 Imports: edgeR, qvalue
 Suggests: xtable
 License: GPL-2
+Archs: x64
 MD5sum: 9014d5713768672bee33eff2054984b7
 NeedsCompilation: no
 Title: LC-MS/MS Differential Expression Tests
@@ -73404,7 +73468,6 @@ Imports: MSnbase (>= 1.12.1), mzID (>= 1.3.5), R.cache, foreach,
         ggplot2, RUnit, BiocGenerics, Biostrings, purrr, rlang,
         stringr, tibble, AnnotationHub, AnnotationDbi, xtable
 License: Artistic-2.0
-Archs: x64
 MD5sum: d409dfc8955f3866e6445497adc5053b
 NeedsCompilation: no
 Title: Utilities for Exploration and Assessment of Confidence of LC-MSn
@@ -73779,6 +73842,7 @@ LinkingTo: Rcpp, RcppArmadillo
 Suggests: BiocStyle, knitr, rmarkdown, tinytest, covr, markdown,
         mockery, kableExtra
 License: Artistic-2.0
+Archs: x64
 MD5sum: 6324a7161a62bbafa1920c7686d3ff8d
 NeedsCompilation: yes
 Title: Protein Significance Analysis in DDA, SRM and DIA for Label-free
@@ -73832,7 +73896,6 @@ Imports: arrow, data.table, DBI, dplyr, MSstats, MSstatsConvert, readr,
         sparklyr, utils, stats
 Suggests: testthat, mockery, knitr, rmarkdown
 License: Artistic-2.0
-Archs: x64
 MD5sum: ef1829f08a487c9a1892e7a2fa98421d
 NeedsCompilation: no
 Title: MSstats Preprocessing for Larger than Memory Data
@@ -73876,6 +73939,7 @@ Imports: httr, jsonlite, r2r, tidyr, htmlwidgets, grDevices, stats,
 Suggests: data.table, BiocStyle, knitr, rmarkdown, testthat (>= 3.1.7),
         mockery, MSstatsConvert, shiny
 License: file LICENSE
+Archs: x64
 MD5sum: 56fdfe2f67ac352dd22d2cfbc606d9ec
 NeedsCompilation: no
 Title: Network Analysis for MS-based Proteomics Experiments
@@ -73936,7 +74000,6 @@ Imports: data.table, methods, checkmate, utils, stringi, Rcpp, parallel
 LinkingTo: Rcpp
 Suggests: tinytest, covr, knitr, arrow, rmarkdown
 License: Artistic-2.0
-Archs: x64
 MD5sum: 749676b0ffe02ec7cacbf709e5f92a0e
 NeedsCompilation: yes
 Title: Import Data from Various Mass Spectrometry Signal Processing
@@ -74460,6 +74523,7 @@ Version: 1.64.0
 Depends: R (>= 2.10), Biobase
 Imports: graphics, grDevices, stats, methods, fields
 License: GPL-2
+Archs: x64
 MD5sum: f547e490a59e2f021e081eec79f37373
 NeedsCompilation: yes
 Title: Calculates Mulcom test
@@ -74496,7 +74560,6 @@ Suggests: BiocStyle, HDF5Array, h5mread, knitr, maftools,
         RaggedExperiment, reshape2, rmarkdown, survival, survminer,
         testthat, UpSetR
 License: Artistic-2.0
-Archs: x64
 MD5sum: fa0fd77a86c38af22ca3543176163101
 NeedsCompilation: no
 Title: Software for the integration of multi-omics experiments in
@@ -74847,6 +74910,7 @@ Suggests: org.Hs.eg.db, org.Mm.eg.db, org.Rn.eg.db, org.Ss.eg.db,
         org.Gg.eg.db, org.Xl.eg.db, org.Cf.eg.db, knitr, rmarkdown,
         BiocStyle, testthat (>= 2.1.0)
 License: GPL-3
+Archs: x64
 MD5sum: c463dacf0007bedbd710b7e220ee03ab
 NeedsCompilation: no
 Title: Combining GSEA-based pathway enrichment with multi omics data
@@ -74891,7 +74955,6 @@ Imports: data.table, dplyr, HiCcompare, edgeR, BiocParallel, qqman,
         pbapply, GenomeInfoDbData, GenomeInfoDb, metap
 Suggests: knitr, rmarkdown, testthat, BiocStyle
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: d8f7ccf0b5ed3185901fd4f1de12e1d2
 NeedsCompilation: no
 Title: Normalize and detect differences between Hi-C datasets when
@@ -74980,6 +75043,7 @@ Imports: stats, XML, RCurl, purrr (>= 0.2.2), tibble (>= 2.0), methods,
         BiocGenerics, AnnotationDbi, dplyr,
 Suggests: BiocStyle, edgeR, knitr, rmarkdown, testthat (>= 1.0.2)
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 12056e00051efe495282fe02dd6c822c
 NeedsCompilation: no
 Title: Integration of multiple microRNA-target databases with their
@@ -75073,7 +75137,6 @@ Imports: SummarizedExperiment, MultiAssayExperiment, S4Vectors,
 Suggests: BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0), withr,
         curatedMetagenomicData, GEOquery
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 62f9dd7c5edd4f089574cc4f081b9501
 NeedsCompilation: no
 Title: Integrative Multi-Omics Analysis of Host Transcriptomics and Gut
@@ -75137,6 +75200,7 @@ Depends: BiocGenerics (>= 0.59.10), S4Vectors, IRanges, Seqinfo,
 Imports: methods, stats
 Suggests: pwalign, testthat, knitr, rmarkdown, BiocStyle
 License: Artistic-2.0
+Archs: x64
 MD5sum: 4c9a4bacaf8239605d53de05cdaa544f
 NeedsCompilation: no
 Title: Representation of multiple sequence alignments in Bioconductor
@@ -75184,7 +75248,6 @@ Imports: diptest, ggplot2, methods, patchwork, scales,
 Suggests: BiocStyle, Seurat, SummarizedExperiment, knitr, rmarkdown,
         testthat (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 5ab671103fe9ac49462b9ec4401d46c2
 NeedsCompilation: no
 Title: Adaptive Detection of Human-Mouse Multiplets in PDX Single-Cell
@@ -75448,6 +75511,7 @@ Imports: stringr, readr, WGCNA, magrittr, dplyr, reshape2, data.table,
 Suggests: BiocStyle, doParallel, ExperimentHub, knitr, markdown,
         rmarkdown, testthat (>= 3.0.0), vegan
 License: GPL-3
+Archs: x64
 MD5sum: f363d65da70e60362a0c1bf992487f7f
 NeedsCompilation: no
 Title: multiWGCNA
@@ -75494,7 +75558,6 @@ Depends: R (>= 2.10), methods, BiocGenerics, Biobase
 Imports: survival, MASS, stats4
 Suggests: snow
 License: LGPL
-Archs: x64
 MD5sum: 1a80ec94564e0cf0d916d72d1d9911a5
 NeedsCompilation: yes
 Title: Resampling-based multiple hypothesis testing
@@ -76435,6 +76498,7 @@ Suggests: BiocStyle, Mus.musculus (>= 1.3.1), Homo.sapiens (>= 1.3.1),
         TxDb.Mmusculus.UCSC.mm39.refGene, knitr, rmarkdown,
         rtracklayer, testthat (>= 3.0.0), covr
 License: Apache License (>= 2.0)
+Archs: x64
 MD5sum: 51edef403dcc108cc46922c778f68d64
 NeedsCompilation: yes
 Title: Visualise methylation data from Oxford Nanopore sequencing
@@ -76482,7 +76546,6 @@ Imports: matrixStats, methods, Rcpp
 LinkingTo: Rcpp
 Suggests: testthat, BiocStyle
 License: GPL
-Archs: x64
 MD5sum: 092b447a0a9652dfbe7db44dfd5de45a
 NeedsCompilation: yes
 Title: Differential Expression Analysis of NanoString nCounter Data
@@ -76572,6 +76635,7 @@ Imports: fgsea, methods, reshape, stats, utils
 Suggests: grid, kableExtra, knitr, NanoStringDiff, pheatmap, plotly,
         rlang, rmarkdown, ruv, RUVSeq, shiny, testthat, xlsx
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: f95dc58227d323fd09bb5f9d71899e98
 NeedsCompilation: no
 Title: An Easy Pipeline for NanoString nCounter Data Analysis
@@ -76615,7 +76679,6 @@ Imports: DESeq2, mgcv(>= 1.8-24), BiocParallel, genefilter, methods,
         stats,
 Suggests: knitr, rmarkdown, testthat, ggplot2
 License: GPL-2
-Archs: x64
 MD5sum: f2fc83722e000c8f8575de805a9fea64
 NeedsCompilation: no
 Title: Negative Binomial Additive Model for RNA-Seq Data
@@ -76701,6 +76764,7 @@ Imports: Rcpp, grDevices, graphics, stats
 LinkingTo: Rcpp
 Suggests: BiocStyle, knitr, testthat, rmarkdown
 License: GPL-2
+Archs: x64
 MD5sum: f54ba7d0bf547492576a77967d291523
 NeedsCompilation: yes
 Title: Alignment of LC-MS Profiles by Neighbor-wise Compound-specific
@@ -76774,7 +76838,6 @@ Imports: httr, xml2, utils, methods, grDevices, ggplot2, IRanges,
         GenomicRanges, S4Vectors
 Suggests: knitr, BiocStyle, rmarkdown, RUnit, BiocGenerics
 License: GPL-3
-Archs: x64
 MD5sum: e058cf4aaad04647e604a5b74b3b17b6
 NeedsCompilation: no
 Title: An R toolkit for non-coding RNA
@@ -76864,6 +76927,7 @@ Imports: SingleCellExperiment, SummarizedExperiment, SeuratObject, ks,
 Suggests: testthat, BiocStyle, knitr, rmarkdown, covr, scater, scran,
         DropletUtils, igraph, BiocFileCache, Seurat
 License: GPL-3
+Archs: x64
 MD5sum: 63d11bd75d7d06181bd398e15aee6e39
 NeedsCompilation: no
 Title: Single-Cell Data Visualisation Using Kernel Gene-Weighted
@@ -76913,7 +76977,6 @@ Imports: e1071, nnet, randomForest, naturalsort, graphics, stats,
         utils, matrixStats, epiNEM
 Suggests: knitr, BiocGenerics, rmarkdown, RUnit, BiocStyle
 License: GPL-3
-Archs: x64
 MD5sum: 3f53433f7c784641c7f3feb586e3b898
 NeedsCompilation: no
 Title: Inferring unobserved perturbations from gene expression data
@@ -77247,6 +77310,7 @@ Imports: entropy, SummarizedExperiment, SingleCellExperiment, Matrix,
 Suggests: knitr, testthat, Rtsne, biomaRt, igraph, STRINGdb, NMI,
         pheatmap, ggplot2, BiocStyle, rmarkdown, BiocParallel, uwot
 License: GPL-3
+Archs: x64
 MD5sum: 49a5628dec016bc16b4faba94ab04c25
 NeedsCompilation: no
 Title: Network smoothing for scRNAseq
@@ -77293,7 +77357,6 @@ Imports: methods, SingleCellExperiment, parallel, irlba, Matrix,
 Suggests: testthat, rmarkdown, splatter, mclust, Rtsne, ggplot2, Rcpp,
         BiocStyle, knitr
 License: GPL-3
-Archs: x64
 MD5sum: 758170c9e5581d8e2dcdfed6829017d5
 NeedsCompilation: no
 Title: Negative binomial model for scRNA-seq
@@ -77391,6 +77454,7 @@ Suggests: BiocFileCache, BiocStyle, circlize, ggpubr, KernSmooth,
         4.0.0), spatstat.explore, stringr, survival, tidyverse,
         testthat (>= 3.0.0)
 License: GPL-3
+Archs: x64
 MD5sum: 685392df0d0a2c3585b0a11cc7a51018
 NeedsCompilation: no
 Title: Multiple Co-Inertia Analysis via the NIPALS Method
@@ -77490,7 +77554,6 @@ Imports: SpatialExperiment, SingleCellExperiment, SummarizedExperiment,
 Suggests: BiocStyle, knitr, rmarkdown, STexampleData,
         WeberDivechaLCdata, scran, ggplot2, testthat
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 162928b559b5bde8a717b64ede71235c
 NeedsCompilation: no
 Title: Scalable identification of spatially variable genes in
@@ -77634,6 +77697,7 @@ Suggests: knitr,
         org.Rn.eg.db,org.Hs.eg.db,org.Dr.eg.db,BiocGenerics,
         org.Sc.sgd.db, org.Ce.eg.db,org.Dm.eg.db, markdown
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: b770a229a6cd975cb153fb9d5ce6a680
 NeedsCompilation: no
 Title: NoRCE: Noncoding RNA Sets Cis Annotation and Enrichment
@@ -77736,7 +77800,6 @@ Imports: vsn, preprocessCore, limma, MASS, ape, car, ggplot2, methods,
         utils, stats, SummarizedExperiment, matrixStats, ggforce
 Suggests: knitr, testthat, rmarkdown, roxygen2, hexbin, BiocStyle
 License: Artistic-2.0
-Archs: x64
 MD5sum: 60ae52d14f314d22dd0d0004646b0c7d
 NeedsCompilation: no
 Title: Evaluation of normalization methods and calculation of
@@ -77988,6 +78051,7 @@ Imports: BiocGenerics, BiocParallel, broom, dplyr, methods, notame,
 Suggests: BiocStyle, car, knitr, lmerTest, missForest, mixOmics, MuMIn,
         MUVR2, notameViz, PERMANOVA, PK, randomForest, rmcorr, testthat
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 29928a20492812b5f499627d6ce9021d
 NeedsCompilation: no
 Title: Workflow for non-targeted LC-MS metabolic profiling
@@ -78146,7 +78210,6 @@ Imports: Biobase, methods, BiocGenerics, graphics, stats
 Suggests: ALL, genefilter, limma, hgu95av2.db, ReportingTools,
         BiocStyle
 License: Artistic-2.0
-Archs: x64
 MD5sum: 40809ed9bd2d79087c76fa348d4012af
 NeedsCompilation: no
 Title: Permutation approximation methods for gene set enrichment
@@ -78985,6 +79048,7 @@ Version: 1.88.0
 Depends: R (>= 2.0.0), OLIN (>= 1.4.0)
 Imports: graphics, marray, OLIN, tcltk, tkWidgets, widgetTools
 License: GPL-2
+Archs: x64
 MD5sum: 71931c808b755f92c7041bd77c6821de
 NeedsCompilation: no
 Title: Graphical user interface for OLIN
@@ -79023,7 +79087,6 @@ Depends: pdfCluster (>= 1.0-3), kernlab (>= 0.9-29), R (>= 4.2), fpc
         clValid(>= 0.7)
 Suggests: rmarkdown, knitr, testthat
 License: GPL-3
-Archs: x64
 MD5sum: e58c9b2f4b6be5374fc0605d4cf219fa
 NeedsCompilation: no
 Title: Machine learning tools for automated transcriptome clustering
@@ -79902,6 +79965,7 @@ Depends: R (>= 4.2), IRanges (>= 2.30.0), GenomicRanges (>= 1.48.0),
 Imports: readr, S4Vectors, methods, utils
 Suggests: testthat (>= 3.1.4), jsonlite, knitr, rmarkdown, BiocStyle
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 1debc4f8b5dddaa018da3683522f2603
 NeedsCompilation: no
 Title: Secondary analyses of CNV data (HRD and more)
@@ -79946,7 +80010,6 @@ Depends: R (>= 4.1.0),
 Imports: biomaRt, grDevices, graphics, utils, methods,
 Suggests: BiocGenerics, BiocStyle, knitr, testthat,
 License: file LICENSE
-Archs: x64
 MD5sum: 2ae3083379fae07973db4caaad45c5e4
 NeedsCompilation: no
 Title: A tool to identify potentially oncogenic genes
@@ -80919,9 +80982,9 @@ Date/Publication: 2026-11-24
 source.ver: src/contrib/orthos_1.12.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/orthos_1.12.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/orthos_1.11.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/orthos_1.12.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/orthos_1.11.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/orthos_1.12.0.tgz
 vignettes: vignettes/orthos/inst/doc/orthosIntro.html
 vignetteTitles: 1. Introduction to orthos
 hasREADME: FALSE
@@ -81086,6 +81149,7 @@ Depends: R (>= 2.9.0), methods, S4Vectors, IRanges, ShortRead (>=
         1.23.15), Biobase, vegan
 Imports: Biostrings
 License: Artistic-2.0
+Archs: x64
 MD5sum: 733bedbe6351d2b9fd2eb224bb296aaf
 NeedsCompilation: no
 Title: Provides structure and functions for the analysis of OTU data
@@ -81184,7 +81248,6 @@ Imports: AnnotationDbi (>= 1.60.0), GenomicRanges (>= 1.49.0),
         0.36.0)
 Suggests: BiocStyle, knitr, rmarkdown, testthat
 License: GPL-2
-Archs: x64
 MD5sum: f7f0280d839f2b7450c533e5a4130807
 NeedsCompilation: no
 Title: Comparison of Splicing Events between Tumor and Normal Samples
@@ -81288,6 +81351,7 @@ Imports: e1071, gplots, gtools, limma, MASS, mRMRe, randomForest, ROCR,
 LinkingTo: Rcpp
 Suggests: BiocStyle, RUnit, BiocGenerics, vsn
 License: BSD_3_clause + file LICENSE
+Archs: x64
 MD5sum: 854ab04c2b20e26b244195d7e7630e71
 NeedsCompilation: yes
 Title: PAA (Protein Array Analyzer)
@@ -81340,7 +81404,6 @@ LinkingTo: Rcpp, RcppEigen
 Suggests: DelayedArray, glmmTMB, broom.mixed, glue, testthat (>=
         3.0.0), R6, knitr, rmarkdown, BiocStyle
 License: GPL-3
-Archs: x64
 MD5sum: d3e7a9d5b51476a07407ce6674ccb1d9
 NeedsCompilation: yes
 Title: Proximity-Associated Changes in Expression for Spatial
@@ -81442,6 +81505,7 @@ Imports: FactoMineR, MultiAssayExperiment, methods, graphics, stats,
 Suggests: testthat, BiocStyle, knitr, rmarkdown, KEGGREST, missMDA,
         ggplot2, ggrepel, car, cowplot, reshape2
 License: GPL (>=3)
+Archs: x64
 MD5sum: 2a837c453f029f293fac640c3619c904
 NeedsCompilation: no
 Title: Individualized Multi-Omic Pathway Deviation Scores Using
@@ -81537,7 +81601,6 @@ Suggests: bcellViper, BSgenome.Hsapiens.UCSC.hg19, JASPAR2018,
         TxDb.Hsapiens.UCSC.hg19.knownGene, org.Hs.eg.db, TFBSTools,
         GenomicFeatures, annotate
 License: GPL-2
-Archs: x64
 MD5sum: 343ee9d286bd640377ad5b82a3b1c40a
 NeedsCompilation: no
 Title: Temporal and Multiplex PageRank for Gene Regulatory Network
@@ -81616,6 +81679,7 @@ Depends: R (>= 2.10), Rgraphviz
 Imports: Rgraphviz
 Suggests: multcomp, reshape, rpart, plyr, xtable
 License: GPL (>=3.0)
+Archs: x64
 MD5sum: 1315ad889b613f790067d1546392e61a
 NeedsCompilation: no
 Title: Multiple comparison test visualization
@@ -81658,7 +81722,6 @@ Imports: DESeq2, DEXSeq, limma, fgsea, msigdbr, sva,
 Suggests: writexl, readxl, readr, rhdf5, plotly, testthat (>= 3.0.0),
         knitr, rmarkdown, BiocStyle, covr
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: ec8a879ac8e4c815f31795df81a694fe
 NeedsCompilation: no
 Title: Paired DGE and DGS analysis for gene set enrichment analysis
@@ -82066,6 +82129,7 @@ Imports: data.table, methods, openxlsx, R.utils, vcfR,
 Suggests: BiocStyle, knitr, optparse, rmarkdown, testthat (>= 3.0.0),
         waldo
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: 7ae480237817ea6a78e87927870516cb
 NeedsCompilation: no
 Title: Parental Allele Transmission Inference for Trio Genotype Data
@@ -82108,7 +82172,6 @@ Imports: BiocGenerics, BatchJobs, foreach, doParallel
 Suggests: RUnit, sandwich, MASS, knitr, GenomeInfoDb, GenomicRanges,
         gwascat, BiocStyle, rmarkdown
 License: Artistic-2.0
-Archs: x64
 MD5sum: f6d9a71a4a66e635ce7f1f71445cbaa4
 NeedsCompilation: no
 Title: support for parallelized estimation of GLMs/GEEs
@@ -82142,6 +82205,7 @@ Version: 1.72.0
 Depends: R (>= 3.5.0), tools, utils
 Suggests: knitr, BiocStyle, testthat, rmarkdown
 License: Artistic-2.0
+Archs: x64
 MD5sum: ed9d3eabe15a73aef35ece4f1b2b044b
 NeedsCompilation: no
 Title: Parametric And Resistant Outlier DYtection
@@ -82274,7 +82338,6 @@ Version: 1.44.0
 Depends: R (>= 3.2.1), igraph (>= 1.0.1), methods
 Suggests: knitr, rmarkdown, RUnit, BiocGenerics, BiocStyle
 License: GPL (>= 2)
-Archs: x64
 MD5sum: b613cd3be2d3e71deabd2a7b1904d266
 NeedsCompilation: no
 Title: Prediction of pathway-related protein-protein interaction
@@ -82892,6 +82955,7 @@ Imports: data.table, MultiAssayExperiment, ConsensusClusterPlus,
 Suggests: testthat (>= 3.0.0), msigdbr, BiocStyle, rmarkdown, knitr,
         HDF5Array
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: da6c18556cdc8ee226c511f8e800d969
 NeedsCompilation: no
 Title: Pancreatic Ductal Adenocarcinoma Tool-Kit
@@ -82969,7 +83033,6 @@ Imports: Biostrings (>= 2.35.12), BiocGenerics (>= 0.13.11), DBI (>=
         0.3.1), IRanges (>= 2.1.43), oligoClasses (>= 1.29.6),
         S4Vectors (>= 0.5.22)
 License: Artistic-2.0
-Archs: x64
 MD5sum: 1ada51a094d868e127c1ec5628ade237
 NeedsCompilation: yes
 Title: Platform Design Information Package Builder
@@ -83313,6 +83376,7 @@ Rfiles: vignettes/Pedixplorer/inst/doc/pedigree_alignment.R,
         vignettes/Pedixplorer/inst/doc/pedigree_plot.R,
         vignettes/Pedixplorer/inst/doc/Pedixplorer.R
 dependsOnMe: pedgene
+suggestsMe: pedkindraw
 dependencyCount: 107
 
 Package: pengls
@@ -83727,6 +83791,7 @@ LinkingTo: gdsfmt
 Suggests: parallel, digest, crayon, GenomicRanges, testthat (>= 3.0.0),
         knitr, rmarkdown, BiocStyle, BiocGenerics
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: ada5d8308ee3af54b897c18a758652eb
 NeedsCompilation: yes
 Title: Format Conversion between PLINK2 PGEN and GDS
@@ -83820,7 +83885,6 @@ Imports: data.table, rhdf5client(>= 1.25.1), httr, stringr, stats,
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown, BiocStyle, rhdf5,
         GEOquery (>= 2.81.21)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: bdf5a41c0af95d308900a139a4464365
 NeedsCompilation: no
 Title: Loading and annotation RNA-seq counts matrices
@@ -83870,6 +83934,7 @@ LinkingTo: Rcpp
 Suggests: pander, rmarkdown, knitr, knitcitations, crayon, testthat,
         markdown, BiocStyle, R.utils
 License: GPL (>= 3)
+Archs: x64
 MD5sum: 5d248c7bc4e68efc5c8f7e5d99e1849b
 NeedsCompilation: yes
 Title: Analysis of Large-Scale Pharmacogenomic Data
@@ -83921,7 +83986,6 @@ Imports: igraph, Matrix, foreach, doParallel, dplyr, stats, utils,
         parallel
 Suggests: knitr, rmarkdown
 License: Creative Commons Attribution 4.0 International License
-Archs: x64
 MD5sum: 1b27112eeebd048e2f3013a615446d56
 NeedsCompilation: no
 Title: PhenoGeneRanker: A gene and phenotype prioritization tool
@@ -83967,6 +84031,7 @@ Imports: Biobase, data.table, futile.logger, ggplot2, ggrepel,
 Suggests: BiocGenerics, BiocStyle, biosigner, CLL, knitr, omicade4,
         rmarkdown, testthat
 License: CeCILL
+Archs: x64
 MD5sum: 7a1501742ee31ff03bb43dff80a5c555
 NeedsCompilation: no
 Title: Postprocessing and univariate analysis of omics data
@@ -84025,7 +84090,6 @@ LinkingTo: Rcpp
 Suggests: knitr, rmarkdown, forcats, testthat, BiocStyle,
         SingleCellExperiment
 License: Apache License (== 2.0)
-Archs: x64
 MD5sum: 51df47ffab39791b646e6960cfe85532
 NeedsCompilation: yes
 Title: Genomic trajectories with heterogeneous genetic and
@@ -84802,6 +84866,7 @@ Imports: BSgenome, digest, visNetwork, magrittr, methods, Biostrings,
 Suggests: BiocManager, knitr, rtracklayer, testthat,
         BSgenome.Hsapiens.UCSC.hg19
 License: GPL-3
+Archs: x64
 MD5sum: d69f9f697e8dd4885e26904ecafed07d
 NeedsCompilation: no
 Title: Pipeline framework for bioinformatics in R
@@ -84893,7 +84958,6 @@ Imports: basilisk, reticulate, progress, ggplot2, MASS, invgamma,
         grDevices, stats, graphics, SummarizedExperiment, S4Vectors
 Suggests: knitr, BiocStyle
 License: GPL-2
-Archs: x64
 MD5sum: b9d329004636052ad0dde602552593e5
 NeedsCompilation: no
 Title: Precursor or Peptide Imputation under Random Truncation
@@ -84943,6 +85007,7 @@ Suggests: BiocStyle, testthat, knitr, rmarkdown, Seurat,
         SingleCellExperiment, aricode, mclust, viridis, magick,
         ggrepel, dplyr
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: e132a0bf6a2e8dce89728b9c977e5666
 NeedsCompilation: no
 Title: Phenotypes Identification Using Mapper from topological data
@@ -84994,7 +85059,6 @@ Imports: Matrix, MatrixGenerics, matrixStats, methods, collapse,
 Suggests: BiocStyle, knitr, rmarkdown, sparseMatrixStats, testthat (>=
         3.0.0)
 License: GPL-3
-Archs: x64
 MD5sum: 66b55d820f87a840fe5fbff86d37a565
 NeedsCompilation: no
 Title: PLAID ultrafast gene set enrichment scoring
@@ -85088,6 +85152,7 @@ Imports: Biostrings, SummarizedExperiment, utils, methods
 Suggests: BiocStyle, covr, sessioninfo, knitr, rmarkdown, testthat (>=
         3.0.0)
 License: GPL-3
+Archs: x64
 MD5sum: e942b09bab74e26994998eade7471612
 NeedsCompilation: no
 Title: Identification and classification of plant transcription factors
@@ -85142,7 +85207,6 @@ Imports: tibble, stats, dplyr
 Suggests: knitr, rmarkdown, tidyverse, ggrepel, magrittr, qpdf,
         BiocStyle, biocViews, testthat (>= 3.0.0)
 License: Artistic-2.0
-Archs: x64
 MD5sum: b44758a093defe7dc1f4c4b5be662f6d
 NeedsCompilation: no
 Title: Stratifying mutations observed in cell-free DNA and white blood
@@ -86236,6 +86300,7 @@ Suggests: testthat, devtools, DNABarcodes, knitr, rmarkdown, tibble,
         tidyr, BiocStyle, RefManageR, sessioninfo, DBI, chunked,
         RSQLite, dbplyr
 License: AGPL (>= 3)
+Archs: x64
 MD5sum: c94e9a91583f5df6053c92b48879c657
 NeedsCompilation: yes
 Title: Positional combinatorial sequence demultiplexer
@@ -86382,7 +86447,6 @@ Imports: cubature, doParallel, foreach, magrittr, methods, mev,
         parallel, purrr, stats, truncdist, vegan, VGAM
 Suggests: BiocStyle, knitr, rmarkdown, RUnit, BiocGenerics
 License: Artistic-2.0
-Archs: x64
 MD5sum: 793838b004721ee613e0d6d0e822bfc0
 NeedsCompilation: no
 Title: Model-Based Comparative Analysis of the TCR Repertoire
@@ -86868,6 +86932,7 @@ Imports: GenomicRanges (>= 1.32.2), S4Vectors (>= 0.18.2), rtracklayer
         1.1.1), tibble (>= 1.4.2), R.utils (>= 2.6.0), stats, utils
 Suggests: knitr, rmarkdown
 License: GPL-2
+Archs: x64
 MD5sum: ae4ba0f027452225313577c97fc9c3c5
 NeedsCompilation: no
 Title: Prediction of pri-miRNA Transcription Start Site
@@ -86915,7 +86980,6 @@ Imports: purrr (>= 0.2.4), dplyr (>= 0.7.4), tidyr (>= 0.8.99),
         2.8.3), stats, utils, methods, Rdpack (>= 0.7)
 Suggests: BiocStyle, knitr, rmarkdown
 License: GPL-3 + file LICENSE
-Archs: x64
 MD5sum: fb5f684e6af757360ba8eb2243d5572f
 NeedsCompilation: no
 Title: Predicting Interactomes from Co-Elution
@@ -87186,6 +87250,7 @@ Imports: stats, utils, methods, BiocGenerics, SummarizedExperiment,
 Suggests: testthat (>= 2.1.0), MSnbase, dplyr, stringr, readr, tidyr,
         tibble, limma, numDeriv, pheatmap, knitr, rmarkdown, BiocStyle
 License: GPL-3
+Archs: x64
 MD5sum: 57f5f0f7c91810c90544e7d2124ab93e
 NeedsCompilation: no
 Title: Differential Abundance Analysis of Label-Free Mass Spectrometry
@@ -87242,7 +87307,6 @@ Imports: GenomicRanges, stats, methods, utils, S4Vectors, R.utils,
         Biostrings, plyranges
 Suggests: BiocStyle, testthat, knitr, rmarkdown, png, Cairo, chipseq
 License: GPL (>= 3)
-Archs: x64
 MD5sum: 15e9b0e120dccbd0d2555537a85c5888
 NeedsCompilation: no
 Title: Visualization and annotation of read signal over genomic ranges
@@ -87289,6 +87353,7 @@ Imports: Rcpp, BiocGenerics, methods, graphics
 LinkingTo: Rcpp
 Suggests: BiocStyle, knitr, MotifDb
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 046b85330dc856e41fb7f9211db3c5d6
 NeedsCompilation: yes
 Title: Profile score distributions
@@ -87329,7 +87394,6 @@ Imports: SingleCellExperiment, methods, cluster, stats, limma, NMF,
 Suggests: BiocStyle, CoGAPS, gridExtra, grid, testthat, devtools,
         knitr, rmarkdown, ComplexHeatmap, gplots, SeuratObject
 License: GPL (==2)
-Archs: x64
 MD5sum: 7b2b1d195e85eb9905314b0aa1e5623e
 NeedsCompilation: no
 Title: Functions for the projection of weights from PCA, CoGAPS, NMF,
@@ -87462,6 +87526,7 @@ Suggests: testthat, rmarkdown, pRolocdata (>= 1.43.2), roxygen2,
         akima, fields, vegan, GO.db, AnnotationDbi, Rtsne (>= 0.13),
         nipals, reshape, magick, umap
 License: GPL-2
+Archs: x64
 MD5sum: a00110e91c54ed5ec4b88e40f971fd71
 NeedsCompilation: yes
 Title: A unifying bioinformatics framework for spatial proteomics
@@ -87522,7 +87587,6 @@ Imports: shiny (>= 0.9.1), scales, dplyr, DT (>= 0.1.40), graphics,
 Suggests: pRolocdata, knitr, BiocStyle (>= 2.5.19), rmarkdown, testthat
         (>= 3.0.0)
 License: GPL-2
-Archs: x64
 MD5sum: 734395ae81f1ce47cae68664e434aa5c
 NeedsCompilation: no
 Title: Interactive visualisation of spatial proteomics data
@@ -87566,6 +87630,7 @@ Version: 1.66.0
 Depends: R (>= 3.1.0), Biobase, GSEABase
 Imports: Biobase, GSEABase, stats
 License: GPL (>= 2)
+Archs: x64
 MD5sum: 5d501bfe394dfadfbc2e3ddee98b8e6f
 NeedsCompilation: no
 Title: PRojection Onto the Most Interesting Statistical Evidence
@@ -87610,7 +87675,6 @@ Imports: dplyr, magrittr, data.table, RColorBrewer, ggplot2, S4Vectors,
         POMA, ggtext, scales, DEqMS, vegan
 Suggests: testthat (>= 3.0.0), knitr, rmarkdown, BiocStyle, DT
 License: GPL (>= 3)
-Archs: x64
 MD5sum: 2c8ef71fc1d4dbb120562ca22f146247
 NeedsCompilation: no
 Title: The PROteomics Normalization Evaluator
@@ -87800,6 +87864,7 @@ Imports: data.table, ggplot2, ggrepel, grDevices, grid, limma, methods,
         S4Vectors, stats, SummarizedExperiment, utils
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 26ea40c108808d760ad347985ae8f77d
 NeedsCompilation: no
 Title: An end-to-end proteomics workflow with condition-aware
@@ -87865,7 +87930,6 @@ Depends: R (>= 2.15.2)
 Imports: graphics, stats
 Suggests: testthat
 License: GPL-3
-Archs: x64
 MD5sum: 53be298e007af41d45723c88f0ccade4
 NeedsCompilation: no
 Title: Protein Profiling
@@ -88294,7 +88358,7 @@ win.binary.ver: bin/windows/contrib/4.6/PSMatch_1.18.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/PSMatch_1.18.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/PSMatch_1.17.5.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/PSMatch_1.18.0.tgz
 vignettes: vignettes/PSMatch/inst/doc/AdjacencyMatrix.html,
         vignettes/PSMatch/inst/doc/Fragments.html,
         vignettes/PSMatch/inst/doc/PSM.html,
@@ -88375,6 +88439,7 @@ Depends: R (>= 4.5.0), methods
 Suggests: xml2, testthat, knitr, BiocStyle, Biostrings
 Enhances: PSMatch
 License: GPL-3
+Archs: x64
 MD5sum: 336dd0e12e4a16f33f8f4c90d0b90892
 NeedsCompilation: no
 Title: Managing Post-Translational Modifications in R
@@ -88419,7 +88484,6 @@ Depends: R (>= 3.2.0), oligo (>= 1.32.0),graphics,grDevices, methods,
 Imports: Biobase (>= 2.5.5), affy (>= 1.46.0), affyio, oligoClasses
 Suggests: pumadata, affydata, snow, limma, ROCR,annotate
 License: LGPL
-Archs: x64
 MD5sum: c8301d58f1fe2b17c86eaac06d55e5a6
 NeedsCompilation: yes
 Title: Propagating Uncertainty in Microarray Analysis(including
@@ -88575,6 +88639,7 @@ Depends: R (>= 2.8.0)
 Imports: affy (>= 1.20.0), stats, Biobase
 Suggests: pbapply, affydata, ALLMLL, genefilter
 License: LGPL (>= 2.0)
+Archs: x64
 MD5sum: 6d418fcdf88069c8255d55bd1a46bdbd
 NeedsCompilation: no
 Title: PCA-based gene filtering for Affymetrix arrays
@@ -88611,7 +88676,6 @@ Depends: R (>= 2.15.1)
 Imports: Matrix, Biobase, vsn, stats, lme4
 Suggests: golubEsets
 License: LGPL (>= 2.0)
-Archs: x64
 MD5sum: fd9272da28a2b7c42d7f50d554f6027b
 NeedsCompilation: no
 Title: Principal Variance Component Analysis (PVCA)
@@ -89252,6 +89316,7 @@ Imports: Biostrings, graphics, gtools, methods, stats, utils, HMMcopy,
 Suggests: BSgenome.Hsapiens.UCSC.hg19, MEDIPSData, testthat, BiocStyle,
         knitr, rmarkdown, BiocManager, MASS
 License: GPL-2
+Archs: x64
 MD5sum: 9e88d03edaad5a96228e37a09f885bf7
 NeedsCompilation: yes
 Title: IP-seq data analysis and vizualization
@@ -89300,7 +89365,6 @@ Imports: SummarizedExperiment, utils, sva, stats, methods, graphics,
         Hmisc
 Suggests: bodymapRat, quantro, knitr, rmarkdown, BiocStyle, testthat
 License: GPL-3
-Archs: x64
 MD5sum: 7a21e15c37f0cf4df9d44e46b9fe76d9
 NeedsCompilation: no
 Title: Smooth quantile normalization
@@ -89345,6 +89409,7 @@ Depends: R (>= 3.5), Biostrings, pwalign, BiocGenerics, methods
 Imports: ape, stats, psych
 Suggests: BiocStyle, knitr, rmarkdown, ggplot2
 License: GPL-2
+Archs: x64
 MD5sum: 28078b3905a1b5a989dbad27de845888
 NeedsCompilation: no
 Title: Quasispecies Diversity
@@ -89400,7 +89465,6 @@ Imports: dplyr, sva, stats, ggplot2, cli (>= 3.6.0), rlang (>= 1.0.0),
 Suggests: BiocFileCache, BiocStyle, covr, knitr, limma, RefManageR,
         rmarkdown, sessioninfo, testthat (>= 3.0.0)
 License: Artistic-2.0
-Archs: x64
 MD5sum: 2e697a7d4a5237887740edacdabf4cb3
 NeedsCompilation: no
 Title: Generate Quality Surrogate Variable Analysis for Degradation
@@ -89451,6 +89515,7 @@ Imports: methods, rlang, checkmate, dplyr, collapse, vroom, tidyr,
         tibble, utils, stats, ashr, S4Vectors, BiocGenerics
 Suggests: testthat, BiocStyle, knitr, rmarkdown, covr
 License: GPL-3
+Archs: x64
 MD5sum: 196d5eda1cf88022441ce290beb9c8e2
 NeedsCompilation: no
 Title: S4 classes for QTL summary statistics and metadata
@@ -89497,7 +89562,6 @@ Depends: R (>= 3.6.0)
 Imports: httr, curl, GenomicRanges, stringi
 Suggests: BiocStyle, testthat, knitr, rmarkdown
 License: GPL-3
-Archs: x64
 MD5sum: b47d5730cffaa755b2c46ed70363b390
 NeedsCompilation: no
 Title: Comprehensive QTL annotation of GWAS results
@@ -89731,6 +89795,7 @@ LinkingTo: Rhtslib (>= 1.99.1)
 Suggests: Gviz, BiocStyle, GenomeInfoDbData, GenomicAlignments,
         Rhisat2, knitr, rmarkdown, covr, testthat
 License: GPL-2
+Archs: x64
 MD5sum: 4712e749bcc702dc8cd4b59615f8122f
 NeedsCompilation: yes
 Title: Quantify and Annotate Short Reads in R
@@ -89782,7 +89847,6 @@ Depends: R (>= 3.2.0), Rcpp (>= 0.11.3), dplyr, yaml (>= 2.1.18)
 LinkingTo: Rcpp
 Suggests: knitr
 License: GPL (>=3)
-Archs: x64
 MD5sum: bc02c766970ee497e38af3fad47d111e
 NeedsCompilation: yes
 Title: Computes the Quaternary Dot Product Scoring Statistic for Signed
@@ -90165,6 +90229,7 @@ Imports: utils, grDevices, graphics, stats, tools, xtable, R2HTML,
 Suggests: rtracklayer, BSgenome.Hsapiens.UCSC.hg19,
         BSgenome.Scerevisiae.UCSC.sacCer2
 License: LGPL-3
+Archs: x64
 MD5sum: 38897269f09757461f4b35291c377766
 NeedsCompilation: yes
 Title: A package for importing and analyzing data from Roche's Genome
@@ -90205,7 +90270,6 @@ Package: R4RNA
 Version: 1.42.0
 Depends: R (>= 3.2.0), Biostrings (>= 2.38.0)
 License: GPL-3
-Archs: x64
 MD5sum: 29028d581570c563090e6da2b857278a
 NeedsCompilation: no
 Title: An R package for RNA visualization and analysis
@@ -90310,6 +90374,7 @@ Suggests: testthat (>= 3.0.0), knitr, DESeq2, edgeR, limma, rmarkdown,
         BSgenome.Hsapiens.NCBI.GRCh38, scater, scran, scrapper,
         AnnotationHub, covr, raerdata, txdbmaker, cigarillo
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: bb257aa093b16617b28fd3306d47bd82
 NeedsCompilation: yes
 Title: RNA editing tools in R
@@ -90364,7 +90429,6 @@ Imports: BiocBaseUtils, BiocGenerics, Seqinfo, IRanges, Matrix,
 Suggests: BiocStyle, knitr, rmarkdown, testthat, GenomeInfoDb,
         MultiAssayExperiment
 License: Artistic-2.0
-Archs: x64
 MD5sum: 2eedc0989da30504a59e506a75117281
 NeedsCompilation: no
 Title: Representation of Sparse Experiments and Assays Across Samples
@@ -90839,6 +90903,7 @@ Imports: nloptr
 Suggests: markdown, ggplot2, BiocStyle, rmarkdown, knitr, testthat (>=
         3.0.0)
 License: GPL-3
+Archs: x64
 MD5sum: dc0e275a6853eb427f36e8075d39a86e
 NeedsCompilation: no
 Title: Simulation of Rare Variant Genetic Data
@@ -91096,7 +91161,6 @@ Package: RbcBook1
 Version: 1.82.0
 Depends: R (>= 2.10), Biobase, graph, rpart
 License: Artistic-2.0
-Archs: x64
 MD5sum: 23c30512aec006cdd14403b977a62471
 NeedsCompilation: no
 Title: Support for Springer monograph on Bioconductor
@@ -91214,6 +91278,7 @@ Imports: methods
 LinkingTo: BH
 Suggests: Rgraphviz, XML, RUnit, BiocGenerics, BiocStyle, knitr
 License: Artistic-2.0
+Archs: x64
 MD5sum: 9b3a49cb32958d7bb81ccff80ea73b7e
 NeedsCompilation: yes
 Title: An interface to the BOOST graph library
@@ -91261,7 +91326,6 @@ Version: 1.14.0
 Imports: EBImage, methods, rJava (>= 0.9-6), S4Vectors, stats
 Suggests: BiocStyle, knitr, testthat, xml2
 License: GPL-3
-Archs: x64
 MD5sum: 85dda0729dee50c67cca9d2dd2c218cb
 NeedsCompilation: no
 Title: R interface to Bio-Formats
@@ -91305,6 +91369,7 @@ Depends: R (>= 4.0), data.table
 Imports: XML
 Suggests: Rgraphviz, RCurl, graph, RUnit, BiocGenerics, RBGL, igraph
 License: GPL (>= 2)
+Archs: x64
 MD5sum: 5f71440d4bacd515989bd0ca7d6c7a83
 NeedsCompilation: no
 Title: Parses BioPax files and represents them in R
@@ -91341,7 +91406,6 @@ Depends: Biostrings (>= 2.26.2)
 Imports: methods, utils, BiocFileCache
 Suggests: data.table, knitr, rmarkdown, testthat, withr
 License: GPL-3
-Archs: x64
 MD5sum: f626fea8919cb9febdd4e8272ebc76d1
 NeedsCompilation: no
 Title: R Interface for the Basic Local Alignment Search Tool
@@ -91418,6 +91482,7 @@ Version: 1.54.0
 Imports: utils
 Suggests: testthat, parallel, BiocStyle, knitr, rmarkdown
 License: Artistic-2.0 | file LICENSE
+Archs: x64
 MD5sum: 31d7044336954e3a10178efe228335d0
 NeedsCompilation: yes
 Title: R bowtie wrapper
@@ -91463,7 +91528,6 @@ Depends: R (>= 4.1.0)
 Imports: magrittr, Rsamtools
 Suggests: knitr, testthat (>= 3.0.0), rmarkdown
 License: GPL (>= 3)
-Archs: x64
 MD5sum: 9dcb3a7f2ac92409b419ab3e30ac3c81
 NeedsCompilation: yes
 Title: An R Wrapper for Bowtie2 and AdapterRemoval
@@ -91721,6 +91785,7 @@ Imports: GenomicRanges, IRanges, BSgenome, BSgenome.Hsapiens.UCSC.hg19,
         seqLogo, utils, ranger, gprofiler2
 Suggests: testthat, covr, BiocManager
 License: Artistic-2.0
+Archs: x64
 MD5sum: cc3f7d460243835cea1b2acc00dcafd2
 NeedsCompilation: no
 Title: RNA Centric Annotation System
@@ -91822,7 +91887,6 @@ Suggests: knitr, RColorBrewer, sqldf, BiocGenerics, testthat,
         BiocStyle, jsonlite, heatmaply, glmnet, foreach, doSNOW,
         parallel, rmarkdown
 License: LGPL-3 + file LICENSE
-Archs: x64
 MD5sum: d9616551a1893d8324e238ddcf71fda2
 NeedsCompilation: no
 Title: rcellminer: Molecular Profiles, Drug Response, and Chemical
@@ -92123,6 +92187,7 @@ Imports: RcppAnnoy, igraph, NbClust, Rtsne, ggplot2(>= 3.4.0), methods,
 Suggests: testthat, knitr, BiocStyle, rmarkdown, mclust, tidyverse,
         tinytex
 License: Artistic-2.0
+Archs: x64
 MD5sum: 3f99b8822eee6c58f7bf787f402c2ab7
 NeedsCompilation: no
 Title: Rank Constrained Similarity Learning for single cell RNA
@@ -92252,7 +92317,6 @@ Depends: R (>= 4.2.0)
 Imports: jsonlite, plyr, igraph, methods
 Suggests: BiocStyle, testthat, knitr, rmarkdown, base64enc, graph
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 607092bfa5976fa17ba712bf0bce6ee8
 NeedsCompilation: no
 Title: R package implementing the Cytoscape Exchange (CX) format
@@ -92306,6 +92370,7 @@ Imports: httr, methods, RJSONIO, XML, utils, BiocGenerics, stats,
         IRkernel, IRdisplay, RColorBrewer, gplots
 Suggests: BiocStyle, knitr, rmarkdown, igraph, grDevices
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 93eb63384d009af2e3868696d070fcec
 NeedsCompilation: no
 Title: Functions to Access and Control Cytoscape
@@ -92388,7 +92453,6 @@ Depends: R (>= 3.5.0), BrowserViz (>= 2.7.18), graph (>= 1.56.0)
 Imports: methods, httpuv (>= 1.5.0), BiocGenerics, base64enc, utils
 Suggests: RUnit, BiocStyle, knitr, rmarkdown
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 9677fc7162a581075dd788a990df03cf
 NeedsCompilation: no
 Title: Display and manipulate graphs in cytoscape.js
@@ -92425,6 +92489,7 @@ Depends: R (>= 2.10), Rcpp
 LinkingTo: Rcpp
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL-2
+Archs: x64
 MD5sum: 0f5d57762d5e4ad87620449576fd46ad
 NeedsCompilation: yes
 Title: Decomposition of Isotopic Patterns
@@ -92478,7 +92543,6 @@ Depends: R (>= 2.9.0)
 Imports: graphics, grDevices, methods, stats, MASS, rgl
 Suggests: golubEsets
 License: GPL (>= 2)
-Archs: x64
 MD5sum: 7e330dd521c596361842a56729316082
 NeedsCompilation: no
 Title: A package for nonlinear dimension reduction with Isomap and LLE.
@@ -92662,6 +92726,7 @@ Depends: ASSET
 Imports: stats, utils
 Suggests: RUnit, BiocGenerics
 License: GPL-2
+Archs: x64
 MD5sum: 229b8147e43bf6f30213c9d2c53fd821
 NeedsCompilation: yes
 Title: The subREgion-based BurdEn Test (REBET)
@@ -92743,7 +92808,6 @@ Imports: phyloseq, ks, reshape2, ggplot2, stats, methods, graphics,
         grDevices, matrixStats, Matrix
 Suggests: knitr, rmarkdown, testthat
 License: GPL-2
-Archs: x64
 MD5sum: 5ead2555840e63e0964e64da55ee532c
 NeedsCompilation: no
 Title: Resampling Collapsed Null Distributions for Simultaneous
@@ -92854,14 +92918,14 @@ suggestsMe: recount3
 dependencyCount: 166
 
 Package: recount3
-Version: 1.24.21
+Version: 1.24.22
 Depends: R (>= 3.5), SummarizedExperiment
 Imports: BiocFileCache, cli (>= 3.6.0), data.table, GenomicRanges,
         httr, jsonlite, Matrix, methods, R.utils, rlang (>= 1.0.0),
         rtracklayer, S4Vectors, Seqinfo, sessioninfo, tools, utils
 Suggests: BiocStyle, covr, knitr, lobstr, rmarkdown, testthat, recount
 License: Artistic-2.0
-MD5sum: 3eb2b69f5ccaf683e968c08a3d188b9a
+MD5sum: 8bdc3961c78e5a2110f6d76fb1588f12
 NeedsCompilation: no
 Title: Explore and download data from the recount3 project
 Description: The recount3 package enables access to a large amount of
@@ -92882,15 +92946,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/LieberInstitute/recount3/issues
 git_url: https://git.bioconductor.org/packages/recount3
 git_branch: RELEASE_3_24
-git_last_commit: fb74390
-git_last_commit_date: 2026-12-15
-Date/Publication: 2026-12-22
-source.ver: src/contrib/recount3_1.24.21.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/recount3_1.24.21.zip
+git_last_commit: 102232a
+git_last_commit_date: 2026-12-24
+Date/Publication: 2026-12-24
+source.ver: src/contrib/recount3_1.24.22.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/recount3_1.24.22.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.24.21.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.24.22.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/recount3_1.24.21.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/recount3_1.24.22.tgz
 vignettes: vignettes/recount3/inst/doc/recount3-advanced.html,
         vignettes/recount3/inst/doc/recount3-counts.html,
         vignettes/recount3/inst/doc/recount3-gtex.html,
@@ -93451,6 +93515,7 @@ Imports: stats, RColorBrewer, Rtsne, umap, ggplot2, ggrepel, reshape2,
 Suggests: rmarkdown, BiocStyle, GenomeInfoDb, knitr, testthat (>=
         3.0.0)
 License: Artistic-2.0
+Archs: x64
 MD5sum: 46d9e7125b13fed1a95b9316410bc658
 NeedsCompilation: no
 Title: RegioneReloaded: Multiple Association for Genomic Region Sets
@@ -93504,7 +93569,6 @@ Suggests: BiocManager, biovizBase, bumphunter (>= 1.7.6), derfinderPlot
         ggplot2, grid, gridExtra, IRanges, mgcv, pasilla, pheatmap,
         RColorBrewer, TxDb.Hsapiens.UCSC.hg19.knownGene, whisker
 License: Artistic-2.0
-Archs: x64
 MD5sum: 291f683c7a0b3d370392e6b3817dd4dc
 NeedsCompilation: no
 Title: Generate HTML or PDF reports for a set of genomic regions or
@@ -93728,6 +93792,7 @@ Suggests: IlluminaHumanMethylation450kanno.ilmn12.hg19,
         BSgenome.Hsapiens.UCSC.hg19, BSgenome.Hsapiens.UCSC.hg38,
         knitr, rmarkdown, minfiDataEPIC
 License: GPL-3
+Archs: x64
 MD5sum: f4591d0579196359fea69d25aa0cf912
 NeedsCompilation: no
 Title: Repetitive Element Methylation Prediction
@@ -93778,7 +93843,6 @@ Imports: Biobase,hwriter,Category,GOstats,limma(>=
 Suggests: RUnit, ALL, hgu95av2.db, org.Mm.eg.db, shiny, pasilla,
         org.Sc.sgd.db, rmarkdown, markdown
 License: Artistic-2.0
-Archs: x64
 MD5sum: 3e5f065e0d1a1cb70a7f7b93df07bcf0
 NeedsCompilation: no
 Title: Tools for making reports in various formats
@@ -95107,6 +95171,7 @@ Imports: bslib, BiocGenerics, BiocParallel, Biostrings, ComplexHeatmap,
 Suggests: testthat, rmarkdown, BiocStyle, BSgenome,
         BSgenome.Hsapiens.UCSC.hg19
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 9c72775b30d2536cede1324a8353ed37
 NeedsCompilation: no
 Title: Interactive visualization in genomics
@@ -95154,7 +95219,6 @@ Imports: Rcpp (>= 1.0.2), graphics, stats, data.table, elitism,
 LinkingTo: Rcpp
 Suggests: knitr, rmarkdown
 License: LGPL (>= 3)
-Archs: x64
 MD5sum: 36296a88b0ccbc03fb46f85ab573c979
 NeedsCompilation: yes
 Title: Differential pattern analysis for Ribo-seq data
@@ -95235,6 +95299,7 @@ Depends: R (>= 3.0.2), methods, GenomicRanges, abind
 Imports: Rsamtools, IRanges, S4Vectors, baySeq, Seqinfo, seqLogo
 Suggests: BiocStyle, RUnit, BiocGenerics
 License: GPL-3
+Archs: x64
 MD5sum: 909ec995106b65bd5c1bf1244a9b8d30
 NeedsCompilation: no
 Title: Analysis of sequencing data from ribosome profiling experiments
@@ -95279,7 +95344,6 @@ Suggests: RUnit, BiocStyle, knitr, BSgenome.Drerio.UCSC.danRer10,
         GenomeInfoDbData, edgeR, DESeq2, limma, ashr, testthat,
         rmarkdown, vsn, Biobase
 License: GPL (>=3) + file LICENSE
-Archs: x64
 MD5sum: 934f7d67f10b219228b6c3acad115c0a
 NeedsCompilation: no
 Title: Ribosome Profiling Quality Control
@@ -95474,6 +95538,7 @@ Suggests: knitr, rmarkdown, testthat (>= 3.0.0), plyranges,
         plotgardener, org.Hs.eg.db, TxDb.Hsapiens.UCSC.hg38.knownGene,
         tibble
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: ada4d65cb1281745ca01416b9e4931a7
 NeedsCompilation: no
 Title: R interface to the IGVF Catalog
@@ -95518,7 +95583,6 @@ Imports: plyr, dplyr, DBI, data.table, reshape2, methods, sqldf, tools,
         utils, RSQLite
 Suggests: knitr
 License: GPL-3
-Archs: x64
 MD5sum: a567a8f7494738ce6487cefb290fb301
 NeedsCompilation: no
 Title: RImmPort: Enabling Ready-for-analysis Immunology Research Data
@@ -95565,6 +95629,7 @@ Imports: graphics, methods, stats, utils, grid, gridExtra, reshape2,
         EnsDb.Hsapiens.v86
 Suggests: rmarkdown, BgeeDB
 License: file LICENSE
+Archs: x64
 MD5sum: fd7244b6a86ca41ca61f5c5fe4773d5e
 NeedsCompilation: no
 Title: Rapid Integration of Term Annotation and Network resources
@@ -95615,7 +95680,6 @@ Imports: glmnet, pROC, ggplot2, graphics, stats, Biobase, methods,
         utils
 Suggests: BiocStyle, knitr, rmarkdown, testthat, devtools
 License: GPL (>= 2)
-Archs: x64
 MD5sum: 3cace365d9515c23ed759947773b64e8
 NeedsCompilation: no
 Title: R package for RIVER (RNA-Informed Variant Effect on Regulation)
@@ -95670,6 +95734,7 @@ Imports: Rcpp (>= 0.12.5), consensusSeekeR, BiocGenerics, Seqinfo,
 LinkingTo: Rcpp
 Suggests: BiocStyle, knitr, rmarkdown, nucleoSim, RUnit
 License: Artistic-2.0
+Archs: x64
 MD5sum: 659875fdd70d84cccd4b436608233092
 NeedsCompilation: yes
 Title: Bayesian hierarchical model for genome-wide nucleosome
@@ -95775,7 +95840,6 @@ Version: 1.76.0
 Depends: R (>= 2.1.0)
 Imports: graphics, grDevices, MASS, stats, utils
 License: LGPL (>= 2)
-Archs: x64
 MD5sum: 4b5d39c5583b4bbf14d8f00ac9675354
 NeedsCompilation: no
 Title: A Genotype Calling Algorithm for Affymetrix SNP Arrays
@@ -95871,6 +95935,7 @@ Imports: assertthat, Biobase, ChemmineR, data.table, digest, dplyr,
 Suggests: BiocStyle, CAMERA, gplots, knitr, magick, rmarkdown,
         RMassBankData (>= 1.33.1), RUnit, xcms (>= 1.37.1)
 License: Artistic-2.0
+Archs: x64
 MD5sum: 6c1846cb4c851083b8081c47fb49510b
 NeedsCompilation: no
 Title: Workflow to process tandem MS files and build MassBank records
@@ -96065,7 +96130,6 @@ Imports: data.table, methods, SummarizedExperiment, stats, utils,
 Suggests: testthat, pkgdown, BiocStyle, knitr, rmarkdown, quarto,
         pander
 License: Artistic-2.0
-Archs: x64
 MD5sum: 72f93199249c4f1469036892221d228c
 NeedsCompilation: no
 Title: R API for the mzTab-M Reference Implementation
@@ -96231,6 +96295,7 @@ Imports: GenomicRanges, IRanges, BiocGenerics, Seqinfo, bumphunter,
         S4Vectors, stats, survival, logistf, plyr, corrplot
 Suggests: knitr, rmarkdown, testthat
 License: GPL-3
+Archs: x64
 MD5sum: 8b3da8baafe39bb45d1791f6f581647c
 NeedsCompilation: no
 Title: Statistical analysis of RNA editing sites and hyper-editing
@@ -96332,7 +96397,6 @@ Imports: methods, S4Vectors, IRanges, BiocGenerics, GenomicRanges, Gviz
 Suggests: BiocStyle, knitr, rmarkdown, testthat, rtracklayer,
         Biostrings, Seqinfo, RNAmodR.Data
 License: Artistic-2.0
-Archs: x64
 MD5sum: b97a7c0363d5991e8822e975e356f9e3
 NeedsCompilation: no
 Title: Detection of m7G, m3C and D modification by AlkAnilineSeq
@@ -96383,6 +96447,7 @@ Suggests: BiocStyle, knitr, rmarkdown, testthat, RNAmodR.Data,
         RNAmodR.AlkAnilineSeq, GenomicFeatures, Rsamtools, rtracklayer,
         keras
 License: Artistic-2.0
+Archs: x64
 MD5sum: dcd96cb29a59ed460796ac2ad3a04495
 NeedsCompilation: no
 Title: Detecting patterns of post-transcriptional modifications using
@@ -96428,7 +96493,6 @@ Imports: methods, S4Vectors, BiocGenerics, IRanges, GenomicRanges, Gviz
 Suggests: BiocStyle, knitr, rmarkdown, testthat, rtracklayer, Seqinfo,
         RNAmodR.Data
 License: Artistic-2.0
-Archs: x64
 MD5sum: f444276012c4795c462c7893e278e388
 NeedsCompilation: no
 Title: Detection of 2'-O methylations by RiboMethSeq
@@ -96909,6 +96973,7 @@ Depends: R (>= 3.6.0), Biobase, ggplot2, limma, methods
 Imports: affy, boot, impute, splines, graphics, qvalue, reshape2
 Suggests: BiocStyle, knitr, GEOquery, stringr
 License: GPL-3
+Archs: x64
 MD5sum: da65bee8d2d930003ee99b4405dea21a
 NeedsCompilation: no
 Title: R Normalization and Inference of Time Series data
@@ -96949,7 +97014,6 @@ Imports: methods, BiocGenerics, S4Vectors, IRanges, GenomicRanges,
         rtracklayer, GenomeInfoDb
 Suggests: RNAseqData.HNRNPC.bam.chr14, testthat
 License: GPL-3
-Archs: x64
 MD5sum: 5729be20b3c49d2b158a7d56cb0ce094
 NeedsCompilation: no
 Title: Identify differential APA usage from RNA-seq alignments
@@ -97171,6 +97235,7 @@ Imports: httr2, jsonlite, utils, Biobase
 Suggests: GO.db, knitr (>= 1.1.0), BiocStyle (>= 2.5.19), testthat,
         lubridate, DT, rmarkdown,
 License: GPL-2
+Archs: x64
 MD5sum: 3539d401deace536690ef8b3df1bfbd1
 NeedsCompilation: no
 Title: An R interface to the Ontology Lookup Service
@@ -97214,7 +97279,6 @@ Version: 2.42.0
 Depends: methods, graph, boot, KEGGREST, KEGGgraph, Rgraphviz
 Suggests: RUnit, BiocGenerics
 License: CC BY-NC-ND 4.0 + file LICENSE
-Archs: x64
 MD5sum: 2bc2190e083483289f5d43215cf5c397
 NeedsCompilation: no
 Title: R Onto-Tools suite
@@ -97318,6 +97382,7 @@ Depends: R (>= 4.0)
 Imports: pbmcapply, edgeR, limma
 Suggests: knitr, rmarkdown, testthat, RUnit, BiocGenerics
 License: GPL-3
+Archs: x64
 MD5sum: 28bef9252fa6e455f83426df785ef996
 NeedsCompilation: no
 Title: Modeling expression ranks for noise-tolerant differential
@@ -97363,7 +97428,6 @@ Imports: Rcpp, stats, Biobase, methods, BiocParallel, lme4, survival
 LinkingTo: Rcpp
 Suggests: testthat
 License: GPL (>= 2)
-Archs: x64
 MD5sum: 3197b28b90e76142a7adb4d40d9ec00e
 NeedsCompilation: yes
 Title: Reproducibility-Optimized Test Statistic
@@ -97589,7 +97653,7 @@ git_last_commit: 4fc4c31
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/rpx_2.22.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/rpx_2.21.2.zip
+win.binary.ver: bin/windows/contrib/4.6/rpx_2.22.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/rpx_2.22.0.tgz
 mac.binary.sonoma-arm64.ver:
@@ -98010,6 +98074,7 @@ Imports: Rcpp
 LinkingTo: Rcpp
 Suggests: knitr, rmarkdown, testthat
 License: BSD_3_clause + file LICENSE
+Archs: x64
 MD5sum: 60e16101639a674d461929e3bb64a2b4
 NeedsCompilation: yes
 Title: R SeqAn
@@ -98044,7 +98109,6 @@ Package: Rsubread
 Version: 2.28.0
 Imports: grDevices, stats, utils, Matrix
 License: GPL (>=3)
-Archs: x64
 MD5sum: 32e6551b2a6a4599ccd62a65789d0850
 NeedsCompilation: yes
 Title: Mapping, quantification and variant analysis of sequencing data
@@ -98232,6 +98296,7 @@ Imports: BiocGenerics, data.table, DelayedArray, GenomicRanges,
         TCGAutils, utils
 Suggests: BiocStyle, Homo.sapiens, knitr, readr, rmarkdown
 License: GPL-2
+Archs: x64
 MD5sum: a03999fdb6e762c922abdfebd17bc214
 NeedsCompilation: no
 Title: A new tool for exporting TCGA Firehose data
@@ -98285,7 +98350,6 @@ Imports: RedeR, minet, viper, mixtools, snow, stats, limma, data.table,
         pheatmap, grDevices, graphics, utils
 Suggests: RUnit, BiocGenerics, BiocStyle, knitr, rmarkdown
 License: Artistic-2.0
-Archs: x64
 MD5sum: bc09bf00f8cd6f0e40289a52eff7a066
 NeedsCompilation: no
 Title: RTN: Reconstruction of Transcriptional regulatory Networks and
@@ -98645,6 +98709,7 @@ Package: rTRMui
 Version: 1.52.0
 Imports: shiny (>= 0.9), rTRM, MotifDb, org.Hs.eg.db, org.Mm.eg.db
 License: GPL-3
+Archs: x64
 MD5sum: 31821f0622e7ffe90774b58bc04f06a7
 NeedsCompilation: no
 Title: A shiny user interface for rTRM
@@ -98684,7 +98749,6 @@ Imports: dplyr, fastDummies, ggplot2, stringr, tibble, Matrix,
 Suggests: knitr, rmarkdown, BiocManager, BiocStyle, remotes, ggpubr,
         ggcorrplot, ggh4x, testthat (>= 3.0.0)
 License: GPL-3
-Archs: x64
 MD5sum: 6904a9a8aad28d07fe9e06547c0331cf
 NeedsCompilation: no
 Title: Removes unwanted covariance from mass cytometry data
@@ -98812,6 +98876,7 @@ Depends: Biobase, EDASeq (>= 1.99.1), edgeR
 Imports: methods, MASS
 Suggests: BiocStyle, knitr, RColorBrewer, zebrafishRNASeq, DESeq2
 License: Artistic-2.0
+Archs: x64
 MD5sum: 1c99b4bc73ed6353d70c9cd9fdf146ae
 NeedsCompilation: no
 Title: Remove Unwanted Variation from RNA-Seq Data
@@ -98856,7 +98921,6 @@ Imports: edgeR, utils
 Suggests: knitr, rmarkdown, DESeq2, limma, SummarizedExperiment,
         airway, BiocStyle, matrixTests, BiocManager
 License: GPL-2 | GPL-3
-Archs: x64
 MD5sum: c4894bf31e64d8e6b9104bed4d95eddc
 NeedsCompilation: no
 Title: Interactive Graphs for Differential Expression
@@ -98903,6 +98967,7 @@ Imports: GENLIB, gRain, snpStats, kinship2, methods, stats, utils,
         R.utils
 Suggests: knitr, testthat, rmarkdown, BiocStyle, VariantAnnotation
 License: GPL-2
+Archs: x64
 MD5sum: bf0926814d42170ed5501444cdc61ab2
 NeedsCompilation: no
 Title: Computes estimates of the probability of related individuals
@@ -98947,7 +99012,6 @@ Imports: httr, utils, XML, rjson, data.table, RCurl, dplyr, tidyr,
         readr, stringr, purrr, lubridate
 Suggests: testthat, BiocStyle, knitr, rmarkdown
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 782f3edab352fd062a695880192aeae9
 NeedsCompilation: no
 Title: rWikiPathways - R client library for the WikiPathways API
@@ -99097,14 +99161,15 @@ hasLICENSE: FALSE
 Rfiles: vignettes/S4Cartographer/inst/doc/S4Cartographer.R
 
 Package: S4Vectors
-Version: 0.52.1
+Version: 0.52.2
 Depends: R (>= 4.1.0), methods, utils, stats, stats4, BiocGenerics (>=
         0.59.5)
 Suggests: IRanges, GenomicRanges, SummarizedExperiment, Matrix,
         DelayedArray, ShortRead, graph, data.table, RUnit, BiocStyle,
         knitr
 License: Artistic-2.0
-MD5sum: 9ba196b9f3a92f8f1b5375511e2b64dd
+Archs: x64
+MD5sum: e5955d5b1ea318fb528b88fa9abb18e8
 NeedsCompilation: yes
 Title: Foundation of vector-like and list-like containers in
         Bioconductor
@@ -99127,15 +99192,15 @@ VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/S4Vectors/issues
 git_url: https://git.bioconductor.org/packages/S4Vectors
 git_branch: RELEASE_3_24
-git_last_commit: 33168d2
-git_last_commit_date: 2026-12-01
-Date/Publication: 2026-12-01
-source.ver: src/contrib/S4Vectors_0.52.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/S4Vectors_0.52.1.zip
+git_last_commit: 6123640
+git_last_commit_date: 2026-12-23
+Date/Publication: 2026-12-23
+source.ver: src/contrib/S4Vectors_0.52.2.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/S4Vectors_0.52.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/S4Vectors_0.52.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/S4Vectors_0.52.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/S4Vectors_0.52.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/S4Vectors_0.52.2.tgz
 vignettes: vignettes/S4Vectors/inst/doc/RleTricks.html,
         vignettes/S4Vectors/inst/doc/S4QuickOverview.html,
         vignettes/S4Vectors/inst/doc/S4VectorsOverview.html
@@ -99375,7 +99440,7 @@ importsMe: ADImpute, adverSCarial, affycoretools, aggregateBioVar,
         scRNAseq, sesameData, SimBenchData, SingleCellMultiModal,
         SomaticCancerAlterations, spatialLIBD, TransOmicsData,
         tuberculosis, GeoMxWorkflows, seqpac, ActiveDriverWGS,
-        cpp11bigwig, crispRdesignR, DESNP, driveR, DR.SC, enrichit,
+        cpp11bigwig, crispRdesignR, DESNP, DR.SC, driveR, enrichit,
         geno2proteo, hicream, imcExperiment, karyotapR, lisat, LoopRig,
         MetAlyzer, microbial, mikropml, mSigSpectra, multimedia,
         NIPTeR, ocrRBBR, oncoPredict, PlasmaMutationDetector,
@@ -99408,7 +99473,6 @@ Depends: R (>= 2.4.0), AnnotationDbi, Biobase, methods, SparseM
 Suggests: GO.db, PFAM.db, reactome.db, hgu133a.db, breastCancerUPP,
         survival, foreach, doRNG, Rgraphviz, GOstats
 License: GPL (>= 2)
-Archs: x64
 MD5sum: ae582b174c5a5bb8c109790b460c351b
 NeedsCompilation: no
 Title: Significance Analysis of Function and Expression
@@ -99550,6 +99614,7 @@ Depends: R (>= 4.0), MGFM, MGFR, annotate
 Imports: e1071, ggplot2, stats, utils
 Suggests: sampleClassifierData, BiocStyle, hgu133a.db, hgu133plus2.db
 License: Artistic-2.0
+Archs: x64
 MD5sum: 549fae9b7861aba361df3bbdbee29396
 NeedsCompilation: no
 Title: Sample Classifier
@@ -99636,7 +99701,6 @@ LinkingTo: Rcpp
 Suggests: testthat (>= 2.1.0), withr, BiocManager, BiocStyle, knitr (>=
         1.33), reshape2, zeallot
 License: GPL-2 | file LICENSE
-Archs: x64
 MD5sum: b5c0bd58b9051a26b433038ca5111ece
 NeedsCompilation: yes
 Title: sangeranalyseR: a suite of functions for the analysis of Sanger
@@ -100075,6 +100139,7 @@ Version: 2.10.0
 Depends: XML, deSolve
 Suggests: rsbml
 License: GPL-2
+Archs: x64
 MD5sum: 5132ee014d355e078ddcea125507bfd3
 NeedsCompilation: no
 Title: SBML-R Interface and Analysis Tools
@@ -100116,7 +100181,6 @@ Imports: graphics, stats, utils, methods, e1071, parallel, foreach,
 LinkingTo: Rcpp, RcppArmadillo
 Suggests: knitr, rmarkdown, mclust, scater, BiocStyle
 License: GPL-3
-Archs: x64
 MD5sum: 1c9ea5a31f37f0a6b435c72279faef9d
 NeedsCompilation: yes
 Title: Single-Cell Consensus Clustering
@@ -100495,6 +100559,7 @@ Depends: R (>= 3.6)
 Imports: IRanges,plotrix,RCurl,rtracklayer
 Suggests: knitr, rmarkdown
 License: file LICENSE
+Archs: x64
 MD5sum: f466f3780364f82f086531d7596a1cf9
 NeedsCompilation: no
 Title: SCANVIS - a tool for SCoring, ANnotating and VISualizing splice
@@ -100559,7 +100624,6 @@ Imports: S4Vectors, utils, Matrix, SparseArray (>= 1.5.13),
 Suggests: BiocGenerics, RUnit, matrixStats, scater, scuttle, uwot,
         knitr, rmarkdown, rhdf5, HDF5Array
 License: GPL-3
-Archs: x64
 MD5sum: 1e14d342fb8f4694c8c5be2d8317d2a7
 NeedsCompilation: yes
 Title: Large-scale single-cell omics data manipulation with GDS files
@@ -100607,6 +100671,7 @@ Imports: S4Vectors, utils, stats, BiocGenerics, BiocParallel, gdsfmt,
         DelayedArray, BiocSingular, SummarizedExperiment, Matrix
 Suggests: future, RUnit, knitr, markdown, rmarkdown, BiocStyle
 License: GPL-3
+Archs: x64
 MD5sum: 8e4043f6ba92f65c293f407c14237f46
 NeedsCompilation: no
 Title: Large-scale single-cell RNA-seq data analysis using GDS files
@@ -100666,7 +100731,6 @@ Suggests: BiocStyle, DelayedMatrixStats, snifter, densvis, cowplot,
         biomaRt, knitr, scRNAseq, robustbase, rmarkdown, testthat,
         Biobase, scattermore, ggrastr, MASS
 License: GPL-3
-Archs: x64
 MD5sum: 16798c80335b52f13137db8e150db229
 NeedsCompilation: no
 Title: Single-Cell Analysis Toolkit for Gene Expression Data in R
@@ -100791,6 +100855,7 @@ Imports: SingleCellExperiment, SummarizedExperiment, BiocParallel,
 Suggests: scDblFinder, BiocStyle, knitr, rmarkdown, testthat (>=
         3.0.0), TENxPBMCData, withr
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 0acca4e5c5594a3939e29077df6869f0
 NeedsCompilation: no
 Title: Batch-Aware Cell Quality Control for Single-Cell RNA-seq
@@ -100840,7 +100905,6 @@ Imports: SingleCellExperiment, SummarizedExperiment, Seurat, MASS,
         Matrix
 Suggests: knitr, rmarkdown, testthat, Rtsne
 License: GPL-3 + file LICENSE
-Archs: x64
 MD5sum: eff6156eb73aa4c411f2a40a1c03d07b
 NeedsCompilation: no
 Title: A dimensionality reduction tool using gene detection pattern to
@@ -100885,6 +100949,7 @@ Depends: R (>= 3.5.0)
 Imports: stats
 Suggests: knitr,rmarkdown,BiocStyle,BiocManager
 License: GPL-2
+Archs: x64
 MD5sum: cca335ce977ccd85cab0876cdc2e1d54
 NeedsCompilation: no
 Title: A statistical normalization method and differential expression
@@ -100931,7 +100996,6 @@ Imports: reshape2, BiocParallel, ape, scales, Seurat, ggplot2, ggtree,
         patchwork, proxy, methods, stats, base, utils, dplyr
 Suggests: BiocStyle, knitr, testthat, cluster, SingleCellExperiment
 License: GPL-3 + file LICENSE
-Archs: x64
 MD5sum: dd22f753e6d8405fe6eb495fcb8fa10d
 NeedsCompilation: no
 Title: Quantitative visual exploration of scRNA-seq data
@@ -100980,6 +101044,7 @@ Imports: SingleCellExperiment, SummarizedExperiment, Matrix, methods,
 Suggests: testthat (>= 2.1.0), KernSmooth, beachmat, knitr, BiocStyle,
         rmarkdown
 License: GPL-3
+Archs: x64
 MD5sum: 713968fcaa1114dbb4a85636845dbf35
 NeedsCompilation: yes
 Title: CB2 improves power of cell detection in droplet-based
@@ -101075,7 +101140,6 @@ Imports: S4Vectors, limma, ggraph, igraph, methods, cluster,
         ggplot2, hopach, diptest, mgcv, stats, graphics, statmod, Cepo
 Suggests: knitr, rmarkdown, BiocStyle, pkgdown
 License: GPL-3
-Archs: x64
 MD5sum: 618c4f0bbf499183308170e29421e3cd
 NeedsCompilation: no
 Title: scClassify: single-cell Hierarchical Classification
@@ -101336,6 +101400,7 @@ Imports: igraph, Matrix, BiocGenerics, BiocParallel, BiocNeighbors,
 Suggests: BiocStyle, knitr, rmarkdown, testthat, scRNAseq, circlize,
         ComplexHeatmap, ggplot2, dplyr, viridisLite, mbkmeans
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: 33faefb0eba95d39bd76d8ac59c21416
 NeedsCompilation: no
 Title: scDblFinder
@@ -101398,7 +101463,6 @@ Imports: fields, mclust, BiocParallel, outliers, ggplot2, EBSeq, arm,
         graphics, stats, S4Vectors, scran
 Suggests: BiocStyle, knitr, gridExtra
 License: GPL-2
-Archs: x64
 MD5sum: 6087997600127100882ab48ed631d9cd
 NeedsCompilation: yes
 Title: Mixture modeling of single-cell RNA-seq data to identify genes
@@ -101448,6 +101512,7 @@ Imports: Rcpp (>= 0.12.11), RcppEigen (>= 0.3.2.9.0),EBSeq,
 LinkingTo: Rcpp, RcppEigen, BH
 Suggests: knitr, rmarkdown, BiocStyle, testthat
 License: GPL (>= 2)
+Archs: x64
 MD5sum: 879bcde5add2c8cc271df031fb63ab17
 NeedsCompilation: yes
 Title: A compositional model to assess expression changes from
@@ -101501,7 +101566,6 @@ LinkingTo: Rcpp, RcppArmadillo
 Suggests: knitr, cba, fastcluster, WGCNA, GO.db, org.Hs.eg.db,
         rmarkdown
 License: GPL-2
-Archs: x64
 MD5sum: dba2ed93800e88c59d5bcc382d560b3f
 NeedsCompilation: yes
 Title: Single Cell Differential Expression
@@ -101927,6 +101991,7 @@ Imports: dplyr (>= 0.7.3), ggplot2 (>= 2.1.0), magrittr (>= 1.5), rlang
 Suggests: testthat, knitr, rmarkdown, BiocStyle, MASS,
         SingleCellExperiment, SummarizedExperiment, scRNAseq, cowplot
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 44b8fc13cf4d255780d9c9d08bfcf9e8
 NeedsCompilation: no
 Title: A correlation-based method for quality filtering of single-cell
@@ -101977,7 +102042,6 @@ Suggests: knitr, S4Vectors, survival, survminer, BiocStyle, ClassifyR,
         org.Hs.eg.db, clusterProfiler, pheatmap, limma, ggplot2,
         plotly, igraph, data.table, enrichplot, DOSE, rmarkdown
 License: GPL-3
-Archs: x64
 MD5sum: 95cdadf858cbf3f6d584fcb5456ed845
 NeedsCompilation: no
 Title: scFeatures: Multi-view representations of single-cell and
@@ -102853,6 +102917,7 @@ Suggests: BiocStyle, DT, ggplot2, knitr, miniUI, NMF, plotly, reshape2,
         visNetwork, doParallel, batchtools, splatter, scater,
         kableExtra, mclust, TENxPBMCData
 License: Artistic-2.0
+Archs: x64
 MD5sum: baa762e389b83e950c3855d27c1839a5
 NeedsCompilation: no
 Title: Single Cell Overview of Normalized Expression data
@@ -102954,7 +103019,6 @@ Imports: stats, grDevices, graphics, utils, DescTools, RColorBrewer,
 Suggests: knitr, rmarkdown, WGSmapp, BSgenome.Hsapiens.UCSC.hg38,
         BSgenome.Mmusculus.UCSC.mm10, testthat (>= 2.1.0)
 License: GPL-2
-Archs: x64
 MD5sum: 855d7ee80fc4f4bcfa6d285ba7c6f7b7
 NeedsCompilation: no
 Title: A normalization and copy number estimation method for
@@ -103448,6 +103512,7 @@ Imports: ggplot2(>= 3.5.1), Matrix (>= 1.7-0), stats (>= 4.4.1),
 Suggests: BiocStyle, knitr, rmarkdown, org.Hs.eg.db, org.Mm.eg.db,
         org.Ce.eg.db, org.At.tair.db, testthat (>= 3.2.1.1)
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: ce3e739f2fb80780a4059f8af1bc2f51
 NeedsCompilation: no
 Title: scQTLtools: an R/Bioconductor package for comprehensive
@@ -103501,7 +103566,6 @@ Suggests: testthat, BiocStyle, knitr, rmarkdown, DelayedMatrixStats,
         HDF5Array, scRNAseq, dynamicTreeCut, ResidualMatrix,
         ScaledMatrix, pheatmap, scater, scrapper
 License: GPL-3
-Archs: x64
 MD5sum: 36cd60c38f41bcc0d29c57da8c3fc6da
 NeedsCompilation: yes
 Title: Methods for Single-Cell RNA-Seq Data Analysis
@@ -103712,6 +103776,7 @@ LinkingTo: Rcpp
 Suggests: BiocGenerics, Biostrings, BiocStyle, knitr, rmarkdown,
         testthat
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: af50bc719118d814ca3e894229cb6ed4
 NeedsCompilation: yes
 Title: Counting Reads in High-Throughput Sequencing Screens
@@ -103759,7 +103824,6 @@ Imports: methods (>= 4.0), rlang (>= 0.4), stringr (>= 1.4), limma (>=
 Suggests: rmarkdown (>= 2.11), markdown, knitr (>= 1.37), testthat (>=
         3.0.0), BiocStyle (>= 2.22.0), covr (>= 3.5)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 13bbdf2b6eeb014b53b20cd02e4e9f0d
 NeedsCompilation: no
 Title: Package to Perform High Throughput Biological Screening
@@ -103811,6 +103875,7 @@ Suggests: BiocManager, BiocStyle, circlize, dowser, knitr, Peptides,
         rmarkdown, scales, scater, Seurat, spelling, testthat (>=
         3.0.0), withr
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: dfe4b13ca5bbbd89440c6b0a66af11d4
 NeedsCompilation: yes
 Title: A toolkit for single-cell immune receptor profiling
@@ -103869,7 +103934,6 @@ Suggests: rmarkdown, knitr, testthat, BiocStyle, shinytest2
 Enhances: celldex, future, SingleR, SummarizedExperiment, tricycle,
         terra
 License: GPL-3
-Archs: x64
 MD5sum: 2e7440e553d9d22ac58ac7dcd85dd6ba
 NeedsCompilation: no
 Title: A single-cell RNAseq Shiny app-package
@@ -103920,6 +103984,7 @@ Imports: data.table, GenomicAlignments, GenomicFeatures, txdbmaker,
         SummarizedExperiment, Rsubread, parallelly, patchwork
 Suggests: BiocStyle, knitr, rmarkdown, testthat
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: c4d95d3c7a8cdbdb564fce6efeb9ea16
 NeedsCompilation: no
 Title: Single Cell RNA-Seq UMI Filtering Facilitator (scruff)
@@ -103964,7 +104029,6 @@ Imports: DelayedArray, glmpca (>= 0.2.0), Matrix, SingleCellExperiment,
 Suggests: BiocGenerics, covr, DuoClustering2018, ggplot2, HDF5Array,
         knitr, markdown, rmarkdown, TENxPBMCData, testthat
 License: Artistic-2.0
-Archs: x64
 MD5sum: 2352bf3c9271cc97c395d9f42e9a9f0c
 NeedsCompilation: no
 Title: Small-Count Analysis Methods for High-Dimensional Data
@@ -104015,6 +104079,7 @@ Imports: Matrix, stats, methods, pscl, VGAM, dgof, BiocParallel, MASS,
         emdbook, magrittr, utils
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL-3
+Archs: x64
 MD5sum: ddf0dc3c130849e0b7a84c688a8470fa
 NeedsCompilation: yes
 Title: A Statistical Framework for Modeling and Identifying
@@ -104074,7 +104139,6 @@ Imports: methods, RSQLite, igraph, S4Vectors, plotly, reactome.db,
         schex, ggplot2
 Suggests: testthat, LRBaseDbi, Seurat, scTGIF, Homo.sapiens
 License: Artistic-2.0
-Archs: x64
 MD5sum: 552548347f3df014d32db944832ad780
 NeedsCompilation: no
 Title: Detection of cell-cell interaction from single-cell RNA-seq
@@ -104127,6 +104191,7 @@ Imports: GSEABase, Biobase, SingleCellExperiment, BiocStyle, plotly,
         methods, scales, msigdbr, schex, tibble, ggplot2, igraph
 Suggests: testthat
 License: Artistic-2.0
+Archs: x64
 MD5sum: cbb70a4b04b8ffbd53c389b0219480a5
 NeedsCompilation: no
 Title: Cell type annotation for unannotated single-cell RNA-Seq data
@@ -104164,7 +104229,6 @@ Depends: R (>= 4.0)
 Imports: BiocParallel, Rtsne, grDevices, graphics, stats
 Suggests: scTHI.data, knitr, rmarkdown, BiocStyle
 License: GPL-2
-Archs: x64
 MD5sum: 8ca11cd73c81f6aac41760d79099ea70
 NeedsCompilation: no
 Title: Indentification of significantly activated ligand-receptor
@@ -104631,6 +104695,7 @@ Depends: R (>= 3.5.0), methods, baySeq (>= 2.9.0), S4Vectors, parallel,
 Imports: Rsamtools, IRanges, Seqinfo, graphics, grDevices, utils, abind
 Suggests: BiocStyle, BiocGenerics, knitr, rmarkdown
 License: GPL-3
+Archs: x64
 MD5sum: 6919ef67c3a092154bec786940c589f8
 NeedsCompilation: no
 Title: Methods for identifying small RNA loci from high-throughput
@@ -104685,7 +104750,6 @@ Imports: HiLDA, magrittr, gtools, methods, Rcpp
 LinkingTo: Rcpp
 Suggests: knitr, rmarkdown, testthat, BiocStyle, ggplot2, dplyr, tidyr
 License: GPL-3
-Archs: x64
 MD5sum: 1bdb65d84c8e5be53ee82b8c440328d6
 NeedsCompilation: yes
 Title: Selecting the number of mutational signatures using a
@@ -104708,9 +104772,9 @@ Date/Publication: 2026-11-23
 source.ver: src/contrib/selectKSigs_1.26.0.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/selectKSigs_1.26.0.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/selectKSigs_1.25.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/selectKSigs_1.26.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/selectKSigs_1.25.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/selectKSigs_1.26.0.tgz
 vignettes: vignettes/selectKSigs/inst/doc/selectKSigs.html
 vignetteTitles: An introduction to HiLDA
 hasREADME: FALSE
@@ -104725,6 +104789,7 @@ Version: 1.46.0
 Depends: rJava (>= 0.5-0), Biostrings (>= 2.26.0)
 Imports: stats, utils
 License: GPL (>=2)
+Archs: x64
 MD5sum: bd61608eee6ad8dfa1e87a5d7485d43b
 NeedsCompilation: no
 Title: Functions for analyzing SELEX-seq data
@@ -104764,7 +104829,6 @@ Imports: Biostrings, digest, httr2, jsonlite, Matrix, S4Vectors,
         SummarizedExperiment, withr, xml2
 Suggests: arrow, BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: b5c4ca9b9a5ecd00ede14c6d44e6599f
 NeedsCompilation: no
 Title: Preprocessing Public HT-SELEX Sequencing Data
@@ -104847,6 +104911,7 @@ Depends: R (>= 3.0.0)
 Imports: VGAM
 Suggests: knitr, testthat, SummarizedExperiment
 License: GPL-3
+Archs: x64
 MD5sum: f7c714ccb6fb9648bacad6385bfb1401
 NeedsCompilation: no
 Title: Semi-Supervised Mixture Model
@@ -104948,7 +105013,6 @@ Depends: R (>= 3.5.0)
 Imports: R.utils, hash, stats, base, utils
 Suggests: BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0)
 License: Artistic-2.0
-Archs: x64
 MD5sum: e6fe0f8ccc6d90c3d06bb186c912d73c
 NeedsCompilation: no
 Title: Targeted sequencing panel design based on mutation hotspots
@@ -104994,6 +105058,7 @@ Version: 1.46.0
 Depends: R (>= 3.6.2)
 Imports: nnet, WGCNA, GSA, biomaRt, GenomicRanges, seq2pathway.data
 License: GPL-2
+Archs: x64
 MD5sum: 907a739008227fd6fbe1b2271cb09032
 NeedsCompilation: no
 Title: a novel tool for functional gene-set (or termed as pathway)
@@ -105047,7 +105112,6 @@ LinkingTo: gdsfmt
 Suggests: Biobase, BiocGenerics, BiocParallel, RUnit, Rcpp, SNPRelate,
         crayon, knitr, markdown, rmarkdown, VariantAnnotation
 License: GPL-3
-Archs: x64
 MD5sum: 51276223b5fa0f47889d05880ace5822
 NeedsCompilation: yes
 Title: Data management of large-scale whole-genome sequence variant
@@ -105104,6 +105168,7 @@ Imports: dplyr (>= 0.5.0), GenomeInfoDb (>= 1.13.4), ggplot2 (>=
         stats, SummarizedExperiment (>= 1.4.0), tidyr (>= 0.6.1), utils
 Suggests: knitr, BiocStyle, rmarkdown, testthat, BiocManager
 License: MIT + file LICENCE
+Archs: x64
 MD5sum: 8bf104c22b695a3bf397141e3b1c9a87
 NeedsCompilation: no
 Title: High Throughput Sequencing Cell Authentication Toolkit
@@ -105143,7 +105208,6 @@ Depends: R (>= 3.4.0)
 Imports: ggplot2, grid, igraph, utils, yulab.utils
 Suggests: emojifont, knitr, rmarkdown, prettydoc, tibble
 License: Artistic-2.0
-Archs: x64
 MD5sum: b4906bfc4dc437570a545a12f6c897a4
 NeedsCompilation: no
 Title: Visualization Tool for Genetic Reassortment
@@ -105630,6 +105694,7 @@ Imports: grDevices, graphics, stats, methods, Biobase, BiocGenerics,
         logistf, Matrix, data.table,
 Suggests: BiocStyle, RUnit, stringr, knitr, rmarkdown
 License: GPL-3
+Archs: x64
 MD5sum: 6492a56901a09bb737c63c185f16b1b2
 NeedsCompilation: no
 Title: Tools for variant data
@@ -105673,7 +105738,6 @@ Imports: BiocParallel, ggplot2, Matrix, methods, rearrr, sf,
 Suggests: CooccurrenceAffinity, nnSVG, testthat (>= 3.0.0), knitr,
         rmarkdown, BiocManager, remotes
 License: GPL-3
-Archs: x64
 MD5sum: 5ff669c970b14820ef785351e8f70c6b
 NeedsCompilation: no
 Title: Rasterization Preprocessing Framework for Scalable Spatial Omics
@@ -105953,6 +106017,7 @@ Imports: rtracklayer (>= 1.34.1), BiocGenerics (>= 0.22.0), Seqinfo,
 Suggests: testthat, BiocStyle, knitr, rmarkdown, GenomicInteractions,
         covr
 License: GPL-3
+Archs: x64
 MD5sum: 0958fb82f470774e0fdb7d6b442d2aed
 NeedsCompilation: no
 Title: Computational Chromosome Conformation Capture by Correlation of
@@ -106007,7 +106072,6 @@ LinkingTo: Rcpp
 Suggests: knitr, data.table, BiocStyle, ggplot2, MsCoreUtils, testthat
         (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: fd46c07ce5818830ca881c975c156cb4
 NeedsCompilation: yes
 Title: Data analysis for Single File Injections (SFIs) mode LC-MS
@@ -106210,6 +106274,7 @@ Depends: htmltools
 Imports: shiny
 Suggests: shinydashboard, tinytest, quarto
 License: Artistic-2.0
+Archs: x64
 MD5sum: 28eb7bea06b3e2f9354de1798cc2286a
 NeedsCompilation: no
 Title: Use a Shiny Bioconductor CSS loader
@@ -106259,7 +106324,6 @@ Imports: AnnotationHub, BiocGenerics, bsicons, bslib, circlize,
 Suggests: BiocStyle, knitr, rmarkdown, shinytest2, spelling, svglite,
         testthat (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 00847fccc017318aabe0af938b24a801
 NeedsCompilation: no
 Title: A Shiny App For Visualizing Nanostring GeoMx DSP Data
@@ -106364,6 +106428,7 @@ Imports: Biobase, BiocGenerics, graphics, grDevices, htmltools,
         utils
 Suggests: shinyMethylData, minfiData, BiocStyle, knitr, testthat
 License: Artistic-2.0
+Archs: x64
 MD5sum: 6ce8cf85284f7c986bfd3955ab2b44cf
 NeedsCompilation: no
 Title: Interactive visualization for Illumina methylation arrays
@@ -106408,7 +106473,6 @@ LinkingTo: S4Vectors, IRanges, XVector, Biostrings, Rhtslib
 Suggests: BiocStyle, RUnit, biomaRt, GenomicFeatures, yeastNagalakshmi,
         knitr
 License: Artistic-2.0
-Archs: x64
 MD5sum: efdcc02b9314fbfe11b5792039d73064
 NeedsCompilation: yes
 Title: FASTQ input and manipulation
@@ -107018,6 +107082,7 @@ Suggests: knitr, rmarkdown, testthat (>= 3.0.0), magick, BiocStyle,
         BSgenome.Hsapiens.UCSC.hg38, PNWColors, cowplot, ggpubr,
         ggrepel, kableExtra, lsa, patchwork, tidyverse
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 45999ab74e44c2cf2e6735a19cebd81f
 NeedsCompilation: no
 Title: Quantify and visualize variability of mutational signatures
@@ -107061,7 +107126,6 @@ Depends: R (>= 3.5), quantreg
 Imports: graphics, stats, globaltest, quantsmooth
 Suggests: biomaRt, RColorBrewer
 License: GPL (>= 2)
-Archs: x64
 MD5sum: e32f229b977bfd7b94627cfcc59d7491
 NeedsCompilation: yes
 Title: Integrated Analysis on two human genomic datasets
@@ -107426,6 +107490,7 @@ Suggests: knitr, testthat, BiocManager, GO.db, org.Hs.eg.db, proxyC,
         InteractiveComplexHeatmap, UniProtKeywords, simplifyEnrichment,
         AnnotationHub, jsonlite
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: de7bcf157e9bf6dae7a76bb91f2a6f3e
 NeedsCompilation: yes
 Title: Semantic Similarity on Bio-Ontologies
@@ -107472,7 +107537,6 @@ Suggests: bluster, ggplot2 (>= 3.4.0), knitr, rmarkdown, BiocStyle,
         testthat (>= 3.0.0), scater, scran, magick, splatter,
         VariantAnnotation, IRanges, GenomicRanges, preprocessCore
 License: GPL-3
-Archs: x64
 MD5sum: 30940cbae215f8dd5a6e2cd722700144
 NeedsCompilation: no
 Title: Flexible simulation of paired-insertion counts for single-cell
@@ -107523,6 +107587,7 @@ LinkingTo: Rcpp
 Suggests: BiocStyle, testthat (>= 3.0.0), knitr, ggplot2, terra,
         SpatialExperiment
 License: GPL-3
+Archs: x64
 MD5sum: 3f6bc3f9af88d5c5ad66a4f90a3b9cb2
 NeedsCompilation: yes
 Title: A package to perform simple cell segmentation
@@ -107577,7 +107642,6 @@ Suggests: knitr, ggplot2, cowplot, mclust, apcluster, MCL, dbscan,
         shiny, shinydashboard, cola, hu6800.db, rmarkdown, genefilter,
         gridtext, fpc
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 9726e6b3cec6a690aeb6f40bca514f19
 NeedsCompilation: no
 Title: Simplify Functional Enrichment Results
@@ -107906,6 +107970,7 @@ Imports: stats, utils, methods, ggplot2, matrixTests, matrixStats,
         foreach, BulkSignalR, grid, ComplexHeatmap, circlize
 Suggests: knitr, markdown, rmarkdown
 License: CeCILL | file LICENSE
+Archs: x64
 MD5sum: dfc34ce428c44234a7f075cf35b75a0b
 NeedsCompilation: no
 Title: Cell Signalling Using Single-Cell RNA-seq or Proteomics Data
@@ -107975,7 +108040,6 @@ Suggests: scMerge (>= 1.2.0), testthat, Rsubread, BiocStyle, knitr,
         RColorBrewer, fastmap (>= 1.1.0), harmony, SeuratObject,
         optparse
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: a0b5c964065604cec252a25ea2868c85
 NeedsCompilation: no
 Title: Comprehensive and Interactive Analysis of Single Cell RNA-Seq
@@ -108243,6 +108307,7 @@ Imports: S4Vectors, stats, utils, BiocGenerics, GenomeInfoDb, MASS,
         IRanges, GenomicRanges
 Suggests: BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL-2
+Archs: x64
 MD5sum: 927325a542839d5a923173dca60441bf
 NeedsCompilation: no
 Title: An R package to associate peaks and target genes
@@ -108339,7 +108404,6 @@ Package: sizepower
 Version: 1.84.0
 Depends: stats
 License: LGPL
-Archs: x64
 MD5sum: fd31d1702f9db83f9b15b9328748fdec
 NeedsCompilation: no
 Title: Sample Size and Power Calculation in Micorarray Studies
@@ -108527,6 +108591,7 @@ Suggests: BiocGenerics, BiocStyle, clusterExperiment,
         DelayedMatrixStats, knitr, mclust, mgcv, RColorBrewer, rgl,
         rmarkdown, testthat, uwot, covr
 License: Artistic-2.0
+Archs: x64
 MD5sum: 350e845585be68bfef4e612bba6d9761
 NeedsCompilation: no
 Title: Tools for ordering single-cell sequencing
@@ -108581,7 +108646,6 @@ Depends: R(>= 2.4.0)
 Imports: stats
 Suggests: RColorBrewer
 License: GPL (>= 2)
-Archs: x64
 MD5sum: 017b00f842470852ac0dc22596f3a41e
 NeedsCompilation: no
 Title: Functions for analysis of real-time quantitative PCR data at
@@ -108662,6 +108726,7 @@ Imports: dplyr, ggplot2, graphics, Matrix, mclust, methods, mixtools,
 Suggests: BiocStyle, dbscan, ggpubr, knitr, rmarkdown, scater,
         splatter, testthat (>= 3.0.0), tibble, tidytext, UpSetR
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: c1b0a97766d7722f936a50fb16b4cfbf
 NeedsCompilation: no
 Title: Scoring and Marker Selection Method Based on Modified TF-IDF
@@ -108709,7 +108774,6 @@ Imports: scales, plyr, Hmisc, AnnotationDbi, org.Hs.eg.db, ggplot2,
         stats, utils
 Suggests: knitr, rmarkdown
 License: GPL (>=2)
-Archs: x64
 MD5sum: 276e0cdcea51d7e0c758ea7f98571d69
 NeedsCompilation: no
 Title: Significance-based Modules Integrating the Transcriptome and
@@ -108852,6 +108916,7 @@ Imports: jsonlite, GenomicRanges, rtracklayer, stringr, BiocFileCache,
         S4Vectors
 Suggests: knitr, rmarkdown, BiocStyle
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: e8fd4f0ea78103092884bf40cafa6fa6
 NeedsCompilation: no
 Title: SMTrackR: an R/Bioconductor package for mapping protein binding
@@ -108943,7 +109008,6 @@ Suggests: BiocManager, bit64, covr, knitcitations, knitr (>= 1.6),
         devtools, BiocStyle (>= 2.5.19), rmarkdown (>= 0.9.5), testthat
         (>= 2.1.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 874c2549da21f59081d8064a9ab9447a
 NeedsCompilation: no
 Title: R/Bioconductor Package for interfacing with Snaptron for rapid
@@ -108987,6 +109051,7 @@ Depends: R (>= 4.0.0)
 Imports: basilisk, reticulate, irlba, stats, assertthat
 Suggests: knitr, rmarkdown, BiocStyle, ggplot2, testthat (>= 3.0.0)
 License: GPL-3
+Archs: x64
 MD5sum: 01cd8fffdeedb4e463a8624c9f48990b
 NeedsCompilation: no
 Title: R wrapper for the python openTSNE library
@@ -109028,7 +109093,6 @@ Version: 1.62.0
 Depends: R (>= 2.12.0)
 Imports: corpcor, lme4 (>= 1.0), splines
 License: LGPL
-Archs: x64
 MD5sum: 9ee6f681ce75bf66de4611304a3ba9c7
 NeedsCompilation: no
 Title: Supervised Normalization of Microarrays
@@ -109075,6 +109139,7 @@ Depends: R (>= 3.0.0)
 Imports: RCurl, jsonlite
 Suggests: BiocStyle, knitr, rmarkdown, testthat
 License: GPL-2
+Archs: x64
 MD5sum: 054906f42694ff555ca7eee3d5bce618
 NeedsCompilation: no
 Title: Query data from SNPedia
@@ -109121,7 +109186,6 @@ Suggests: parallel, Matrix, RUnit, knitr, markdown, rmarkdown, MASS,
         BiocGenerics
 Enhances: SeqArray (>= 1.12.0)
 License: GPL-3
-Archs: x64
 MD5sum: 5d6387d7dabb20723dae68db9af2930f
 NeedsCompilation: yes
 Title: Parallel Computing Toolset for Relatedness and Principal
@@ -109399,6 +109463,7 @@ Suggests: data.table, devtools, knitr, cowplot, rjson, rmarkdown,
         ComplexHeatmap, zellkonverter, anndataR
 Enhances: BiocParallel
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 44cc8c8589dcf4861488f4a0d15f2391
 NeedsCompilation: no
 Title: Spatial Interaction Markers
@@ -109456,7 +109521,6 @@ Imports: DropletUtils, S4Vectors, SummarizedExperiment, arrow,
 Suggests: knitr, rmarkdown, BiocStyle, testthat (>= 3.0.0), withr,
         viridis
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: f59a674360dca816a51f7144453f16d4
 NeedsCompilation: no
 Title: SpaceTrooper performs Quality Control analysis of Image-Based
@@ -109682,6 +109746,7 @@ Suggests: testthat (>= 3.0.0), knitr, rmarkdown, prettydoc, pkgdown,
         covr, BiocStyle, scater, Seurat (>= 5.0.0), patchwork, ggforce,
         ggnewscale, torch, RhpcBLASctl
 License: GPL (>= 3)
+Archs: x64
 MD5sum: 0f8933dd89cf69e458b9dda0c70f34de
 NeedsCompilation: no
 Title: Spatially-aware normalisation for spatial transcriptomics data
@@ -109729,7 +109794,6 @@ Imports: Rcpp, stats, Matrix, SpatialExperiment, SummarizedExperiment,
 LinkingTo: Rcpp
 Suggests: FNN, knitr, rmarkdown, BiocStyle, testthat (>= 3.0.0)
 License: GPL (>= 2)
-Archs: x64
 MD5sum: 17a248c5a2592199d7c5fc882765b68e
 NeedsCompilation: yes
 Title: Spatially Aware Adjusted Rand Index for Evaluating Spatial
@@ -109889,6 +109953,7 @@ Imports: Rcpp, Matrix, matrixStats (>= 0.60.0), methods
 LinkingTo: Rcpp
 Suggests: testthat (>= 2.1.0), knitr, bench, rmarkdown, BiocStyle
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 679a99778c8f19caef04087a027e82a0
 NeedsCompilation: yes
 Title: Summary Statistics for Rows and Columns of Sparse Matrices
@@ -109939,7 +110004,6 @@ Imports: methods, glmnet, huge, stats, graphics, utils
 Suggests: testthat, lme4, BiocStyle, knitr, rmarkdown, roxygen2 (>=
         5.0.0)
 License: GPL-3
-Archs: x64
 MD5sum: f98eff62a62590b1d53293e4ab1c0a8a
 NeedsCompilation: no
 Title: Using Gaussian graphical structue learning estimation in
@@ -110051,6 +110115,7 @@ Imports: ggplot2, methods, stats, dplyr, spatstat.geom,
 Suggests: RefManageR, BiocStyle, knitr, testthat (>= 3.0.0),
         sessioninfo, rmarkdown, markdown
 License: Artistic-2.0
+Archs: x64
 MD5sum: 4489c2d58da5fd8bd389b40a07dd6eb2
 NeedsCompilation: no
 Title: Spatial point data simulator for tissue images
@@ -110096,7 +110161,6 @@ Imports: SpatialExperiment, SummarizedExperiment, S4Vectors, scuttle,
 Suggests: BiocStyle, knitr, rmarkdown, BiocCheck, ggplot2, patchwork,
         testthat (>= 3.0.0)
 License: Artistic-2.0
-Archs: x64
 MD5sum: 399aff79a57a5426b6edca00b4f77a66
 NeedsCompilation: no
 Title: Identification and Classification of Spatial Artifacts in Visium
@@ -110309,6 +110373,7 @@ Imports: anndataR (>= 1.1.3), BiocGenerics (>= 0.59.6), DBI,
         ZarrArray
 Suggests: BiocStyle, EBImage, knitr, Rgraphviz, testthat (>= 3.0.0)
 License: Artistic-2.0
+Archs: x64
 MD5sum: 89b070f19d96fe64e9000ca88ef15099
 NeedsCompilation: no
 Title: Representation of Python's spatialdata in R
@@ -110361,7 +110426,6 @@ Imports: reticulate, basilisk (>= 1.9.10), checkmate, stats,
         ggplot2, ggrepel, scales, gridExtra
 Suggests: knitr, BiocStyle, rmarkdown, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 9dbb63ba63d5ff3d84bd7c98a24639a9
 NeedsCompilation: no
 Title: R wrapper for SpatialDE
@@ -110759,6 +110823,7 @@ Imports: S4Vectors, Biobase, base64enc, EBImage, ggplot2, XML,
 Suggests: knitr, BiocStyle, rmarkdown, testthat (>= 3.0.0), stringi,
         qpdf, pheatmap, viridis, cowplot, vdiffr, sf
 License: MIT
+Archs: x64
 MD5sum: c45fc8e408e7f26bb9162beeb43f9af5
 NeedsCompilation: no
 Title: Spatial Overlay for Omic Data from Nanostring GeoMx Data
@@ -110844,7 +110909,6 @@ Imports: limma, edgeR, SingleCellExperiment, Seurat, ggplot2, methods,
 Suggests: BiocStyle, knitr, rmarkdown, statmod, CellBench, scater,
         patchwork, jsonlite, vdiffr, testthat (>= 3.0.0)
 License: GPL-3
-Archs: x64
 MD5sum: daf2ce9e43a5f5e98711e8776b313fc0
 NeedsCompilation: no
 Title: Statistical methods for analysing single cell RNA-seq data
@@ -111301,6 +111365,7 @@ Imports: graphics
 Suggests: graph, Rgraphviz, hgu133plus2.db
 License: file LICENSE
 License_restricts_use: yes
+Archs: x64
 MD5sum: 18ab0ae6c35234e69c0c6f9266c65f22
 NeedsCompilation: no
 Title: Signaling Pathway Impact Analysis (SPIA) using combined evidence
@@ -111351,7 +111416,6 @@ Suggests: BiocStyle, plotly (>= 4.9.0), knitr, rmarkdown, pkgdown,
         testthat, graphics, alphahull, Rtsne, umap, ComplexHeatmap,
         elsa
 License: Artistic-2.0 + file LICENSE
-Archs: x64
 MD5sum: 6610581feaaf51e08f00edf32da39364
 NeedsCompilation: no
 Title: Spatial Image Analysis of Tissues
@@ -111427,6 +111491,7 @@ Suggests: BiocStyle, knitr, rmarkdown,
         TxDb.Hsapiens.UCSC.hg38.knownGene, org.Hs.eg.db, testthat (>=
         3.0.0)
 License: Artistic-2.0
+Archs: x64
 MD5sum: a1a779ca0f3c5e7f34d2879cd8e00494
 NeedsCompilation: no
 Title: Calculates cell type specificity from single cell data
@@ -111524,11 +111589,11 @@ git_last_commit: 98ac2f7
 git_last_commit_date: 2026-12-22
 Date/Publication: 2026-12-22
 source.ver: src/contrib/spicyR_2.0.7.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/spicyR_2.0.3.zip
+win.binary.ver: bin/windows/contrib/4.6/spicyR_2.0.7.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/spicyR_2.0.3.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/spicyR_2.0.7.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/spicyR_2.0.3.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/spicyR_2.0.7.tgz
 vignettes: vignettes/spicyR/inst/doc/image_method.html,
         vignettes/spicyR/inst/doc/spicyR.html
 vignetteTitles: The original image-level test (method = "image"),
@@ -111552,7 +111617,6 @@ LinkingTo: Rcpp, RcppArmadillo
 Suggests: parallel, boot, igraph, batchtools, testthat, covr, knitr,
         BiocStyle, rmarkdown, RefManageR, sessioninfo, magick
 License: GPL (>= 3)
-Archs: x64
 MD5sum: 8ee31525056d02c4946ed229f1b40f9f
 NeedsCompilation: yes
 Title: Sparse Inverse Covariance for Ecological Statistical Inference
@@ -113000,6 +113064,7 @@ Package: ssize
 Version: 1.88.0
 Depends: gdata, xtable
 License: LGPL
+Archs: x64
 MD5sum: 6d593c1f0859b0b3e865e9c270352d47
 NeedsCompilation: no
 Title: Estimate Microarray Sample Size
@@ -113087,7 +113152,6 @@ Depends: R (>= 3.5.0), SummarizedExperiment
 Imports: ROCR, dml, MESS
 Suggests: ggplot2, testthat (>= 2.1.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 8306420571f13ce1e46f54b0ad076e30
 NeedsCompilation: no
 Title: ssPATHS: Single Sample PATHway Score
@@ -113496,6 +113560,7 @@ Imports: S4Vectors, SummarizedExperiment, reticulate, methods,
 Suggests: BiocStyle, knitr, RefManageR, rmarkdown, sessioninfo,
         scRNAseq, testthat, edgeR
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 7b205e6dd4e3798e0493e223a345f072
 NeedsCompilation: no
 Title: StatescopeR framework for discovery of cell states from cell
@@ -113596,7 +113661,6 @@ Imports:
         pls,impute
 Suggests: testthat, BiocStyle, knitr, rmarkdown
 License: LGPL (>= 3)
-Archs: x64
 MD5sum: cb49adaf4bb6f1cdf79e718c22254b67
 NeedsCompilation: no
 Title: Statistical Analysis of Molecular Profiles
@@ -114087,6 +114151,7 @@ Suggests: ggplot2, devtools, testthat (>= 2.1.0), roxygen2, rmarkdown,
         tidyverse, knitr, ggbio, biovizBase,
         TxDb.Hsapiens.UCSC.hg19.knownGene, BSgenome.Hsapiens.UCSC.hg19,
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: 5d0a53bd2f63bc982e8c3a366fed1750
 NeedsCompilation: no
 Title: Variant annotations for structural variants
@@ -114138,7 +114203,6 @@ Imports: Rtsne, scatterplot3d, caret, e1071, ggplot2, gridExtra,
         AnnotationDbi
 Suggests: knitr, rmarkdown, BiocStyle
 License: GPL-2
-Archs: x64
 MD5sum: 2b2ecf2ccecfd3797e11b2bc9c9f517a
 NeedsCompilation: no
 Title: SubCellBarCode: Integrated workflow for robust mapping and
@@ -114287,11 +114351,11 @@ git_last_commit: 5e8c5c8
 git_last_commit_date: 2026-12-21
 Date/Publication: 2026-12-22
 source.ver: src/contrib/SummarizedExperiment_1.44.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/SummarizedExperiment_1.44.0.zip
+win.binary.ver: bin/windows/contrib/4.6/SummarizedExperiment_1.44.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SummarizedExperiment_1.44.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SummarizedExperiment_1.44.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/SummarizedExperiment_1.44.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/SummarizedExperiment_1.44.1.tgz
 vignettes: vignettes/SummarizedExperiment/inst/doc/Extensions.html,
         vignettes/SummarizedExperiment/inst/doc/SummarizedExperiment.html
 vignetteTitles: 2. Extending the SummarizedExperiment class, 1.
@@ -114460,7 +114524,7 @@ suggestsMe: alabaster.mae, AlpsNMR, ANCOMBC, anndataR, AnnotationHub,
         CimpleG, clustree, conos, cudacellr, CytoSimplex,
         dependentsimr, dyngen, file2meco, ggmlR, ggpicrust2, hilldiv3,
         lfc, lstar, methFuse, MiscMetabar, myTAI, NACHO,
-        parafac4microbiome, polyRAD, presto, RaceID, radEmu, R.ComDim,
+        parafac4microbiome, polyRAD, presto, R.ComDim, RaceID, radEmu,
         RGraphSpace, rliger, scFlex, scStability, seqgendiff, seqout,
         Seurat, SexSeek, Signac, singleCellHaystack, speakeasyR,
         splitGraph, SuperCell, SVG, teal.slice, tidydr, uncertR,
@@ -114473,6 +114537,7 @@ Imports: ggdendro, ggplot2, methods, patchwork, S4Vectors, stats,
         SummarizedExperiment
 Suggests: BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0)
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 8163f4c0be79feeddceb63a6217ba554
 NeedsCompilation: no
 Title: Heatmaps for SummarizedExperiment Objects
@@ -114518,7 +114583,6 @@ Imports: dplyr, nloptr, magrittr, methods, tibble, tidyselect,
         BEDASSLE, scales, visNetwork, randomcoloR
 Suggests: rmarkdown, markdown, knitr, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: a00b55eef720b1d627d581b2146b719b
 NeedsCompilation: no
 Title: Summix2: A suite of methods to estimate, adjust, and leverage
@@ -114565,6 +114629,7 @@ Suggests: flowCore, knitr, rmarkdown, usethis, testthat (>= 3.0.0),
         BiocSingular, bluster, scater, scran, Seurat,
         SingleCellExperiment, BiocStyle, magick, qs2
 License: GPL-3 + file LICENSE
+Archs: x64
 MD5sum: 0ce2e6a1410be9d45986d38d4d9e486e
 NeedsCompilation: no
 Title: SuperCell For Cytometry Data
@@ -114621,7 +114686,6 @@ Imports: dplyr (>= 1.0.6), biomaRt (>= 2.46.0), protr (>= 1.6-2),
         1.22.0), methods (>= 4.0.3)
 Suggests: knitr, rmarkdown, devtools, kableExtra
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 21fb154138eecac05118c8e8d0d854b7
 NeedsCompilation: no
 Title: Rapid Comparison of Surface Protein Isoform Membrane Topologies
@@ -115343,6 +115407,7 @@ Imports: EBImage, stats, utils, graphics
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0), ggplot2, tidyverse,
         BiocStyle
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 15e8ae2a68c9bd26de3e500d1ce80b73
 NeedsCompilation: no
 Title: An R package to automate the analysis of double-strand break
@@ -115405,7 +115470,6 @@ Imports: drc (>= 3.0-1), reshape2 (>= 1.4.4), tidyverse (>= 1.3.0),
         1.4-3), metR (>= 0.9.1)
 Suggests: knitr, rmarkdown
 License: Mozilla Public License 2.0
-Archs: x64
 MD5sum: 41140df0ecd5cbb84c996c21535632ab
 NeedsCompilation: no
 Title: Calculate and Visualize Synergy Scores for Drug Combinations
@@ -115483,9 +115547,9 @@ git_last_commit_date: 2026-12-21
 Date/Publication: 2026-12-22
 source.ver: src/contrib/SynExtend_1.26.1.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/SynExtend_1.25.4.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/SynExtend_1.26.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/SynExtend_1.25.4.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/SynExtend_1.26.1.tgz
 vignettes: vignettes/SynExtend/inst/doc/UsingSynExtend.html
 vignetteTitles: UsingSynExtend
 hasREADME: FALSE
@@ -115724,6 +115788,7 @@ Suggests: testthat, BiocStyle, knitr, rmarkdown, systemPipeR (>=
         SummarizedExperiment, glmpca, pheatmap, grid, ape, Rtsne,
         UpSetR, tidyr, esquisse (>= 1.1.0), cicerone
 License: GPL (>= 3)
+Archs: x64
 MD5sum: 9c14809d46848d6deb7adcf69ffda80a
 NeedsCompilation: no
 Title: systemPipeShiny: An Interactive Framework for Workflow
@@ -115794,7 +115859,6 @@ Imports: DESeq2, GGally, Rtsne, SummarizedExperiment, ape, dplyr,
 Suggests: systemPipeR, knitr, BiocStyle, rmarkdown, testthat (>=
         3.0.0), BiocGenerics, Biostrings, methods
 License: Artistic-2.0
-Archs: x64
 MD5sum: 08c88316e2f03426c594161b1d7d5a92
 NeedsCompilation: no
 Title: Tools for data visualization
@@ -116012,6 +116076,7 @@ Suggests: testthat, BSgenome.Hsapiens.UCSC.hg38, knitr, rmarkdown,
         ggplot2, Seurat, glmnet, cowplot, Matrix, rtracklayer,
         BiocStyle
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: dcf2360c59daa494d2df85f155fcdc14
 NeedsCompilation: no
 Title: Targeted scRNA-seq primer design for TAP-seq
@@ -116060,7 +116125,6 @@ Imports: BiocGenerics, GenomicRanges, IRanges, matrixStats, methods,
 Suggests: testthat (>= 2.1.0), knitr, rmarkdown, shinytest, shinyBS,
         covr
 License: GPL-3
-Archs: x64
 MD5sum: 550e00b9749d999a0848d606dcaa437b
 NeedsCompilation: no
 Title: Predict Combined Function of Transcription Factors
@@ -116382,6 +116446,7 @@ Version: 1.54.0
 Depends: R (>= 3.0), methods, DESeq2, edgeR, ROC
 Suggests: RUnit, BiocGenerics
 License: GPL-2
+Archs: x64
 MD5sum: 696979934ff57b18848bb76b7a4c91d1
 NeedsCompilation: no
 Title: TCC: Differential expression analysis for tag count data with
@@ -116533,7 +116598,6 @@ Suggests: AnnotationHub, Bioc.gff, BiocFileCache, BiocStyle,
         TxDb.Hsapiens.UCSC.hg18.knownGene,
         TxDb.Hsapiens.UCSC.hg19.knownGene
 License: Artistic-2.0
-Archs: x64
 MD5sum: a058a2e6565ddb535f07798a7cfa04b6
 NeedsCompilation: no
 Title: TCGA utility functions for data management
@@ -116584,6 +116648,7 @@ Imports: edgeR, BiocGenerics, reshape2, GenomicRanges, IRanges,
         locfit
 Suggests: testthat
 License: GPL (>= 2)
+Archs: x64
 MD5sum: 06f7bae7ca8e0b64bbbf4346c72215c2
 NeedsCompilation: no
 Title: Time course sequencing data analysis
@@ -116623,7 +116688,6 @@ Imports: GenomicRanges, rTensor, methods, MOFAdata, graphics, stats,
         utils, shiny
 Suggests: BiocStyle, knitr, rmarkdown, testthat (>= 3.0.0)
 License: GPL-3
-Archs: x64
 MD5sum: 828913b7efb55d67f5898b8c777a5cce
 NeedsCompilation: no
 Title: Tensor Decomposition Based Unsupervised Feature Extraction
@@ -116727,6 +116791,7 @@ LinkingTo: Rcpp
 Suggests: BiocStyle, GenomeInfoDb, bslib, ggplot2, ggpubr, plotly,
         rmarkdown, shiny, knitr, testthat (>= 3.0.0)
 License: LGPL (>=3)
+Archs: x64
 MD5sum: 9c5afdc5cce2181c57d569b4027e4852
 NeedsCompilation: yes
 Title: An R package estimates the correlations of orthologs and
@@ -116760,7 +116825,7 @@ win.binary.ver: bin/windows/contrib/4.6/TEKRABber_1.17.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/TEKRABber_1.18.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/TEKRABber_1.17.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/TEKRABber_1.18.0.tgz
 vignettes: vignettes/TEKRABber/inst/doc/TEKRABber.html
 vignetteTitles: TEKRABber
 hasREADME: FALSE
@@ -116782,7 +116847,6 @@ Imports: graphics, grDevices, stats, utils, tools, S4Vectors,
         MotifDb, BAMMtools, survminer
 Suggests: TENET.AnnotationHub, knitr, rmarkdown, BiocStyle
 License: GPL-2
-Archs: x64
 MD5sum: 85d763cdad1f59b0e9182b946de3b822
 NeedsCompilation: no
 Title: R package for TENET (Tracing regulatory Element Networks using
@@ -116830,7 +116894,7 @@ win.binary.ver: bin/windows/contrib/4.6/TENET_1.6.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/TENET_1.6.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/TENET_1.5.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/TENET_1.6.0.tgz
 vignettes: vignettes/TENET/inst/doc/TENET_vignette.html
 vignetteTitles: Using TENET
 hasREADME: FALSE
@@ -116934,6 +116998,7 @@ Depends: methods, BiocGenerics (>= 0.1.0), IRanges (>= 1.13.5),
         Rsamtools, hwriter
 Imports: S4Vectors, Seqinfo, GenomicRanges, Biobase (>= 2.15.1)
 License: GPL (>= 2)
+Archs: x64
 MD5sum: 4b8e280f8eef5a08e2fc1fbec9c0325a
 NeedsCompilation: no
 Title: Quality control for target capture experiments
@@ -116973,7 +117038,6 @@ Imports: DESeq2, KEGGREST, stats, utils, dplyr, plotly, htmlwidgets,
         biomaRt, methods, tidyr, pathview
 Suggests: apeglm, BiocStyle, knitr, rmarkdown, testthat
 License: GPL-2
-Archs: x64
 MD5sum: 3a59e52d502eece0c37486b9a2bb2594
 NeedsCompilation: no
 Title: Translational Efficiency Regulation Analysis using the PADOG
@@ -117219,6 +117283,7 @@ Suggests: knitr, rmarkdown, BiocStyle, S4Vectors, Seqinfo, meta,
         TxDb.Hsapiens.UCSC.hg38.knownGene, AnnotationDbi, RColorBrewer,
         RUnit, testthat (>= 3.0.0)
 License: Artistic-2.0
+Archs: x64
 MD5sum: b61fea894d3fa68b520f2ece3733b2c2
 NeedsCompilation: no
 Title: TFEA.ChIP, a Tool Kit for Transcription Factor Enrichment
@@ -117264,7 +117329,6 @@ Imports: GenomicRanges, S4Vectors, grDevices, graphics, stats, utils,
         IRanges, methods, ORFik
 Suggests: BiocStyle, knitr, rmarkdown
 License: Artistic-2.0
-Archs: x64
 MD5sum: 8458ca66293d815934e49bd0c5cdb58e
 NeedsCompilation: no
 Title: Transcription Factor High Accumulation Zones
@@ -117853,6 +117917,7 @@ Suggests: BiocStyle, testthat, knitr, markdown, rmarkdown,
         SingleCellSignalR, SingleR, scater, scran, tidyHeatmap, igraph,
         GGally, uwot, celldex, dittoSeq, plotly, rbibutils, prettydoc
 License: GPL-3
+Archs: x64
 MD5sum: deabae6e0d6f429631c03458c4bebd1e
 NeedsCompilation: no
 Title: Brings SingleCellExperiment to the Tidyverse
@@ -117912,7 +117977,6 @@ Imports: SummarizedExperiment, SingleCellExperiment, BiocGenerics,
 Suggests: BiocStyle, testthat, knitr, markdown, scater, igraph,
         cowplot, DropletUtils, tidySummarizedExperiment
 License: GPL (>= 3)
-Archs: x64
 MD5sum: 531c4cf5fa02ec35a2244988ecdd8c77
 NeedsCompilation: no
 Title: SpatialExperiment with tidy principles
@@ -118297,6 +118361,7 @@ Depends: R (>= 2.12.0), data.table, impute, aroma.affymetrix
 Imports: WGCNA, squash, stringr
 Suggests: knitr, aroma.light, affxparser, RUnit, BiocGenerics
 License: Artistic-2.0
+Archs: x64
 MD5sum: 73c0a521f62ceefd3b263c7c79b8b53d
 NeedsCompilation: no
 Title: Transcriptome instability analysis
@@ -118340,7 +118405,6 @@ Depends: R (>= 3.5), ggplot2 (>= 2.2.1), SummarizedExperiment (>=
 Imports: dplyr (>= 0.7.3), tidyr (>= 0.8.0), stats
 Suggests: knitr, rmarkdown, testthat
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 21ee7949423cb9a0272eab140154daea
 NeedsCompilation: no
 Title: Tissue-specific gene enrichment analysis
@@ -118557,6 +118621,7 @@ Imports: stats, methods, SummarizedExperiment, corpcor, doParallel,
         parallel, ggplot2, tidyr, GGally
 Suggests: BiocStyle, knitr, rmarkdown, gplots, matrixStats, Matrix
 License: GPL-2
+Archs: x64
 MD5sum: 8aad75363246dd20b2a8076eff68a678
 NeedsCompilation: no
 Title: Tools for the analysis of heterogeneous tissues
@@ -118602,7 +118667,6 @@ Imports: methods, stats, grDevices, reshape2, Rtsne, umap,
         RColorBrewer, ggplot2, ggrepel, SummarizedExperiment
 Suggests: knitr, rmarkdown, BiocStyle, testthat
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: 2d0b65122fae57319b50ea359a03366d
 NeedsCompilation: no
 Title: Tomo-seq data analysis
@@ -118698,6 +118762,7 @@ Imports: assertthat, caret, ClassifyR, directPA, doParallel, dplyr,
 Suggests: knitr, rmarkdown, BiocStyle, Biobase, curatedOvarianData,
         ggbeeswarm, ggsci, survminer, tidyverse
 License: GPL-3
+Archs: x64
 MD5sum: 6fe4c60bf4412153d5fb546b9440f94d
 NeedsCompilation: no
 Title: TOP Constructs Transferable Model Across Gene Expression
@@ -118748,7 +118813,6 @@ Suggests: limma, edgeR, statmod, DESeq2, ashr, NBPSeq, dplyr, testthat,
         reshape2, tidyr, readr, org.At.tair.db, AnnotationDbi, knitr,
         rmarkdown, BiocStyle
 License: LGPL-2.1 | file LICENSE
-Archs: x64
 MD5sum: e55bd6a64ba8d692af324d8f7df93209
 NeedsCompilation: no
 Title: Top Confident Effect Sizes
@@ -119495,6 +119559,7 @@ Imports: BiocGenerics, caret, chipseq, GenomicAlignments,
 Suggests: BiocStyle, knitr, rmarkdown,
         TxDb.Hsapiens.UCSC.hg19.knownGene, testthat, e1071
 License: GPL-3
+Archs: x64
 MD5sum: 17733753bd6395176881772820d85d50
 NeedsCompilation: no
 Title: An Integrative Tool for ChIP- And RNA-Seq Based Primary
@@ -119554,7 +119619,6 @@ Imports: glmGamPoi, DelayedArray, Matrix, MatrixGenerics,
 LinkingTo: Rcpp
 Suggests: testthat, TENxPBMCData, scran, knitr, rmarkdown, BiocStyle
 License: GPL-3
-Archs: x64
 MD5sum: 644819b83cb9936c9bd2ab5cfa0af614
 NeedsCompilation: yes
 Title: Variance Stabilizing Transformation for Gamma-Poisson Models
@@ -119605,6 +119669,7 @@ LinkingTo: Rcpp (>= 1.0.4.8)
 Suggests: knitr (>= 1.20), rmarkdown (>= 1.10), roxygen2 (>= 6.1.0),
         testthat (>= 2.1.0)
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 6786fb49d6d1fbdfde18d46bf8ac05b2
 NeedsCompilation: yes
 Title: RNA-binding protein motif analysis
@@ -119651,7 +119716,6 @@ Depends: R (>= 2.15.0), methods, limma, anota, DESeq2, edgeR, RankProd,
         topGO, org.Hs.eg.db, GOSemSim, Heatplus, gplots, plotrix,
         Biobase
 License: GPL-3
-Archs: x64
 MD5sum: 084635dff304f3966fde2e508316d8bb
 NeedsCompilation: no
 Title: Comparison between multiple levels of gene expression
@@ -121177,6 +121241,7 @@ Imports: Rcpp (>= 1.0.10), MASS, limma, edgeR, parallel, cqn,
 LinkingTo: Rcpp
 Suggests: tweeDEseqCountData, xtable
 License: GPL (>= 2)
+Archs: x64
 MD5sum: 1ee88e946db91fadb9c3282230ac6388
 NeedsCompilation: yes
 Title: RNA-seq data analysis using the Poisson-Tweedie family of
@@ -121333,7 +121398,6 @@ Suggests: RefManageR, BiocStyle, knitr, sessioninfo, rmarkdown,
         testthat (>= 3.0.0), TxDb.Scerevisiae.UCSC.sacCer3.sgdGene,
         BSgenome.Scerevisiae.UCSC.sacCer3, GenomeInfoDbData
 License: GPL-3
-Archs: x64
 MD5sum: cc407285ada97bdbf3b13bdafaf64d43
 NeedsCompilation: no
 Title: Transcriptome CUTteR
@@ -121374,17 +121438,18 @@ Rfiles: vignettes/txcutr/inst/doc/intro.R
 dependencyCount: 102
 
 Package: txdbmaker
-Version: 1.9.0
+Version: 1.10.2
 Depends: BiocGenerics, S4Vectors (>= 0.47.6), Seqinfo, GenomicRanges
         (>= 1.61.1), GenomicFeatures (>= 1.61.4)
 Imports: methods, utils, stats, tools, httr, rjson, DBI, RSQLite (>=
-        2.0), IRanges, UCSC.utils (>= 1.7.1), GenomeInfoDb,
+        2.0), IRanges, UCSC.utils (>= 1.9.1), GenomeInfoDb,
         AnnotationDbi, Biobase, BiocIO, rtracklayer, biomaRt (>=
         2.59.1)
 Suggests: RMariaDB, ensembldb, GenomeInfoDbData, RUnit, BiocStyle,
         knitr
 License: Artistic-2.0
-MD5sum: 5cd2c8231a561e04d2238faf0eda5d47
+Archs: x64
+MD5sum: 673e05884c826db960fac6653137d02a
 NeedsCompilation: no
 Title: Tools for making TxDb objects from genomic annotations
 Description: A set of tools for making TxDb objects from genomic
@@ -121406,12 +121471,12 @@ URL: https://bioconductor.org/packages/txdbmaker
 VignetteBuilder: knitr
 BugReports: https://github.com/Bioconductor/txdbmaker/issues
 git_url: https://git.bioconductor.org/packages/txdbmaker
-git_branch: devel
-git_last_commit: d57df0d
-git_last_commit_date: 2026-04-28
-Date/Publication: 2026-04-28
-source.ver: src/contrib/txdbmaker_1.9.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/txdbmaker_1.9.0.zip
+git_branch: RELEASE_3_24
+git_last_commit: 9243d29
+git_last_commit_date: 2026-12-22
+Date/Publication: 2026-12-23
+source.ver: src/contrib/txdbmaker_1.10.2.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/txdbmaker_1.10.2.zip
 vignettes: vignettes/txdbmaker/inst/doc/txdbmaker.html
 vignetteTitles: Making TxDb Objects
 hasREADME: FALSE
@@ -121445,7 +121510,6 @@ Suggests: knitr, rmarkdown, testthat, tximportData (>= 1.41.1),
         org.Dm.eg.db, DESeq2, edgeR (>= 4.9.2), limma, devtools,
         macrophage
 License: GPL-2
-Archs: x64
 MD5sum: 0e4d48d20fa14f486de488104d62a843
 NeedsCompilation: no
 Title: Transcript Quantification Import with Automatic Metadata
@@ -122075,6 +122139,7 @@ Imports: HMM, utils, VariantAnnotation, GenomicRanges, S4Vectors,
 Suggests: knitr, testthat (>= 2.1.0), BiocStyle, rmarkdown, markdown,
         karyoploteR, regioneR, dplyr, BiocManager
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 242ea4940f40bc38c23212b9cd3632d2
 NeedsCompilation: no
 Title: Detecting Uniparental Disomy through NGS trio data
@@ -122129,7 +122194,6 @@ Imports: igraph, Matrix, RANN, RSpectra, VGAM, gplots, parallel, plyr,
         grDevices, graphics, stats, utils
 Suggests: knitr, RUnit, testthat, ggplot2
 License: Artistic-2.0
-Archs: x64
 MD5sum: 897e8aeed5188548eed36c866fa6d895
 NeedsCompilation: no
 Title: uSORT: A self-refining ordering pipeline for gene selection
@@ -122548,11 +122612,11 @@ git_last_commit: 9717639
 git_last_commit_date: 2026-11-23
 Date/Publication: 2026-11-23
 source.ver: src/contrib/VariantFiltering_1.50.0.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/VariantFiltering_1.49.1.zip
+win.binary.ver: bin/windows/contrib/4.6/VariantFiltering_1.50.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/VariantFiltering_1.50.0.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/VariantFiltering_1.49.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/VariantFiltering_1.50.0.tgz
 vignettes:
         vignettes/VariantFiltering/inst/doc/usingVariantFiltering.pdf
 vignetteTitles: VariantFiltering: filter coding and non-coding genetic
@@ -122612,6 +122676,7 @@ Imports: IRanges, GenomicRanges, S4Vectors, parallel, matrixStats,
         graphics, methods
 Suggests: knitr, rmarkdown
 License: GPL (>= 2.0)
+Archs: x64
 MD5sum: 319ea73465042abd5e07253e870e4fee
 NeedsCompilation: no
 Title: Quantification and Visualization of Variations of Splicing in
@@ -122658,7 +122723,6 @@ Version: 1.82.0
 Depends: R (>= 2.10)
 Suggests: Biobase (>= 2.5.5), statmod
 License: GPL (>= 2)
-Archs: x64
 MD5sum: c635df32b2d5ad4005543efe55a92878
 NeedsCompilation: no
 Title: Variational Bayesian Multinomial Probit Regression
@@ -122844,6 +122908,7 @@ Suggests: BiocStyle, testthat, knitr, rmarkdown, pkgdown, scran,
         scater, scRNAseq, Rtsne, graphics, grDevices, ggplot2, cowplot,
         GGally, patchwork, metR
 License: MIT + file LICENSE
+Archs: x64
 MD5sum: 26104c8f7b1495b360f1b3ff827ae5fa
 NeedsCompilation: no
 Title: Toolkit for Single-Cell Velocity
@@ -122946,7 +123011,6 @@ Imports: dplyr, DT, ggplot2, grid, gridExtra, magrittr, methods,
 Suggests: knitr, rmarkdown, testthat (>= 3.0.0), markdown,
         RColorBrewer, rstudioapi
 License: GPL-2
-Archs: x64
 MD5sum: e0262b8e3a97a6660fa8bd9f0d02d5a1
 NeedsCompilation: no
 Title: Comprehensive Visualization and Analysis of Multi-Set
@@ -123695,6 +123759,7 @@ Depends: R (>= 3.0.0), graph, GenomicRanges, gwascat, doParallel,
         foreach
 Suggests: MotifDb, VariantAnnotation, Rgraphviz
 License: Artistic-2.0
+Archs: x64
 MD5sum: a40d196927835815a9dc4145c551ed48
 NeedsCompilation: no
 Title: variant-transcription factor-phenotype networks
@@ -123731,7 +123796,6 @@ Imports: wordcloud, csaw, gplots, stats, utils, caTools, graphics,
         DESeq2, Biobase, SummarizedExperiment
 Suggests: vulcandata
 License: LGPL-3
-Archs: x64
 MD5sum: fecb291ff9ccabaaba7c3f93b6edeb84
 NeedsCompilation: no
 Title: VirtUaL ChIP-Seq data Analysis using Networks
@@ -123975,6 +124039,7 @@ Version: 1.80.0
 Depends: R (>= 2.5.0), digest, tools, utils, codetools
 Suggests: codetools
 License: GPL-2
+Archs: x64
 MD5sum: f4c00f1665e521a1a115557f7c2ea4f0
 NeedsCompilation: no
 Title: Tools and extensions for processing Sweave documents
@@ -124010,7 +124075,6 @@ Depends: R (>= 1.8.0), Biobase, affy, multtest, annaffy, vsn, gcrma,
         qvalue
 Imports: multtest, qvalue, stats, utils, BiocManager
 License: GPL (>= 2)
-Archs: x64
 MD5sum: 74494e4a57a505d138f14bcd29ca1131
 NeedsCompilation: no
 Title: Bioconductor Web Interface
@@ -124112,6 +124176,7 @@ Version: 1.92.0
 Depends: R (>= 2.4.0), methods, utils, tcltk
 Suggests: Biobase
 License: LGPL
+Archs: x64
 MD5sum: a370a86c8c714c029f91160975c889c6
 NeedsCompilation: no
 Title: Creates an interactive tcltk widget
@@ -124201,7 +124266,6 @@ Suggests: BiocStyle, ggplot2 (>= 3.4.0), patchwork, testthat (>=
         3.1.5), knitr, rmarkdown, BiocCheck, rtracklayer, txdbmaker,
         MSA2dist
 License: Artistic-2.0
-Archs: x64
 MD5sum: 6600788810443305710874cf69130bcc
 NeedsCompilation: no
 Title: Within-Host Pathogen Variant QC, Diversity, and Bottleneck
@@ -124413,6 +124477,7 @@ Depends: R (>= 3.5.0)
 Imports: limma, matrixStats, locfit, stats, graphics
 Suggests: knitr, rmarkdown, metagenomeSeq, DESeq2, edgeR
 License: Artistic-2.0
+Archs: x64
 MD5sum: 3bf91ca6160c8940499c486bb8cb5e01
 NeedsCompilation: no
 Title: Wrench normalization for sparse count data
@@ -124457,7 +124522,6 @@ Imports: magrittr (>= 2.0) , ggplot2 (>= 3.5.1), umap (>= 0.2.10),
 LinkingTo: Rcpp, RcppArmadillo
 Suggests: knitr, BiocStyle, class, testthat (>= 3.0.0)
 License: MIT + file LICENSE
-Archs: x64
 MD5sum: d790f75f506f029c9f271feb3602f37b
 NeedsCompilation: yes
 Title: Weighted Sliced Inverse Regression (wSIR) for supervised
@@ -124562,6 +124626,7 @@ Imports: SummarizedExperiment, SingleCellExperiment, Rfast, singscore,
 Suggests: testthat, knitr, rmarkdown, ggplot2, randomForest, tidyr,
         EnhancedVolcano, BiocStyle
 License: GPL (>= 3)
+Archs: x64
 MD5sum: 99b73f0f7a397526249ed69680181c01
 NeedsCompilation: no
 Title: A Tool for Generic Cell Type Enrichment Analysis
@@ -124619,7 +124684,6 @@ Suggests: BiocStyle, caTools, knitr (>= 1.1.0), faahKO, ncdf4, testthat
         1.11.2), lcmsPlot
 Enhances: Rgraphviz, rgl
 License: GPL (>= 2) + file LICENSE
-Archs: x64
 MD5sum: f82097b94892b79a098fda6aa583f55c
 NeedsCompilation: yes
 Title: LC-MS and GC-MS Data Analysis
@@ -125215,6 +125279,7 @@ Imports: stats, tools, jsonlite, BiocGenerics (>= 0.59.12), S4Vectors,
 Suggests: paws.storage, HDF5Array, testthat, anndataR, knitr,
         rmarkdown, BiocStyle
 License: Artistic-2.0
+Archs: x64
 MD5sum: 94bb8d704fc5340ea1b8a7f1258e8bbe
 NeedsCompilation: no
 Title: Bring Zarr datasets in R as DelayedArray objects
@@ -125379,7 +125444,6 @@ Depends: R (>= 3.4.0)
 Imports: checkmate, dplyr, ggplot2, tidyr, SummarizedExperiment
 Suggests: knitr, limma, edgeR, GEOquery, stringr, printr, rmarkdown
 License: GPL-3 | file LICENSE
-Archs: x64
 MD5sum: 6fbc626dff8c48c97d9dfdfddf94ee0a
 NeedsCompilation: no
 Title: A suite of functions to facilitate zFPKM transformations
@@ -125993,6 +126057,7 @@ Depends: R (>= 3.3.0), BSgenome.Scerevisiae.UCSC.sacCer3, Biostrings,
         org.Sc.sgd.db, seqLogo
 Suggests: knitr, rmarkdown, BiocStyle
 License: Artistic-2.0
+Archs: x64
 NeedsCompilation: R 4.6.2; ; 2026-11-25 06:07:01 UTC; windows
 Built: no
 Title: Finding Candidate Binding Sites for Known Transcription Factors
@@ -126036,7 +126101,6 @@ Imports: Biobase, S4Vectors, rjson, readxl, EnvStats, dplyr, reshape2,
         pheatmap, BiocStyle, networkD3
 Suggests: rmarkdown, knitr
 License: MIT
-Archs: x64
 NeedsCompilation: R 4.6.2; ; 2026-11-25 06:21:40 UTC; windows
 Built: no
 Title: GeoMx Digital Spatial Profiler (DSP) data analysis workflows
@@ -126072,6 +126136,7 @@ Imports: abdiv, CSOA, decoupleR, dplyr, escape, fabR, ggplot2, ggrepel,
 Suggests: AUCell, BiocStyle, knitr, qs2, ranger, rmarkdown, rpart,
         scater, scRNAseq, scuttle, Seurat, testthat (>= 3.0.0), UCell
 License: MIT + file LICENSE
+Archs: x64
 NeedsCompilation: R 4.6.2; ; 2026-11-25 05:54:15 UTC; windows
 Built: no
 Title: Tools for benchmarking single-cell gene set analysis methods
@@ -126107,7 +126172,6 @@ Version: 1.38.0
 Depends: R (>= 3.3.0), flowCore, flowStats, flowWorkspace, ggcyto
 Suggests: knitr, rmarkdown, BiocStyle
 License: Artistic-2.0
-Archs: x64
 NeedsCompilation: R 4.6.2; ; 2026-11-25 06:05:07 UTC; windows
 Built: no
 Title: Using Bioconductor with High Throughput Assays
@@ -126142,6 +126206,7 @@ Depends: R (>= 3.3.0), gwascat, GenomeInfoDb, GenomicRanges,
         rtracklayer, Homo.sapiens, BiocGenerics
 Suggests: knitr, rmarkdown, BiocStyle
 License: Artistic-2.0
+Archs: x64
 NeedsCompilation: R 4.6.2; ; 2026-11-25 06:11:07 UTC; windows
 Built: no
 Title: Changing genomic coordinate systems with rtracklayer::liftOver
@@ -126183,7 +126248,6 @@ Suggests: knitr, rmarkdown, testthat,
         GenomicFeatures, GenomicInteractions, gamlss, gamlss.tr,
         BiocStyle, rtracklayer
 License: MIT + file LICENSE
-Archs: x64
 NeedsCompilation: R 4.6.2; ; 2026-11-25 05:39:51 UTC; windows
 Built: no
 Title: Base Classes for Storing Genomic Link Data
@@ -126315,57 +126379,6 @@ hasNEWS: FALSE
 hasINSTALL: FALSE
 hasLICENSE: FALSE
 dependencyCount: 238
-
-Package: MsExperimentStash
-Version: 1.0.0
-Depends: R (>= 4.5.0), MsStash
-Imports: methods, alabaster.base, MsExperiment, S4Vectors, Spectra,
-        MsCoreUtils, ProtGenerics, jsonlite
-Suggests: BiocStyle, testthat, pkgload, callr, fs, alabaster.matrix,
-        alabaster.se, SummarizedExperiment, SpectraStash, MsDataHub,
-        QFeatures, mzR, knitr, MsBackendMetaboLights,
-        MsBackendMetabolomicsWorkbench
-License: GPL-3
-NeedsCompilation: R 4.6.2; ; 2026-11-25 11:40:14 UTC; windows
-Built: no
-Title: Save and restore MsExperiment objects in interoperable file
-        formats
-Description: The serialization mechanism of R allows to save and load R
-        data objects in a binary format, that can however not be read
-        by other programming languages or software. The
-        MsExperimentStash package implements the serialization methods
-        from the MsStash package for MsExperiment objects. Data can be
-        stashed in a variety of file formats and types, including HDF5
-        and JSON-based formats defined by the Bioconductor *alabaster*
-        package. The package provides also functionality to read a full
-        MS experiment, including MS data and experimental metadata
-        information, from the MetaboLights repository.
-biocViews: Infrastructure, MassSpectrometry, Metabolomics, DataImport,
-        Proteomics
-Author: Johannes Rainer [aut, cre] (ORCID:
-        <https://orcid.org/0000-0002-6977-7147>), Philippine Louail
-        [aut] (ORCID: <https://orcid.org/0009-0007-5429-6846>), Laurent
-        Gatto [ctb] (ORCID: <https://orcid.org/0000-0002-1520-2268>),
-        Gabriele Tomè [aut] (ORCID:
-        <https://orcid.org/0000-0002-3976-6068>, fnd:
-        MetaRbolomics4Galaxy project (CUP: D53C25001030003) co-funded
-        by the Autonomous Province of Bolzano under the Joint Projects
-        South Tyrol–Germany 2025 program.)
-Maintainer: Johannes Rainer <Johannes.Rainer@eurac.edu>
-URL: https://github.com/RforMassSpectrometry/MsExperimentStash
-VignetteBuilder: knitr
-BugReports:
-        https://github.com/RforMassSpectrometry/MsExperimentStash/issues
-Date/Publication: 2026-11-23 23:28:09 UTC
-win.binary.ver: bin/windows/contrib/4.6/MsExperimentStash_1.0.0.zip
-mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/MsExperimentStash_1.0.0.tgz
-mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/MsExperimentStash_1.0.0.tgz
-hasREADME: FALSE
-hasNEWS: FALSE
-hasINSTALL: FALSE
-hasLICENSE: FALSE
 
 Package: pathMED
 Version: 1.6.0
