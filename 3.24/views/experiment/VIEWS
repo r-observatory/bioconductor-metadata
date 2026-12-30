@@ -2805,7 +2805,7 @@ Rfiles: vignettes/curatedCRCData/inst/doc/curatedCRCData_vignette.R
 dependencyCount: 50
 
 Package: curatedMetagenomicData
-Version: 3.22.0
+Version: 3.22.1
 Depends: R (>= 4.1.0), SummarizedExperiment, TreeSummarizedExperiment
 Imports: AnnotationHub, ExperimentHub, Matrix, S4Vectors, dplyr,
         magrittr, methods, mia, purrr, rlang, stringr, tibble, tidyr,
@@ -2813,7 +2813,7 @@ Imports: AnnotationHub, ExperimentHub, Matrix, S4Vectors, dplyr,
 Suggests: BiocStyle, DT, knitr, readr, rmarkdown, scater, testthat,
         utils, uwot, vegan, lefser
 License: Artistic-2.0
-MD5sum: 7dda5af17001186d992e3d906689561c
+MD5sum: caf967822a78a26c2f3fb4251efad2be
 NeedsCompilation: no
 Title: Curated Metagenomic Data of the Human Microbiome
 Description: The curatedMetagenomicData package provides standardized,
@@ -2843,10 +2843,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/waldronlab/curatedMetagenomicData/issues
 git_url: https://git.bioconductor.org/packages/curatedMetagenomicData
 git_branch: RELEASE_3_24
-git_last_commit: a717e2c
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-25
-source.ver: src/contrib/curatedMetagenomicData_3.22.0.tar.gz
+git_last_commit: 01bce39
+git_last_commit_date: 2026-12-24
+Date/Publication: 2026-12-29
+source.ver: src/contrib/curatedMetagenomicData_3.22.1.tar.gz
 vignettes:
         vignettes/curatedMetagenomicData/inst/doc/curatedMetagenomicData.html
 vignetteTitles: curatedMetagenomicData

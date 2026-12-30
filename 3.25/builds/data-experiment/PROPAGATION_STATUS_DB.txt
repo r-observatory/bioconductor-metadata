@@ -120,7 +120,7 @@ gaschYHS#source#propagate: UNNEEDED, same version is already published
 gcspikelite#source#propagate: UNNEEDED, same version is already published
 gDNAinRNAseqData#source#propagate: UNNEEDED, same version is already published
 gDRtestData#source#propagate: UNNEEDED, same version is already published
-geneLenDataBase#source#propagate: NO, package depends on 'txdbmaker' which is not available
+geneLenDataBase#source#propagate: YES
 genomationData#source#propagate: UNNEEDED, same version is already published
 GenomicDistributionsData#source#propagate: UNNEEDED, same version is already published
 GIGSEAdata#source#propagate: UNNEEDED, same version is already published
@@ -148,6 +148,7 @@ HarmanData#source#propagate: UNNEEDED, same version is already published
 HarmonizedTCGAData#source#propagate: UNNEEDED, same version is already published
 HCAData#source#propagate: UNNEEDED, same version is already published
 HCATonsilData#source#propagate: UNNEEDED, same version is already published
+HD2013SGI#source#propagate: UNNEEDED, same version is already published
 HDCytoData#source#propagate: NO, package depends on 'flowCore' which is not available
 healthyFlowData#source#propagate: NO, package depends on 'flowCore' which is not available
 HEEBOdata#source#propagate: UNNEEDED, same version is already published
@@ -172,6 +173,7 @@ HuMMANet#source#propagate: UNNEEDED, same version is already published
 IHWpaper#source#propagate: UNNEEDED, same version is already published
 Illumina450ProbeVariants.db#source#propagate: UNNEEDED, same version is already published
 IlluminaDataTestFiles#source#propagate: UNNEEDED, same version is already published
+imcdatasets#source#propagate: NO, package depends on 'cytomapper' which is not available
 ITALICSData#source#propagate: UNNEEDED, same version is already published
 Iyer517#source#propagate: UNNEEDED, same version is already published
 JASPAR2014#source#propagate: UNNEEDED, same version is already published
@@ -205,7 +207,7 @@ MetaGxOvarian#source#propagate: UNNEEDED, same version is already published
 MetaGxPancreas#source#propagate: UNNEEDED, same version is already published
 metaMSdata#source#propagate: UNNEEDED, same version is already published
 MetaScope#source#propagate: UNNEEDED, same version is already published
-methylclockData#source#propagate: YES
+methylclockData#source#propagate: UNNEEDED, same version is already published
 MethylSeqData#source#propagate: UNNEEDED, same version is already published
 microbiomeDataSets#source#propagate: UNNEEDED, same version is already published
 microRNAome#source#propagate: UNNEEDED, same version is already published
@@ -264,7 +266,6 @@ prostateCancerGrasso#source#propagate: UNNEEDED, same version is already publish
 prostateCancerStockholm#source#propagate: UNNEEDED, same version is already published
 prostateCancerTaylor#source#propagate: UNNEEDED, same version is already published
 prostateCancerVarambally#source#propagate: UNNEEDED, same version is already published
-ProteinGymR#source#propagate: UNNEEDED, same version is already published
 PscanRBackgrounds#source#propagate: UNNEEDED, same version is already published
 ptairData#source#propagate: UNNEEDED, same version is already published
 PtH2O2lipids#source#propagate: NO, package depends on 'xcms' which is not available
@@ -280,7 +281,7 @@ rcellminerData#source#propagate: UNNEEDED, same version is already published
 ReactomeGSA.data#source#propagate: UNNEEDED, same version is already published
 rheumaticConditionWOLLBOLD#source#propagate: UNNEEDED, same version is already published
 RITANdata#source#propagate: UNNEEDED, same version is already published
-RNAmodR.Data#source#propagate: YES
+RNAmodR.Data#source#propagate: UNNEEDED, same version is already published
 RNAseqData.HNRNPC.bam.chr14#source#propagate: UNNEEDED, same version is already published
 RnaSeqSampleSizeData#source#propagate: UNNEEDED, same version is already published
 RnBeads.hg19#source#propagate: UNNEEDED, same version is already published
@@ -297,7 +298,7 @@ scanMiRData#source#propagate: UNNEEDED, same version is already published
 scATAC.Explorer#source#propagate: UNNEEDED, same version is already published
 SCLCBam#source#propagate: UNNEEDED, same version is already published
 scpdata#source#propagate: UNNEEDED, same version is already published
-scRNAseq#source#propagate: YES
+scRNAseq#source#propagate: UNNEEDED, same version is already published
 scTHI.data#source#propagate: UNNEEDED, same version is already published
 seq2pathway.data#source#propagate: UNNEEDED, same version is already published
 seqc#source#propagate: UNNEEDED, same version is already published

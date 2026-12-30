@@ -813,7 +813,7 @@ BufferedMatrixMethods#nebbiolo2#buildsrc: OK
 BufferedMatrixMethods#nebbiolo2#checksrc: OK
 bugsigdbr#nebbiolo2#install: OK
 bugsigdbr#nebbiolo2#buildsrc: OK
-bugsigdbr#nebbiolo2#checksrc: ERROR
+bugsigdbr#nebbiolo2#checksrc: OK
 BulkSignalR#nebbiolo2#install: OK
 BulkSignalR#nebbiolo2#buildsrc: OK
 BulkSignalR#nebbiolo2#checksrc: OK
@@ -822,7 +822,7 @@ BUMHMM#nebbiolo2#buildsrc: OK
 BUMHMM#nebbiolo2#checksrc: OK
 bumphunter#nebbiolo2#install: OK
 bumphunter#nebbiolo2#buildsrc: OK
-bumphunter#nebbiolo2#checksrc: OK
+bumphunter#nebbiolo2#checksrc: ERROR
 BumpyMatrix#nebbiolo2#install: OK
 BumpyMatrix#nebbiolo2#buildsrc: OK
 BumpyMatrix#nebbiolo2#checksrc: OK
@@ -1518,7 +1518,7 @@ crumblr#nebbiolo2#buildsrc: OK
 crumblr#nebbiolo2#checksrc: OK
 crupR#nebbiolo2#install: OK
 crupR#nebbiolo2#buildsrc: OK
-crupR#nebbiolo2#checksrc: ERROR
+crupR#nebbiolo2#checksrc: OK
 CSAR#nebbiolo2#install: OK
 CSAR#nebbiolo2#buildsrc: OK
 CSAR#nebbiolo2#checksrc: ERROR
@@ -2213,8 +2213,8 @@ epivizrData#nebbiolo2#install: OK
 epivizrData#nebbiolo2#buildsrc: OK
 epivizrData#nebbiolo2#checksrc: OK
 epivizrServer#nebbiolo2#install: OK
-epivizrServer#nebbiolo2#buildsrc: ERROR
-epivizrServer#nebbiolo2#checksrc: skipped
+epivizrServer#nebbiolo2#buildsrc: OK
+epivizrServer#nebbiolo2#checksrc: WARNINGS
 epivizrStandalone#nebbiolo2#install: OK
 epivizrStandalone#nebbiolo2#buildsrc: OK
 epivizrStandalone#nebbiolo2#checksrc: WARNINGS
@@ -3302,8 +3302,8 @@ IFAA#nebbiolo2#install: OK
 IFAA#nebbiolo2#buildsrc: OK
 IFAA#nebbiolo2#checksrc: OK
 igblastr#nebbiolo2#install: OK
-igblastr#nebbiolo2#buildsrc: OK
-igblastr#nebbiolo2#checksrc: OK
+igblastr#nebbiolo2#buildsrc: ERROR
+igblastr#nebbiolo2#checksrc: skipped
 iGC#nebbiolo2#install: OK
 iGC#nebbiolo2#buildsrc: OK
 iGC#nebbiolo2#checksrc: OK
@@ -3330,7 +3330,7 @@ ImageArray#nebbiolo2#buildsrc: ERROR
 ImageArray#nebbiolo2#checksrc: skipped
 imageFeatureTCGA#nebbiolo2#install: OK
 imageFeatureTCGA#nebbiolo2#buildsrc: OK
-imageFeatureTCGA#nebbiolo2#checksrc: ERROR
+imageFeatureTCGA#nebbiolo2#checksrc: OK
 imageTCGA#nebbiolo2#install: OK
 imageTCGA#nebbiolo2#buildsrc: OK
 imageTCGA#nebbiolo2#checksrc: OK
@@ -4179,7 +4179,7 @@ MiPP#nebbiolo2#buildsrc: OK
 MiPP#nebbiolo2#checksrc: OK
 miQC#nebbiolo2#install: OK
 miQC#nebbiolo2#buildsrc: OK
-miQC#nebbiolo2#checksrc: ERROR
+miQC#nebbiolo2#checksrc: OK
 MIRA#nebbiolo2#install: OK
 MIRA#nebbiolo2#buildsrc: OK
 MIRA#nebbiolo2#checksrc: OK
@@ -4299,7 +4299,7 @@ monocle#nebbiolo2#buildsrc: OK
 monocle#nebbiolo2#checksrc: OK
 Moonlight2R#nebbiolo2#install: OK
 Moonlight2R#nebbiolo2#buildsrc: OK
-Moonlight2R#nebbiolo2#checksrc: OK
+Moonlight2R#nebbiolo2#checksrc: ERROR
 MoonlightR#nebbiolo2#install: ERROR
 MoonlightR#nebbiolo2#buildsrc: ERROR
 MoonlightR#nebbiolo2#checksrc: skipped
@@ -4374,10 +4374,10 @@ MsBackendMassIVE#nebbiolo2#buildsrc: OK
 MsBackendMassIVE#nebbiolo2#checksrc: ERROR
 MsBackendMetaboLights#nebbiolo2#install: OK
 MsBackendMetaboLights#nebbiolo2#buildsrc: OK
-MsBackendMetaboLights#nebbiolo2#checksrc: ERROR
+MsBackendMetaboLights#nebbiolo2#checksrc: OK
 MsBackendMetabolomicsWorkbench#nebbiolo2#install: OK
 MsBackendMetabolomicsWorkbench#nebbiolo2#buildsrc: OK
-MsBackendMetabolomicsWorkbench#nebbiolo2#checksrc: ERROR
+MsBackendMetabolomicsWorkbench#nebbiolo2#checksrc: OK
 MsBackendMgf#nebbiolo2#install: OK
 MsBackendMgf#nebbiolo2#buildsrc: OK
 MsBackendMgf#nebbiolo2#checksrc: OK
@@ -4404,7 +4404,7 @@ MsExperiment#nebbiolo2#buildsrc: OK
 MsExperiment#nebbiolo2#checksrc: OK
 MsExperimentStash#nebbiolo2#install: OK
 MsExperimentStash#nebbiolo2#buildsrc: OK
-MsExperimentStash#nebbiolo2#checksrc: OK
+MsExperimentStash#nebbiolo2#checksrc: ERROR
 MsFeatures#nebbiolo2#install: OK
 MsFeatures#nebbiolo2#buildsrc: OK
 MsFeatures#nebbiolo2#checksrc: OK
@@ -5442,7 +5442,7 @@ R4RNA#nebbiolo2#buildsrc: OK
 R4RNA#nebbiolo2#checksrc: OK
 RadioGx#nebbiolo2#install: OK
 RadioGx#nebbiolo2#buildsrc: OK
-RadioGx#nebbiolo2#checksrc: ERROR
+RadioGx#nebbiolo2#checksrc: OK
 raer#nebbiolo2#install: OK
 raer#nebbiolo2#buildsrc: OK
 raer#nebbiolo2#checksrc: OK
@@ -5677,9 +5677,9 @@ ReUseData#nebbiolo2#checksrc: skipped
 rexposome#nebbiolo2#install: OK
 rexposome#nebbiolo2#buildsrc: OK
 rexposome#nebbiolo2#checksrc: WARNINGS
-rfaRm#nebbiolo2#install: ERROR
-rfaRm#nebbiolo2#buildsrc: ERROR
-rfaRm#nebbiolo2#checksrc: skipped
+rfaRm#nebbiolo2#install: OK
+rfaRm#nebbiolo2#buildsrc: OK
+rfaRm#nebbiolo2#checksrc: WARNINGS
 Rfastp#nebbiolo2#install: OK
 Rfastp#nebbiolo2#buildsrc: OK
 Rfastp#nebbiolo2#checksrc: WARNINGS
@@ -6257,8 +6257,8 @@ scRepertoire#nebbiolo2#install: OK
 scRepertoire#nebbiolo2#buildsrc: OK
 scRepertoire#nebbiolo2#checksrc: OK
 scRNAseqApp#nebbiolo2#install: OK
-scRNAseqApp#nebbiolo2#buildsrc: ERROR
-scRNAseqApp#nebbiolo2#checksrc: skipped
+scRNAseqApp#nebbiolo2#buildsrc: OK
+scRNAseqApp#nebbiolo2#checksrc: OK
 scruff#nebbiolo2#install: OK
 scruff#nebbiolo2#buildsrc: OK
 scruff#nebbiolo2#checksrc: OK
@@ -6279,7 +6279,7 @@ scTHI#nebbiolo2#buildsrc: OK
 scTHI#nebbiolo2#checksrc: OK
 scToppR#nebbiolo2#install: OK
 scToppR#nebbiolo2#buildsrc: OK
-scToppR#nebbiolo2#checksrc: ERROR
+scToppR#nebbiolo2#checksrc: WARNINGS
 scTreeViz#nebbiolo2#install: OK
 scTreeViz#nebbiolo2#buildsrc: OK
 scTreeViz#nebbiolo2#checksrc: WARNINGS
@@ -6414,7 +6414,7 @@ ShortRead#nebbiolo2#buildsrc: OK
 ShortRead#nebbiolo2#checksrc: WARNINGS
 SIAMCAT#nebbiolo2#install: OK
 SIAMCAT#nebbiolo2#buildsrc: OK
-SIAMCAT#nebbiolo2#checksrc: ERROR
+SIAMCAT#nebbiolo2#checksrc: OK
 SICtools#nebbiolo2#install: OK
 SICtools#nebbiolo2#buildsrc: OK
 SICtools#nebbiolo2#checksrc: WARNINGS
@@ -6698,8 +6698,8 @@ SpectraStash#nebbiolo2#install: OK
 SpectraStash#nebbiolo2#buildsrc: OK
 SpectraStash#nebbiolo2#checksrc: OK
 SpectriPy#nebbiolo2#install: OK
-SpectriPy#nebbiolo2#buildsrc: OK
-SpectriPy#nebbiolo2#checksrc: OK
+SpectriPy#nebbiolo2#buildsrc: ERROR
+SpectriPy#nebbiolo2#checksrc: skipped
 SPEM#nebbiolo2#install: OK
 SPEM#nebbiolo2#buildsrc: OK
 SPEM#nebbiolo2#checksrc: OK
@@ -6852,7 +6852,7 @@ stJoincount#nebbiolo2#buildsrc: ERROR
 stJoincount#nebbiolo2#checksrc: skipped
 stPipe#nebbiolo2#install: OK
 stPipe#nebbiolo2#buildsrc: OK
-stPipe#nebbiolo2#checksrc: ERROR
+stPipe#nebbiolo2#checksrc: OK
 strainspy#nebbiolo2#install: OK
 strainspy#nebbiolo2#buildsrc: OK
 strainspy#nebbiolo2#checksrc: OK
@@ -7095,7 +7095,7 @@ tidySpatialExperiment#nebbiolo2#buildsrc: ERROR
 tidySpatialExperiment#nebbiolo2#checksrc: skipped
 tidySummarizedExperiment#nebbiolo2#install: OK
 tidySummarizedExperiment#nebbiolo2#buildsrc: OK
-tidySummarizedExperiment#nebbiolo2#checksrc: ERROR
+tidySummarizedExperiment#nebbiolo2#checksrc: OK
 tidytof#nebbiolo2#install: OK
 tidytof#nebbiolo2#buildsrc: ERROR
 tidytof#nebbiolo2#checksrc: skipped
@@ -7430,8 +7430,8 @@ Voyager#nebbiolo2#install: OK
 Voyager#nebbiolo2#buildsrc: OK
 Voyager#nebbiolo2#checksrc: ERROR
 VplotR#nebbiolo2#install: OK
-VplotR#nebbiolo2#buildsrc: OK
-VplotR#nebbiolo2#checksrc: OK
+VplotR#nebbiolo2#buildsrc: ERROR
+VplotR#nebbiolo2#checksrc: skipped
 vsclust#nebbiolo2#install: OK
 vsclust#nebbiolo2#buildsrc: OK
 vsclust#nebbiolo2#checksrc: WARNINGS

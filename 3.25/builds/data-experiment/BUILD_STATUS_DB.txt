@@ -509,8 +509,8 @@ HCATonsilData#nebbiolo1#install: OK
 HCATonsilData#nebbiolo1#buildsrc: OK
 HCATonsilData#nebbiolo1#checksrc: OK
 HD2013SGI#nebbiolo1#install: OK
-HD2013SGI#nebbiolo1#buildsrc: ERROR
-HD2013SGI#nebbiolo1#checksrc: skipped
+HD2013SGI#nebbiolo1#buildsrc: OK
+HD2013SGI#nebbiolo1#checksrc: WARNINGS
 HDCytoData#nebbiolo1#install: OK
 HDCytoData#nebbiolo1#buildsrc: OK
 HDCytoData#nebbiolo1#checksrc: OK
@@ -597,7 +597,7 @@ IlluminaDataTestFiles#nebbiolo1#buildsrc: OK
 IlluminaDataTestFiles#nebbiolo1#checksrc: OK
 imcdatasets#nebbiolo1#install: OK
 imcdatasets#nebbiolo1#buildsrc: OK
-imcdatasets#nebbiolo1#checksrc: TIMEOUT
+imcdatasets#nebbiolo1#checksrc: OK
 ITALICSData#nebbiolo1#install: OK
 ITALICSData#nebbiolo1#buildsrc: OK
 ITALICSData#nebbiolo1#checksrc: WARNINGS
@@ -713,8 +713,8 @@ MethylSeqData#nebbiolo1#install: OK
 MethylSeqData#nebbiolo1#buildsrc: OK
 MethylSeqData#nebbiolo1#checksrc: OK
 MicrobiomeBenchmarkData#nebbiolo1#install: OK
-MicrobiomeBenchmarkData#nebbiolo1#buildsrc: OK
-MicrobiomeBenchmarkData#nebbiolo1#checksrc: ERROR
+MicrobiomeBenchmarkData#nebbiolo1#buildsrc: ERROR
+MicrobiomeBenchmarkData#nebbiolo1#checksrc: skipped
 microbiomeDataSets#nebbiolo1#install: OK
 microbiomeDataSets#nebbiolo1#buildsrc: OK
 microbiomeDataSets#nebbiolo1#checksrc: OK
@@ -899,8 +899,8 @@ prostateCancerVarambally#nebbiolo1#install: OK
 prostateCancerVarambally#nebbiolo1#buildsrc: OK
 prostateCancerVarambally#nebbiolo1#checksrc: WARNINGS
 ProteinGymR#nebbiolo1#install: OK
-ProteinGymR#nebbiolo1#buildsrc: OK
-ProteinGymR#nebbiolo1#checksrc: OK
+ProteinGymR#nebbiolo1#buildsrc: ERROR
+ProteinGymR#nebbiolo1#checksrc: skipped
 PscanRBackgrounds#nebbiolo1#install: OK
 PscanRBackgrounds#nebbiolo1#buildsrc: OK
 PscanRBackgrounds#nebbiolo1#checksrc: OK
