@@ -1372,9 +1372,9 @@ BadRegionFinder#nebbiolo1#install: OK
 BadRegionFinder#nebbiolo1#buildsrc: OK
 BadRegionFinder#nebbiolo1#checksrc: ERROR
 BadRegionFinder#kjohnson3#install: OK
-BadRegionFinder#kjohnson3#buildsrc: OK
-BadRegionFinder#kjohnson3#checksrc: ERROR
-BadRegionFinder#kjohnson3#buildbin: OK
+BadRegionFinder#kjohnson3#buildsrc: ERROR
+BadRegionFinder#kjohnson3#checksrc: skipped
+BadRegionFinder#kjohnson3#buildbin: skipped
 BadRegionFinder#kunpeng2#install: OK
 BadRegionFinder#kunpeng2#buildsrc: OK
 BadRegionFinder#kunpeng2#checksrc: ERROR
@@ -1440,7 +1440,7 @@ BANDITS#kunpeng2#buildsrc: OK
 BANDITS#kunpeng2#checksrc: OK
 bandle#nebbiolo1#install: OK
 bandle#nebbiolo1#buildsrc: OK
-bandle#nebbiolo1#checksrc: ERROR
+bandle#nebbiolo1#checksrc: OK
 bandle#kjohnson3#install: ERROR
 bandle#kjohnson3#buildsrc: ERROR
 bandle#kjohnson3#checksrc: skipped
@@ -1449,8 +1449,8 @@ bandle#kunpeng2#install: OK
 bandle#kunpeng2#buildsrc: OK
 bandle#kunpeng2#checksrc: OK
 Banksy#nebbiolo1#install: OK
-Banksy#nebbiolo1#buildsrc: OK
-Banksy#nebbiolo1#checksrc: WARNINGS
+Banksy#nebbiolo1#buildsrc: ERROR
+Banksy#nebbiolo1#checksrc: skipped
 Banksy#kjohnson3#install: ERROR
 Banksy#kjohnson3#buildsrc: ERROR
 Banksy#kjohnson3#checksrc: skipped
@@ -2712,7 +2712,7 @@ BufferedMatrixMethods#kunpeng2#buildsrc: OK
 BufferedMatrixMethods#kunpeng2#checksrc: OK
 bugsigdbr#nebbiolo1#install: OK
 bugsigdbr#nebbiolo1#buildsrc: OK
-bugsigdbr#nebbiolo1#checksrc: ERROR
+bugsigdbr#nebbiolo1#checksrc: OK
 bugsigdbr#kjohnson3#install: OK
 bugsigdbr#kjohnson3#buildsrc: OK
 bugsigdbr#kjohnson3#checksrc: OK
@@ -2742,7 +2742,7 @@ BUMHMM#kunpeng2#buildsrc: OK
 BUMHMM#kunpeng2#checksrc: OK
 bumphunter#nebbiolo1#install: OK
 bumphunter#nebbiolo1#buildsrc: OK
-bumphunter#nebbiolo1#checksrc: OK
+bumphunter#nebbiolo1#checksrc: ERROR
 bumphunter#kjohnson3#install: ERROR
 bumphunter#kjohnson3#buildsrc: ERROR
 bumphunter#kjohnson3#checksrc: skipped
@@ -3090,7 +3090,7 @@ cBioPortalData#kjohnson3#buildbin: skipped
 cBioPortalData#kunpeng2#install: OK
 cBioPortalData#kunpeng2#buildsrc: OK
 cBioPortalData#kunpeng2#checksrc: OK
-CBN2Path#nebbiolo1#install: ERROR
+CBN2Path#nebbiolo1#install: OK
 CBN2Path#nebbiolo1#buildsrc: ERROR
 CBN2Path#nebbiolo1#checksrc: skipped
 CBN2Path#kjohnson3#install: ERROR
@@ -3211,8 +3211,8 @@ CellBarcode#kunpeng2#install: OK
 CellBarcode#kunpeng2#buildsrc: OK
 CellBarcode#kunpeng2#checksrc: WARNINGS
 cellbaseR#nebbiolo1#install: OK
-cellbaseR#nebbiolo1#buildsrc: OK
-cellbaseR#nebbiolo1#checksrc: OK
+cellbaseR#nebbiolo1#buildsrc: ERROR
+cellbaseR#nebbiolo1#checksrc: skipped
 cellbaseR#kjohnson3#install: ERROR
 cellbaseR#kjohnson3#buildsrc: ERROR
 cellbaseR#kjohnson3#checksrc: skipped
@@ -4792,7 +4792,7 @@ corral#kunpeng2#buildsrc: OK
 corral#kunpeng2#checksrc: OK
 coseq#nebbiolo1#install: OK
 coseq#nebbiolo1#buildsrc: OK
-coseq#nebbiolo1#checksrc: ERROR
+coseq#nebbiolo1#checksrc: OK
 coseq#kjohnson3#install: ERROR
 coseq#kjohnson3#buildsrc: ERROR
 coseq#kjohnson3#checksrc: skipped
@@ -6007,8 +6007,8 @@ DepInfeR#kunpeng2#install: OK
 DepInfeR#kunpeng2#buildsrc: OK
 DepInfeR#kunpeng2#checksrc: OK
 DEqMS#nebbiolo1#install: OK
-DEqMS#nebbiolo1#buildsrc: OK
-DEqMS#nebbiolo1#checksrc: ERROR
+DEqMS#nebbiolo1#buildsrc: ERROR
+DEqMS#nebbiolo1#checksrc: skipped
 DEqMS#kjohnson3#install: ERROR
 DEqMS#kjohnson3#buildsrc: ERROR
 DEqMS#kjohnson3#checksrc: skipped
@@ -6527,8 +6527,8 @@ dominatR#kunpeng2#install: OK
 dominatR#kunpeng2#buildsrc: OK
 dominatR#kunpeng2#checksrc: OK
 DominoEffect#nebbiolo1#install: OK
-DominoEffect#nebbiolo1#buildsrc: OK
-DominoEffect#nebbiolo1#checksrc: OK
+DominoEffect#nebbiolo1#buildsrc: TIMEOUT
+DominoEffect#nebbiolo1#checksrc: skipped
 DominoEffect#kjohnson3#install: ERROR
 DominoEffect#kjohnson3#buildsrc: ERROR
 DominoEffect#kjohnson3#checksrc: skipped
@@ -6638,7 +6638,7 @@ dreamlet#kunpeng2#buildsrc: ERROR
 dreamlet#kunpeng2#checksrc: skipped
 DRIMSeq#nebbiolo1#install: OK
 DRIMSeq#nebbiolo1#buildsrc: OK
-DRIMSeq#nebbiolo1#checksrc: ERROR
+DRIMSeq#nebbiolo1#checksrc: OK
 DRIMSeq#kjohnson3#install: ERROR
 DRIMSeq#kjohnson3#buildsrc: ERROR
 DRIMSeq#kjohnson3#checksrc: skipped
@@ -7607,8 +7607,8 @@ exposomeSC#kunpeng2#install: OK
 exposomeSC#kunpeng2#buildsrc: OK
 exposomeSC#kunpeng2#checksrc: ERROR
 ExpressionAtlas#nebbiolo1#install: OK
-ExpressionAtlas#nebbiolo1#buildsrc: ERROR
-ExpressionAtlas#nebbiolo1#checksrc: skipped
+ExpressionAtlas#nebbiolo1#buildsrc: OK
+ExpressionAtlas#nebbiolo1#checksrc: ERROR
 ExpressionAtlas#kjohnson3#install: ERROR
 ExpressionAtlas#kjohnson3#buildsrc: ERROR
 ExpressionAtlas#kjohnson3#checksrc: skipped
@@ -7658,7 +7658,7 @@ factR#kunpeng2#buildsrc: ERROR
 factR#kunpeng2#checksrc: skipped
 faers#nebbiolo1#install: OK
 faers#nebbiolo1#buildsrc: OK
-faers#nebbiolo1#checksrc: ERROR
+faers#nebbiolo1#checksrc: OK
 faers#kjohnson3#install: ERROR
 faers#kjohnson3#buildsrc: ERROR
 faers#kjohnson3#checksrc: skipped
@@ -8348,7 +8348,7 @@ FRGEpistasis#kunpeng2#buildsrc: OK
 FRGEpistasis#kunpeng2#checksrc: OK
 frma#nebbiolo1#install: OK
 frma#nebbiolo1#buildsrc: OK
-frma#nebbiolo1#checksrc: OK
+frma#nebbiolo1#checksrc: ERROR
 frma#kjohnson3#install: ERROR
 frma#kjohnson3#buildsrc: ERROR
 frma#kjohnson3#checksrc: skipped
@@ -9208,10 +9208,10 @@ GeoDiff#kunpeng2#buildsrc: OK
 GeoDiff#kunpeng2#checksrc: OK
 GEOfastq#nebbiolo1#install: OK
 GEOfastq#nebbiolo1#buildsrc: OK
-GEOfastq#nebbiolo1#checksrc: OK
+GEOfastq#nebbiolo1#checksrc: ERROR
 GEOfastq#kjohnson3#install: OK
 GEOfastq#kjohnson3#buildsrc: OK
-GEOfastq#kjohnson3#checksrc: OK
+GEOfastq#kjohnson3#checksrc: ERROR
 GEOfastq#kjohnson3#buildbin: OK
 GEOfastq#kunpeng2#install: OK
 GEOfastq#kunpeng2#buildsrc: OK
@@ -10614,7 +10614,7 @@ HiLDA#kunpeng2#buildsrc: ERROR
 HiLDA#kunpeng2#checksrc: skipped
 hipathia#nebbiolo1#install: OK
 hipathia#nebbiolo1#buildsrc: OK
-hipathia#nebbiolo1#checksrc: ERROR
+hipathia#nebbiolo1#checksrc: OK
 hipathia#kjohnson3#install: ERROR
 hipathia#kjohnson3#buildsrc: ERROR
 hipathia#kjohnson3#checksrc: skipped
@@ -11947,10 +11947,10 @@ keggorthology#kunpeng2#buildsrc: OK
 keggorthology#kunpeng2#checksrc: OK
 KEGGREST#nebbiolo1#install: OK
 KEGGREST#nebbiolo1#buildsrc: OK
-KEGGREST#nebbiolo1#checksrc: OK
+KEGGREST#nebbiolo1#checksrc: ERROR
 KEGGREST#kjohnson3#install: OK
 KEGGREST#kjohnson3#buildsrc: OK
-KEGGREST#kjohnson3#checksrc: OK
+KEGGREST#kjohnson3#checksrc: ERROR
 KEGGREST#kjohnson3#buildbin: OK
 KEGGREST#kunpeng2#install: OK
 KEGGREST#kunpeng2#buildsrc: OK
@@ -14337,7 +14337,7 @@ ModCon#kunpeng2#buildsrc: OK
 ModCon#kunpeng2#checksrc: OK
 Modstrings#nebbiolo1#install: OK
 Modstrings#nebbiolo1#buildsrc: OK
-Modstrings#nebbiolo1#checksrc: OK
+Modstrings#nebbiolo1#checksrc: ERROR
 Modstrings#kjohnson3#install: OK
 Modstrings#kjohnson3#buildsrc: OK
 Modstrings#kjohnson3#checksrc: ERROR
@@ -14547,7 +14547,7 @@ motifTestR#kunpeng2#buildsrc: OK
 motifTestR#kunpeng2#checksrc: OK
 MouseFM#nebbiolo1#install: OK
 MouseFM#nebbiolo1#buildsrc: OK
-MouseFM#nebbiolo1#checksrc: OK
+MouseFM#nebbiolo1#checksrc: ERROR
 MouseFM#kjohnson3#install: ERROR
 MouseFM#kjohnson3#buildsrc: ERROR
 MouseFM#kjohnson3#checksrc: skipped
@@ -15137,7 +15137,7 @@ MultiMed#kunpeng2#buildsrc: OK
 MultiMed#kunpeng2#checksrc: OK
 multiMiR#nebbiolo1#install: OK
 multiMiR#nebbiolo1#buildsrc: OK
-multiMiR#nebbiolo1#checksrc: OK
+multiMiR#nebbiolo1#checksrc: TIMEOUT
 multiMiR#kjohnson3#install: OK
 multiMiR#kjohnson3#buildsrc: ERROR
 multiMiR#kjohnson3#checksrc: skipped
@@ -15397,7 +15397,7 @@ NADfinder#kunpeng2#buildsrc: OK
 NADfinder#kunpeng2#checksrc: WARNINGS
 NADIA#nebbiolo1#install: OK
 NADIA#nebbiolo1#buildsrc: OK
-NADIA#nebbiolo1#checksrc: OK
+NADIA#nebbiolo1#checksrc: ERROR
 NADIA#kjohnson3#install: ERROR
 NADIA#kjohnson3#buildsrc: ERROR
 NADIA#kjohnson3#checksrc: skipped
@@ -18185,7 +18185,7 @@ R4RNA#kunpeng2#buildsrc: OK
 R4RNA#kunpeng2#checksrc: OK
 RadioGx#nebbiolo1#install: OK
 RadioGx#nebbiolo1#buildsrc: OK
-RadioGx#nebbiolo1#checksrc: OK
+RadioGx#nebbiolo1#checksrc: ERROR
 RadioGx#kjohnson3#install: ERROR
 RadioGx#kjohnson3#buildsrc: ERROR
 RadioGx#kjohnson3#checksrc: skipped
@@ -18555,7 +18555,7 @@ RCM#kunpeng2#buildsrc: OK
 RCM#kunpeng2#checksrc: OK
 Rcollectl#nebbiolo1#install: OK
 Rcollectl#nebbiolo1#buildsrc: OK
-Rcollectl#nebbiolo1#checksrc: ERROR
+Rcollectl#nebbiolo1#checksrc: OK
 Rcollectl#kunpeng2#install: OK
 Rcollectl#kunpeng2#buildsrc: ERROR
 Rcollectl#kunpeng2#checksrc: skipped
@@ -18913,9 +18913,9 @@ RepViz#nebbiolo1#install: OK
 RepViz#nebbiolo1#buildsrc: OK
 RepViz#nebbiolo1#checksrc: WARNINGS
 RepViz#kjohnson3#install: OK
-RepViz#kjohnson3#buildsrc: OK
-RepViz#kjohnson3#checksrc: WARNINGS
-RepViz#kjohnson3#buildbin: OK
+RepViz#kjohnson3#buildsrc: ERROR
+RepViz#kjohnson3#checksrc: skipped
+RepViz#kjohnson3#buildbin: skipped
 RepViz#kunpeng2#install: OK
 RepViz#kunpeng2#buildsrc: OK
 RepViz#kunpeng2#checksrc: WARNINGS
@@ -18969,9 +18969,9 @@ rexposome#kjohnson3#buildbin: skipped
 rexposome#kunpeng2#install: OK
 rexposome#kunpeng2#buildsrc: OK
 rexposome#kunpeng2#checksrc: WARNINGS
-rfaRm#nebbiolo1#install: OK
-rfaRm#nebbiolo1#buildsrc: OK
-rfaRm#nebbiolo1#checksrc: ERROR
+rfaRm#nebbiolo1#install: ERROR
+rfaRm#nebbiolo1#buildsrc: ERROR
+rfaRm#nebbiolo1#checksrc: skipped
 rfaRm#kjohnson3#install: ERROR
 rfaRm#kjohnson3#buildsrc: ERROR
 rfaRm#kjohnson3#checksrc: skipped
@@ -19584,7 +19584,7 @@ rols#nebbiolo1#buildsrc: OK
 rols#nebbiolo1#checksrc: OK
 rols#kjohnson3#install: OK
 rols#kjohnson3#buildsrc: OK
-rols#kjohnson3#checksrc: TIMEOUT
+rols#kjohnson3#checksrc: OK
 rols#kjohnson3#buildbin: OK
 rols#kunpeng2#install: OK
 rols#kunpeng2#buildsrc: OK
@@ -21413,7 +21413,7 @@ ShortRead#kunpeng2#buildsrc: OK
 ShortRead#kunpeng2#checksrc: ERROR
 SIAMCAT#nebbiolo1#install: OK
 SIAMCAT#nebbiolo1#buildsrc: OK
-SIAMCAT#nebbiolo1#checksrc: OK
+SIAMCAT#nebbiolo1#checksrc: ERROR
 SIAMCAT#kjohnson3#install: ERROR
 SIAMCAT#kjohnson3#buildsrc: ERROR
 SIAMCAT#kjohnson3#checksrc: skipped
@@ -22593,7 +22593,7 @@ SPLINTER#kunpeng2#buildsrc: ERROR
 SPLINTER#kunpeng2#checksrc: skipped
 splots#nebbiolo1#install: OK
 splots#nebbiolo1#buildsrc: OK
-splots#nebbiolo1#checksrc: OK
+splots#nebbiolo1#checksrc: ERROR
 splots#kjohnson3#install: OK
 splots#kjohnson3#buildsrc: ERROR
 splots#kjohnson3#checksrc: skipped
