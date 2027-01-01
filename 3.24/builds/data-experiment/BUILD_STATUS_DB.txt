@@ -540,7 +540,7 @@ HCATonsilData#nebbiolo2#buildsrc: OK
 HCATonsilData#nebbiolo2#checksrc: OK
 HD2013SGI#nebbiolo2#install: OK
 HD2013SGI#nebbiolo2#buildsrc: OK
-HD2013SGI#nebbiolo2#checksrc: ERROR
+HD2013SGI#nebbiolo2#checksrc: WARNINGS
 HDCytoData#nebbiolo2#install: OK
 HDCytoData#nebbiolo2#buildsrc: OK
 HDCytoData#nebbiolo2#checksrc: OK
@@ -1164,7 +1164,7 @@ spatialDmelxsim#nebbiolo2#buildsrc: OK
 spatialDmelxsim#nebbiolo2#checksrc: OK
 spatialLIBD#nebbiolo2#install: OK
 spatialLIBD#nebbiolo2#buildsrc: OK
-spatialLIBD#nebbiolo2#checksrc: ERROR
+spatialLIBD#nebbiolo2#checksrc: OK
 SpikeIn#nebbiolo2#install: OK
 SpikeIn#nebbiolo2#buildsrc: OK
 SpikeIn#nebbiolo2#checksrc: OK
