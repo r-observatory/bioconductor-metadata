@@ -3975,10 +3975,11 @@ git_last_commit: 6d25a43
 git_last_commit_date: 2026-11-30
 Date/Publication: 2026-12-01
 source.ver: src/contrib/AnnotationForge_1.56.1.tar.gz
+win.binary.ver: bin/windows/contrib/4.6/AnnotationForge_1.56.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/AnnotationForge_1.56.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/AnnotationForge_1.55.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/AnnotationForge_1.56.1.tgz
 vignettes:
         vignettes/AnnotationForge/inst/doc/MakingNewAnnotationPackages.pdf,
         vignettes/AnnotationForge/inst/doc/SQLForge.pdf,
@@ -11218,34 +11219,33 @@ Rfiles: vignettes/BiocSklearn/inst/doc/BiocSklearn.R
 dependencyCount: 39
 
 Package: BiocStyle
-Version: 2.42.2
-Imports: bookdown, knitr (>= 1.30), rmarkdown (>= 1.2), stats, utils,
-        yaml, BiocManager
-Suggests: BiocGenerics, RUnit, htmltools
+Version: 2.42.3
+Imports: BiocManager, bookdown, knitr (>= 1.30), rmarkdown (>= 1.2),
+        stats, utils, yaml
+Suggests: BiocGenerics, RUnit (>= 0.4.0), magick
 License: Artistic-2.0
-MD5sum: f32054cf556ec4e5530b784f0ff09398
+MD5sum: 014459e1b4c32ac867f72343624b8e9c
 NeedsCompilation: no
 Title: Standard styles for vignettes and other Bioconductor documents
 Description: Provides standard formatting styles for Bioconductor PDF
         and HTML documents. Package vignettes illustrate use and
         functionality.
 biocViews: Software
-Author: Andrzej Oleś [aut] (ORCID:
-        <https://orcid.org/0000-0003-0285-2787>), Mike Smith [ctb]
-        (ORCID: <https://orcid.org/0000-0002-7800-3848>), Martin Morgan
-        [ctb], Wolfgang Huber [ctb], Bioconductor Package Maintainer
-        [cre]
+Author: Bioconductor Package Maintainer [cre], Andrzej Oleś [aut]
+        (ORCID: <https://orcid.org/0000-0003-0285-2787>), Mike Smith
+        [ctb] (ORCID: <https://orcid.org/0000-0002-7800-3848>), Martin
+        Morgan [ctb], Wolfgang Huber [ctb]
 Maintainer: Bioconductor Package Maintainer
         <maintainer@bioconductor.org>
 URL: https://github.com/Bioconductor/BiocStyle
-VignetteBuilder: knitr
+VignetteBuilder: BiocStyle, knitr, rmarkdown
 BugReports: https://github.com/Bioconductor/BiocStyle/issues
 git_url: https://git.bioconductor.org/packages/BiocStyle
 git_branch: RELEASE_3_24
-git_last_commit: 2c81247
-git_last_commit_date: 2026-12-25
-Date/Publication: 2026-12-27
-source.ver: src/contrib/BiocStyle_2.42.2.tar.gz
+git_last_commit: 992612f
+git_last_commit_date: 2026-12-30
+Date/Publication: 2026-12-31
+source.ver: src/contrib/BiocStyle_2.42.3.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/BiocStyle_2.42.2.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/BiocStyle_2.42.2.tgz
@@ -16625,11 +16625,11 @@ git_last_commit: 5e8696e
 git_last_commit_date: 2026-12-30
 Date/Publication: 2026-12-30
 source.ver: src/contrib/celda_1.30.3.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/celda_1.30.1.zip
+win.binary.ver: bin/windows/contrib/4.6/celda_1.30.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/celda_1.30.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/celda_1.30.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/celda_1.30.2.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/celda_1.30.3.tgz
 vignettes: vignettes/celda/inst/doc/celda.html,
         vignettes/celda/inst/doc/decontX.html
 vignetteTitles: Analysis of single-cell genomic data with celda,
@@ -18467,11 +18467,11 @@ git_last_commit: c5c2a18
 git_last_commit_date: 2026-12-28
 Date/Publication: 2026-12-30
 source.ver: src/contrib/chevreulProcess_1.6.2.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/chevreulProcess_1.6.1.zip
+win.binary.ver: bin/windows/contrib/4.6/chevreulProcess_1.6.2.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulProcess_1.6.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/chevreulProcess_1.6.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/chevreulProcess_1.6.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/chevreulProcess_1.6.2.tgz
 vignettes: vignettes/chevreulProcess/inst/doc/chevreulProcess.html
 vignetteTitles: Preprocessing
 hasREADME: FALSE
@@ -43162,9 +43162,9 @@ Date/Publication: 2026-12-30
 source.ver: src/contrib/gdsfmt_1.50.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/gdsfmt_1.49.9.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/gdsfmt_1.50.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/gdsfmt_1.50.2.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/gdsfmt_1.50.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/gdsfmt_1.50.2.tgz
 vignettes: vignettes/gdsfmt/inst/doc/gdsfmt.html
 vignetteTitles: Introduction to GDS Format
 hasREADME: FALSE
@@ -52267,11 +52267,11 @@ git_last_commit: d55c978
 git_last_commit_date: 2026-12-29
 Date/Publication: 2026-12-30
 source.ver: src/contrib/HiCcompare_1.36.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/HiCcompare_1.36.0.zip
+win.binary.ver: bin/windows/contrib/4.6/HiCcompare_1.36.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/HiCcompare_1.36.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/HiCcompare_1.36.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/HiCcompare_1.36.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/HiCcompare_1.36.1.tgz
 vignettes: vignettes/HiCcompare/inst/doc/HiCcompare-vignette.html
 vignetteTitles: HiCcompare Usage Vignette
 hasREADME: FALSE
@@ -54225,9 +54225,9 @@ Date/Publication: 2026-11-23
 Config/Bioconductor/UnsupportedPlatforms: windows
 source.ver: src/contrib/Ibex_1.4.0.tar.gz
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/Ibex_1.4.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/Ibex_1.4.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/Ibex_1.4.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/Ibex_1.4.1.tgz
 vignettes: vignettes/Ibex/inst/doc/Ibex.html
 vignetteTitles: Charging through Ibex
 hasREADME: FALSE
@@ -68393,7 +68393,7 @@ Rfiles: vignettes/miaSim/inst/doc/miaSim.R
 dependencyCount: 75
 
 Package: miaTime
-Version: 1.4.1
+Version: 1.4.2
 Depends: R (>= 4.5.0), mia
 Imports: dplyr, glmnet, methods, S4Vectors, SingleCellExperiment,
         stats, SummarizedExperiment, survival, tidyr,
@@ -68402,7 +68402,7 @@ Suggests: BiocStyle, devtools, ggplot2, knitr, lubridate, miaViz,
         rmarkdown, scater, testthat, vegan
 License: Artistic-2.0 | file LICENSE
 Archs: x64
-MD5sum: a051e0cb9c4f6d2e45b326e7144ff883
+MD5sum: 3395ac9990d938583dd46c3741ee3bd0
 NeedsCompilation: no
 Title: Microbiome Time Series Analysis
 Description: The `miaTime` package provides tools for microbiome time
@@ -68420,10 +68420,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/microbiome/miaTime/issues
 git_url: https://git.bioconductor.org/packages/miaTime
 git_branch: RELEASE_3_24
-git_last_commit: d9dfc22
-git_last_commit_date: 2026-11-26
-Date/Publication: 2026-11-26
-source.ver: src/contrib/miaTime_1.4.1.tar.gz
+git_last_commit: 1cd8a17
+git_last_commit_date: 2026-12-30
+Date/Publication: 2026-12-31
+source.ver: src/contrib/miaTime_1.4.2.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/miaTime_1.4.1.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/miaTime_1.4.1.tgz
@@ -74989,11 +74989,11 @@ git_last_commit: e58a013
 git_last_commit_date: 2026-12-30
 Date/Publication: 2026-12-30
 source.ver: src/contrib/multiHiCcompare_1.32.1.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/multiHiCcompare_1.32.0.zip
+win.binary.ver: bin/windows/contrib/4.6/multiHiCcompare_1.32.1.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/multiHiCcompare_1.32.0.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/multiHiCcompare_1.32.1.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/multiHiCcompare_1.32.0.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/multiHiCcompare_1.32.1.tgz
 vignettes:
         vignettes/multiHiCcompare/inst/doc/juiceboxVisualization.html,
         vignettes/multiHiCcompare/inst/doc/multiHiCcompare.html
@@ -92922,14 +92922,14 @@ suggestsMe: recount3
 dependencyCount: 166
 
 Package: recount3
-Version: 1.24.22
+Version: 1.24.27
 Depends: R (>= 3.5), SummarizedExperiment
 Imports: BiocFileCache, cli (>= 3.6.0), data.table, GenomicRanges,
         httr, jsonlite, Matrix, methods, R.utils, rlang (>= 1.0.0),
         rtracklayer, S4Vectors, Seqinfo, sessioninfo, tools, utils
 Suggests: BiocStyle, covr, knitr, lobstr, rmarkdown, testthat, recount
 License: Artistic-2.0
-MD5sum: 8bdc3961c78e5a2110f6d76fb1588f12
+MD5sum: 38315ad579ddffd36498b898f489cc74
 NeedsCompilation: no
 Title: Explore and download data from the recount3 project
 Description: The recount3 package enables access to a large amount of
@@ -92950,10 +92950,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/LieberInstitute/recount3/issues
 git_url: https://git.bioconductor.org/packages/recount3
 git_branch: RELEASE_3_24
-git_last_commit: 102232a
-git_last_commit_date: 2026-12-24
-Date/Publication: 2026-12-24
-source.ver: src/contrib/recount3_1.24.22.tar.gz
+git_last_commit: b558685
+git_last_commit_date: 2026-12-31
+Date/Publication: 2026-12-31
+source.ver: src/contrib/recount3_1.24.27.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/recount3_1.24.22.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/recount3_1.24.22.tgz
@@ -108093,11 +108093,11 @@ git_last_commit: 766e0ac
 git_last_commit_date: 2026-12-29
 Date/Publication: 2026-12-30
 source.ver: src/contrib/singleCellTK_2.24.3.tar.gz
-win.binary.ver: bin/windows/contrib/4.6/singleCellTK_2.24.1.zip
+win.binary.ver: bin/windows/contrib/4.6/singleCellTK_2.24.3.zip
 mac.binary.big-sur-x86_64.ver:
-        bin/macosx/big-sur-x86_64/contrib/4.6/singleCellTK_2.24.1.tgz
+        bin/macosx/big-sur-x86_64/contrib/4.6/singleCellTK_2.24.3.tgz
 mac.binary.sonoma-arm64.ver:
-        bin/macosx/sonoma-arm64/contrib/4.6/singleCellTK_2.24.1.tgz
+        bin/macosx/sonoma-arm64/contrib/4.6/singleCellTK_2.24.3.tgz
 vignettes: vignettes/singleCellTK/inst/doc/singleCellTK.html
 vignetteTitles: 1. Introduction to singleCellTK
 hasREADME: FALSE
@@ -111112,14 +111112,14 @@ suggestsMe: MetNet, MsDataHub, MSnbase, RaMS, fioRa
 dependencyCount: 30
 
 Package: SpectralTAD
-Version: 1.30.0
+Version: 1.30.1
 Depends: R (>= 3.6)
 Imports: dplyr, cluster, Matrix, parallel, BiocParallel, magrittr,
         HiCcompare, GenomicRanges, utils
 Suggests: BiocCheck, BiocManager, BiocStyle, knitr, rmarkdown,
-        microbenchmark, testthat, covr
+        microbenchmark, testthat (>= 3.1.7), covr
 License: MIT + file LICENSE
-MD5sum: f349046c7f824d45a19d11ae5456bdae
+MD5sum: f3c757024b361818ba2198dcb78fa38d
 NeedsCompilation: no
 Title: SpectralTAD: Hierarchical TAD detection using spectral
         clustering
@@ -111141,10 +111141,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/dozmorovlab/SpectralTAD/issues
 git_url: https://git.bioconductor.org/packages/SpectralTAD
 git_branch: RELEASE_3_24
-git_last_commit: 8b90011
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/SpectralTAD_1.30.0.tar.gz
+git_last_commit: faac2bc
+git_last_commit_date: 2026-12-30
+Date/Publication: 2026-12-31
+source.ver: src/contrib/SpectralTAD_1.30.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/SpectralTAD_1.30.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/SpectralTAD_1.30.0.tgz
@@ -115962,14 +115962,14 @@ Rfiles: vignettes/tadar/inst/doc/dar.R
 dependencyCount: 155
 
 Package: TADCompare
-Version: 1.24.0
+Version: 1.24.1
 Depends: R (>= 4.0)
-Imports: dplyr, cluster, Matrix, magrittr, HiCcompare, ggplot2, tidyr,
-        ggpubr, RColorBrewer, reshape2, cowplot
-Suggests: BiocStyle, knitr, rmarkdown, microbenchmark, testthat, covr,
-        pheatmap, rGREAT, SpectralTAD
+Imports: dplyr, cluster, Matrix, magrittr, HiCcompare, ggplot2 (>=
+        3.4.0), tidyr, ggpubr, RColorBrewer, reshape2, cowplot
+Suggests: BiocStyle, knitr, rmarkdown, microbenchmark, testthat (>=
+        3.1.7), GenomicRanges, covr, pheatmap, rGREAT, SpectralTAD
 License: MIT + file LICENSE
-MD5sum: 0aa9746682ab205bc981a60c85a12a6d
+MD5sum: 314b82a0451643af3b7eaf976fa72d91
 NeedsCompilation: no
 Title: TADCompare: Identification and characterization of differential
         TADs
@@ -115991,10 +115991,10 @@ VignetteBuilder: knitr
 BugReports: https://github.com/dozmorovlab/TADCompare/issues
 git_url: https://git.bioconductor.org/packages/TADCompare
 git_branch: RELEASE_3_24
-git_last_commit: 46af99d
-git_last_commit_date: 2026-11-23
-Date/Publication: 2026-11-23
-source.ver: src/contrib/TADCompare_1.24.0.tar.gz
+git_last_commit: 8d6bc47
+git_last_commit_date: 2026-12-31
+Date/Publication: 2026-12-31
+source.ver: src/contrib/TADCompare_1.24.1.tar.gz
 win.binary.ver: bin/windows/contrib/4.6/TADCompare_1.24.0.zip
 mac.binary.big-sur-x86_64.ver:
         bin/macosx/big-sur-x86_64/contrib/4.6/TADCompare_1.24.0.tgz
